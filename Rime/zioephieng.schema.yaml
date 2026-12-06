@@ -1,0 +1,284 @@
+﻿# Rime schema
+# vim: set sw=2 sts=2 et:
+# encoding: utf-8
+# 版本號：26.12.05
+
+schema:
+  schema_id: zioephieng
+  name: 標準吳語
+  version: "2026.12.05" 
+  description: |
+    標準吳語輸入灋（2026.12.05）
+    拼法替用字參考標準吳語方案
+    反查功能依賴“朙月拼音”替“五筆畫”。
+    "q"：漢語普通話拼音反查 
+    "X"：hspnz五筆畫反查
+    "/"：輸入相應詞彙個吳語拼音首字母縮寫可得符號
+    
+  author:
+    - 吳韻
+    - 重光
+    - CCT
+    - Te
+    - Labieng
+    
+  dependencies:
+    - luna_pinyin #反查
+    - stroke
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [漢字, 洋文]
+  - options: [ noop, variants_hk, trad_tw, simplification ]
+    states: [ 傳統漢字, 香港傳統漢字, 臺灣傳統漢字, 大陆简化汉字 ]
+    # 修改下行，改變預設用字 [0, 1, 2, 3 --> 對應上表]
+    # Edit the following line to change the default character style
+    #    [0 = OpenCC Traditional Chinese; 1 = Hong Kong TC; 2 = Taiwan TC; 3 = Mainland Simplified Chinese]
+    # Or remove to remember user setting
+  - name: full_shape
+    states: [半角, 全角]
+  - name: ascii_punct
+    states: [ 。，, ．， ]
+    reset: 0
+
+style:
+  antialias_mode: default
+  ascii_tip_follow_cursor: false
+  horizontal: false
+  #font_face: Microsoft YaHei Bold
+  #label_font_face: Microsoft YaHei Bold
+  #comment_font_face: Microsoft YaHei Bold
+  font_point: 16
+  label_font_point: 16
+  comment_font_point: 16
+  candidate_abbreviate_length: 0
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - affix_segmentor@luna_pinyin
+    - affix_segmentor@stroke
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - script_translator
+    - punct_translator
+    - script_translator@luna_pinyin
+    - reverse_lookup_translator
+    
+  filters:
+    - simplifier@variants_hk
+    - simplifier@trad_tw
+    - simplifier
+    - uniquifier
+    - reverse_lookup_filter@zioephieng_reverse_lookup
+
+speller:
+  alphabet: "zyxwvutsrqponmlkjihgfedcba/"
+  initials: "zyxwvutsrqponmlkjihgfedcba"
+  delimiter: "-';"
+  algebra:
+    # xform/  - 改寫（替換，弗共存）
+    # derive  - 衍生（共存，單向模糊音）
+    # abbrev  - 簡拼（出字優先級傍前兩組低）
+    # fuzz    - 略拼（衹用在組詞，弗出單字）
+    # xlit    - 變換（適合大量个一對一變換）
+    # erase   - 刪除
+    - erase/^xx$/
+    - erase/^0$/
+    - "xform/'//"
+    - "derive/1/q/"
+    - "derive/2/x/"
+    - "derive/3/r/"
+    - "derive/^([A-Za-z]+)([nghk]{0,2})([1-3qxr]{0,2})(\\{.*\\})?$/$1$2/"  
+    #- "abbrev/^([YMNymn])([1-3qxr]{0,2})(\\{.*\\})?$/$1/"
+    - abbrev/^(?![mn])([a-z]).+$/$1/
+    - derive/^([mn]).+$/$1/ #確保在許鍵入m弗物n個辰光，好弗單單匹配到自成音節個m替n，也好匹配到以m弗物n開頭個單字
+    
+    - derive/^([ptkgszc]h).+$/$1/
+    
+    - derive/\b(tsh\w*)\b(?!\s+\w*)/$1/
+    - derive/\b(ts\w*)\b(?!\s+\w*)/$1/
+    - abbrev/\b(tsh)\w*.+$/$1/ #確保在許鍵入tsh個辰光，優先匹配tsh開頭個單字而非詞組
+    - abbrev/\b(ts)[^\Wh]*$/$1/ #確保在許鍵入ts個辰光，優先匹配ts開頭個單字而非詞組
+    
+    - derive/^(dz).+$/$1/
+    - derive/\b(dz\w*)\b(?!\s+\w*)/$1/
+    - derive/\b(ng\w*)\b(?!\s+\w*)/$1/
+    - abbrev/\b(dz)\w*.+$/$1/ #確保在許鍵入dz個辰光，優先匹配dz開頭個單字而非詞組
+    - abbrev/\b(ng)\w*.*$/$1/ #確保在許鍵入ng個辰光，優先匹配ng開頭個單字而非詞組
+
+    #- derive/^w/ghu/ #dict.yaml #字開頭個ghu/w弗分 
+    #- derive/wu$/ghu/ #dict.yaml #字開頭個ghu/w弗分
+    #- derive/wuk$/ghuk/ #dict.yaml #字開頭個ghu/w弗分
+    #- derive/^y/ghi/ #字開頭個ghi/y弗分
+    #- derive/yi$/ghi/ #容錯 ghi/yi弗分
+    #- derive/yik$/ghik/ #字開頭個ghi/y弗分
+    #- derive/yu$/ghiu/ #字開頭個ghi/y弗分
+    
+    #- derive/wak$/ghuk/ #dict.yaml #容錯 劃、鵠弗分
+    #- derive/wek$/ghuk/ #dict.yaml #容錯 或、鵠弗分
+    #- derive/wang$/ghung/ #dict.yaml #容錯 宏、紅弗分
+    #- derive/weng$/ghung/ #dict.yaml #容錯 混、紅弗分
+    
+    
+    #- derive/iae$/ie/ #容錯 iae/ie弗分 練、連弗分
+    #- derive/iae$/ie/ #容錯 iae/ie弗分 練、連弗分
+    #- derive/yae$/ye/ #容錯 yae/ye弗分 賢、鹽弗分
+    #- derive/yae$/ye/ #容錯 yae/ye弗分 賢、鹽弗分
+    
+    #- derive/uang$/ung/ #容錯 uang/ung弗分 泓、翁弗分
+    #- derive/ueng$/ung/ #容錯 ueng/ung弗分 溫、翁弗分
+    #- derive/uak$/uk/ #容錯 uak/uk弗分 劃、鵠弗分
+    #- derive/uek$/uk/ #容錯 uek/uk弗分 國、谷弗分
+
+    #- derive/ieng$/ing/ #容錯 ieng/ing弗分 弗分前後鼻音 情、秦弗分
+    #- derive/iek$/ik/ #容錯 iek/ik弗分 擊、吉弗分
+    #- derive/yeng$/ying/ #容錯 yeng/ying弗分 贏、引弗分
+    #- derive/yek$/yik/ #容錯 yek/yik弗分 液、逸弗分
+    
+    #- derive/ng$/n/ #容錯 ng/n弗分 疑、泥弗分
+    #- derive/k$/h/ #容錯 入聲尾-k/-h弗分 揭、擊弗分
+    
+    #- derive/ao$/au/ #容錯 ao/au弗分
+    #- derive/uong$/ung/ #容錯 uong/ung弗分 學習甌江片用
+    #- derive/uok$/ok/ #容錯 uok/ok弗分 學習甌江片用
+    
+    #- derive/kei$/kiu/ #容錯 ei魚/iu虞弗分
+    #- derive/khei$/khiu/ #容錯 ei魚/iu虞弗分
+    #- derive/gei$/giu/ #容錯 ei魚/iu虞弗分
+    #- derive/ngei$/ngiu/ #容錯 ei魚/iu虞弗分
+    #- derive/^ei/iu/ #容錯 ei魚/iu虞弗分
+    #- derive/ghei$/ghiu/ #容錯 ei魚/iu虞弗分
+    #- derive/^gh/g/ #容錯 gh/g弗分 匣母替羣母相混
+    #- derive/au$/ao/ #容錯 ao/au弗分 
+    #- derive/ai$/ei/ #容錯 ai/ei弗分 來、雷弗分
+    #- derive/ei$/ai/ #容錯 ai/ei弗分 雷、來弗分
+    #- derive/ai$/ae/ #容錯 ai/ae弗分 來、藍弗分
+    #- derive/^kh/h/ #容錯 kh/h弗分 起、希弗分
+    #- derive/^kh/k/ #容錯 kh/k弗分 開、概弗分
+
+    #- derive/^tsi/ci/ #容錯 濟、制弗分，弗分尖團音
+    #- derive/^tshi/chi/ #容錯 妻、掣弗分，弗分尖團音
+    #- derive/^si/shi/ #容錯 西、世弗分，弗分尖團音
+    #- derive/^zi/zhi/ #容錯 齊、逝弗分，弗分尖團音
+
+    #- derive/^te/toe/ #容錯 e/oe弗分 耽、端弗分
+    #- derive/^the/thoe/ #容錯 e/oe弗分 探、蛻弗分
+    #- derive/^de/doe/ #容錯 e/oe弗分 潭、段弗分
+    #- derive/^ne/noe/ #容錯 e/oe弗分 南、暖弗分
+    #- derive/^le/loe/ #容錯 e/oe弗分 纜、亂弗分
+    #- derive/^tse/tsoe/ #容錯 e/oe弗分 簪、鑽弗分
+    #- derive/^tshe/tshoe/ #容錯 e/oe弗分 慘、竄弗分
+    #- derive/^se/soe/ #容錯 e/oe弗分 糝、酸弗分
+    #- derive/^ze/zoe/ #容錯 e/oe弗分 蠶、撰弗分
+    #- derive/^ke/koe/ #容錯 e/oe弗分 甘、干弗分
+    #- derive/^khe/khoe/ #容錯 e/oe弗分 坎、看弗分
+    #- derive/^ge/goe/ #容錯 e/oe弗分 暫時無讀goe個字
+    #- derive/^ghe/ghoe/ #容錯 e/oe弗分 含、汗弗分
+    #- derive/^he/hoe/ #容錯 e/oe弗分 喊、漢弗分
+    #- derive/^e/oe/ #容錯 e/oe弗分 暗、安弗分
+
+translator:
+  dictionary: zioephieng
+  spelling_hints: 8
+  preedit_format: &tone
+    - xform/([aeiou])(ng|n|l)([123])/$1$3$2/
+    - xform/([aeo])([iu])([123])/$1$3$2/
+    - xform/([aeo])([uo])([123])/$1$3$2/
+    - xform/([aeo])([aeo])([123])/$1$3$2/
+    - xform/a1/ā/
+    - xform/a2/ǎ/
+    - xform/a3/á/
+    - xform/e1/ē/
+    - xform/e2/ě/
+    - xform/e3/é/
+    - xform/o1/ō/
+    - xform/o2/ǒ/
+    - xform/o3/ó/
+    - xform/i1/ī/
+    - xform/i2/ǐ/
+    - xform/i3/í/
+    - xform/u1/ū/
+    - xform/u2/ǔ/
+    - xform/u3/ú/
+    - xform/y1/ȳ/
+    - xform/y2/y̌/
+    - xform/y3/ý/
+    - xform/ng1/n̄g/
+    - xform/ng2/ňg/
+    - xform/ng3/ńg/
+    - xform/m1/m̄/
+    - xform/m2/m̌/
+    - xform/m3/ḿ/
+    - xform/n1/n̄/
+    - xform/n2/ň/
+    - xform/n3/ń/
+    - "xform/[;']/-/"
+  comment_format: *tone
+
+rime_ice_26:
+  tag: rime_ice_26
+  dictionary: rime_ice_26
+  prefix: "q"
+  tips: 〔漢語普通話拼音〕
+  preedit_format:
+    - xform/([nl])v/$1ü/
+    - xform/([nl])ue/$1üe/
+    - xform/([jqxy])v/$1u/
+
+luna_pinyin:
+  tag: luna_pinyin
+  dictionary: luna_pinyin
+  prefix: "q"
+  tips: 〔漢語普通話拼音〕
+  preedit_format:
+    - xform/([nl])v/$1ü/
+    - xform/([nl])ue/$1üe/
+    - xform/([jqxy])v/$1u/
+
+stroke:
+  tag: stroke
+  dictionary: stroke
+  prefix: "x"
+  tips: 〔筆畫〕
+  preedit_format:
+    - xlit/hspnz/一丨丿丶乙/
+
+zioephieng_reverse_lookup:
+  tags: [ luna_pinyin, stroke ]
+  overwrite_comment: false
+  dictionary: zioephieng
+
+variants_hk:
+  option_name: variants_hk
+  opencc_config: t2hkf.json
+
+trad_tw:
+  option_name: trad_tw
+  opencc_config: t2tw.json
+
+punctuator:
+  import_preset: symbols_ngu
+
+key_binder:
+  import_preset: default
+
+recognizer:
+  import_preset: default
+  patterns:
+    punct: "^/([0-9]0?|[A-Za-z]+)$"
+    luna_pinyin: "^q[a-z']*$"
+    stroke: "^x[hspnz]*$"
