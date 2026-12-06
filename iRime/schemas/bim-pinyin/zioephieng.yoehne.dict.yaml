@@ -1,0 +1,384 @@
+# Rime Developers <rime-devel@googlegroups.com>
+#
+# Author:  吳韻
+#          重光
+#          CCT
+#          Te
+#          Labieng
+#
+# Thanks to the following works:
+#
+#	* CC-CEDICT
+#		 http://cc-cedict.org/
+#
+#	* Android open source project
+#		 http://android.git.kernel.org/?p=platform/packages/inputmethods/PingyinIME.git
+#
+#	* Chewing - 新酷音
+#		 http://chewing.csie.net/
+#
+#	* 三拼簡繁詞庫 0.9
+#		 http://www.pkucn.com/viewthread.php?tid=258
+#
+#	* opencc - 開放中文轉換
+#		 http://code.google.com/p/opencc/
+#
+# 版本號：25.12.29
+
+---
+name: zioephieng.yoehne
+version:	"2025.12.29"
+sort: by_weight
+use_preset_vocabulary: true
+...
+
+#越南文
+
+𠬠	mek{một}
+𠄩	hai1{hai}
+𠀧	po1{ba}
+𦊚	peng3{bốn}
+𠄼	ne1{năm}
+𦒹	sau3{sáu}
+𦉱	ba2{bảy}
+𠔭	seng3{tám}
+𠃩	cing3{chín}
+𨒒	ma3{mười}	
+𤾓	cie1{trăm}
+𠦳	nging3{nghìn}
+𢆥	ne1{năm}
+𣎃	thong3{tháng}
+𣈜	ngai3{ngày}
+𨷈	mae1{muôn}
+𧘇	i3{ấy}
+𪅴	ok{ác}
+㗂	sang2{tiếng}
+𡨸	zy3{chữ}
+𠁀	dai3{đời}
+𡽫	noeng1{non}
+𡶀	nei3{núi}
+𠳒	li3{lời}
+𤼸	deng1{dâng}
+𩩫	chiang1{xương}
+𧖱	mau2{máu}
+滝	sung1{sông}
+𫴞	thou3{thà}
+𣩂	cieh{chết}
+𡥵	kueng1{con}
+腛	uk{óc}
+𣳔	yung1{giòng}
+𣗓	cy1{chưa}
+𫴯	tsek{tấc}
+𣘃	kai1{cây}
+𦹵	ku2{cỏ}
+𤅶	pie2{biển}
+𡀳	giuing1{còn}
+㘇	yoeng1{vang}
+㳥	sung3{sóng}
+墫	tsoeng1{chôn}
+㐌	da2{đã}
+𤳆	tsa1{trai}
+覩	tu2{đổ}
+囌	su1{tô}
+𣾺	khai1{khơi}
+𤀖	ngua3{ngòi}
+鎌	kie1{gươm}
+𤍌	shieng1{thiêng}
+𤏬	tshong1{sáng}
+𨁮	ling3{lần}
+唎	li3{lời}
+𠊛	ngai1{người}
+𠊚	ngai1{người}
+𠸗	tshu1{xưa}
+𠴍	ning3{nhắn}
+𤽶	mi3{vía}
+𨑜	tai3{dưới}
+𪖫	mei2{mũi}
+𡥙	ciau3{cháu}
+𤤰	vu1{vua}
+𠫾	ta1{đi}
+𪜀	lou1{là}
+𩅹	mi1{mưa}
+𩙍	zu3{gió}
+𨃴	zuk{gót}
+蹎	cing1{chân}
+𣋾	khou3{thủa}
+𪟂	cie3{chém}
+𦖑	ngi1{nghe}
+𪔠	ciung2{trống}
+𨀈	pek{bước}
+𪯗	sae1{tan}
+𫗒	oe1{ăn}
+𫂮	ki1{ghi}
+𨁪	teu3{dấu}
+𧺃	tu2{đỏ}
+𨖲	liae1{lên}
+𫃚	puk{vóc}
+𢚸	lung3{lòng}
+𡨹	tsy2{giữ}
+𣅅	nai1{nẫy}
+𡐙	teh{đất}
+㗒	ai1{ơi}
+𦤾	tae3{đến}
+𩩖	sung3{sống}
+𤌋	khuei3{khói}
+𪵯	lae1{làm}
+𥾽	bie1{bền}
+𤇨	phei1{phơi}
+𥙩	li3{lấy}
+𨑻	te1{đem}
+𥞖	kiung3{giống}
+𣅶	luk{lúc}
+𬩢	khik{khắp}
+𨖧	mau1{mau}
+𢋴	ti3{dưới}
+𡎝	giu2{cõi}
+𩂀	koe1{cơn}
+𨤔	vi2{vẻ}
+𨁧	nei1{noi}
+𦀼	nei3{nối}
+椥	tsy1{tre}
+𤐠	luk{luộc}
+仉	ki2{kẻ}
+𢄂	zu3{chợ}
+哿	ka2{cả}
+𰐁	long1{làng}
+𡸇	diao1{đèo}
+𢵩	dei3{dội}
+𨷯	kei2{cửa}
+𠸛	siae1{tên}
+𨊋	ma2{mẩy}
+𦝄	cieng1{trăng}
+𣴓	gie3{kạn}
+𥯌	tsy1{tre}
+𣒱	chiu1{xoài}
+𣴜	thok{thác}
+
+𨷈𢆥	mae1 ne1
+𡨸喃	zy3 ne1
+㗂越	sang2 yoeh
+雄王	yung1 yong1
+鴻龐氏	wung1 bong1 zy2
+鴻龐	wung1 bong1
+甌駱	eu1 lok
+甌雒	eu1 lok
+雒鴻	lok wung1
+𠄩婆	hai1 bou1
+𠄩婆徵	hai1 bou1 cieng1
+二徵夫人	ni3 cieng1 fu1 ning1
+徵側	cieng1 tsek
+徵貳	cieng1 ni3
+趙氏貞	jiau2 zy2 cieng1
+趙嫗	jiau2 iu3
+趙貞娘	jiau2 cieng1 niang1
+趙夫人	jiau2 fu1 ning1
+梅叔鸞	mei1 shiuk loe1
+梅黑帝	mei1 hek ti3
+馮興	vung1 hieng1
+布蓋大王	pu3 ka3 da3 yong1
+布蓋	pu3 ka3
+楊清	yang1 tshieng1
+楊庭藝	yang1 dieng1 ngi3
+楊正公	yang1 cieng3 kung1
+矯公羨	kiau2 kung1 zie3
+黎桓	li1 woe1
+黎大行	li1 da3 ghang1
+李太祖	li2 tha3 tsu2
+李公蘊	li2 kung1 iuing2
+陳太宗	jing1 tha3 tsung1
+陳日煚	jing1 nik kioeng2
+陳國峻	jing1 kuek siuing3
+陳興道	jing1 hieng1 dau2
+興道王	hieng1 dau2 yong1
+黎利	li1 li3
+黎太祖	li1 tha3 tsu2
+藍山起義	lae1 sae1 khi2 ngi3
+藍山	lae1 sae1
+玉洄	ngiuk wei1
+棟多	tung3 tou1
+白藤江	bak deng1 kong1
+麊泠	mi1 lieng1
+萬劫	mae3 kieh
+庯坊	pu1 fong1
+圭鄉	kui1 hiang1
+𡽫滝	noeng3 sung1
+𡽫𡶀	noeng3 nei3
+𡽫渃	noeng3 niak
+𡽫渃南民南傳𠁀	noeng3 niak ne1 ming1 ne1 jioe1 dai3
+南國山河	ne1 kuek sae1 ghou1
+南國山河南帝居	ne1 kuek sae1 ghou1 ne1 ti3 kei1
+截然定分在天書	ziaeh nie1 dieng3 veng3 lai2 thiae1 shy1
+如何逆虜來侵犯	na1 gha1 ngiek lu2 lai1 tshing1 vae2
+汝等行看取敗虛	neo2 teng2 ghang1 khoe3 tshiu2 ba3 hei1
+
+昇龍
+柴棍
+沱灢
+檳椥
+滝哿
+滝𤐠
+仉𢄂
+𰐁榜
+𰐁坫
+𡸇𠀧𢵩
+𨷯夭
+傘圓山
+藍江
+亭榜
+慈廉
+懌望
+嫣決
+仉榾
+米池
+仉𨊋
+𠸛喃
+𡶀𠀧位
+扶董
+盛烈
+霑德江
+𤅷江
+三疊關
+成道寺
+板角	pae2 kok
+𣴜板角	thok pae2 kok
+
+芹苴	ging1 tshi1
+寧橋	nieng1 giau1
+海洲	hai2 cieu1
+安江	oe1 kong1
+婆地	bou1 di3
+淎艚	fung2 zau1
+北江	pek kong1
+北𣴓	pek gie3
+薄遼	bok liao1
+北寧	pek nieng1
+𤅶𥯌	pie2 tsy1
+歸仁	kiu1 ning1
+守油蔑	shieu2 yeu1 miaeh
+平福	bieng1 fuk
+垌𣒱	dung3 chiu1
+潘切	phoe1 tshiaeh
+歌毛	kou1 mau1
+得勒	tek lek
+班迷屬	pae1 mi1 zhiuk
+得農	tek nung1
+奠邊	diae3 piae1
+垌狔	dung3 ni1
+邊和	piae1 ghou1
+垌塔	dung3 thaeh
+高嶺	kau1 lieng2
+嘉萊	ko1 lai1
+坡梨俱	phou1 li1 kiu1
+河楊	ghou1 yang1
+府里	fu2 li2
+河靜	ghou1 zieng2
+後江	gheu2 kong1
+渭清	yu3 tshieng1
+慶和	khieng3 ghou1
+堅江	kiae1 kong1
+瀝架	liek ko3
+崑嵩	kueng1 siung1
+林同	ling1 dung1
+多樂	tou1 lok
+諒山	liang3 sae1
+隆安	lung1 oe1
+南定	ne1 dieng3
+乂安	ngi3 oe1
+寧平	nieng1 bieng1
+寧順	nieng1 zhiuing3
+潘郎	phoe1 long1
+塔占	thaeh cie3
+富壽	fu3 zhieu3
+越池	yoeh dzy1
+富安	fu3 oe1
+綏和	siu1 ghou1
+廣平	kuong2 bieng1
+洞海	dung3 hai2
+廣南	kuong2 ne1
+三岐	sae1 gi1
+廣義	kuong2 ngi3
+廣寧	kuong2 nieng1
+下龍	gho3 lung1
+廣治	kuong2 dzy3
+朔𦝄	siok cieng1
+山羅	sae1 lou1
+清化	tshieng1 huo3
+承天化	zhieng1 thiae1 huo3
+前江	ziae1 kong1
+美湫	mi2 tshieu1
+茶榮	dzo1 yoeng1
+宣光	sioe1 kuong1
+永隆	yoeng2 lung1
+永福	yoeng2 fuk
+永安	yoeng2 oe1
+安沛	oe1 phei3
+
+圭茹
+莊寨
+旬禮
+現面
+解智
+少寸
+倖面
+真方
+貴位
+古傳
+玄話
+妥滿
+歷事
+關重	kuae1 jiung2
+兆富
+秭富
+熱計
+魔陣
+生學
+門學
+中平	ciung1 bieng1
+美品
+剖術
+異應	yi3 ieng3
+欠聽
+微蟲
+及日
+與料
+演壇
+生素
+武堂
+義地
+口裝
+傳形
+發聲
+活形
+附題
+翻音
+視實
+醫佐
+藝士
+歌士
+樂士	ngok zy2
+詩士
+牙士
+畫士
+議士
+寨監	za3 kae1
+難人	nae3 ning1
+特攻
+病院
+外例
+員職
+經月
+海分	hai2 veng3
+管教	kuoe2 kao3
+審美院
+翻音
+關係情慾
+濫用情慾
+多方便
+方便交通
+
+眾居
+閻王星
+
+衣坡儒
+弗朗沙
+富浪沙
