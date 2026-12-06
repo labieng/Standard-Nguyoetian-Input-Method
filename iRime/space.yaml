@@ -1,0 +1,31 @@
+__build_info:
+  rime_version: 1.17.0
+config_version: 2.0
+emoticon: default
+emoticon_dir: "emoticons/"
+font: default
+font_dir: "fonts/"
+global_keyboard_menu:
+  - function_common_open_vip
+  - function_common_speech_recognition
+  - eisu_toggle_emoji
+  - eisu_toggle_clip_board
+  - eisu_toggle_cut_quick_panel
+  - eisu_toggle_clear_quick_panel
+  - eisu_toggle_status_bar_board
+haptic: system
+haptic_dir: "haptics/"
+haptics_on: true
+haptics_volume: 1
+schema: "bim-pinyin"
+schema_dir: "schemas/"
+schema_id: rime_ice_26
+sound_effect: default
+sound_on: false
+sound_volume: 0
+speech: volcengine
+speech_dir: "speeches/"
+symbol: default
+symbol_dir: "symbols/"
+theme: default
+theme_dir: "themes/"
