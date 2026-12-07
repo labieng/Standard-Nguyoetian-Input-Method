@@ -23,11 +23,11 @@
 #	* opencc - 開放中文轉換
 #		 http://code.google.com/p/opencc/
 #
-# 版本號：26.3.12
+# 版本號：26.12.07
 
 ---
 name: zioephieng.thaicieu
-version:	"2026.3.12"
+version:	"2026.12.07"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -36,9 +36,9 @@ use_preset_vocabulary: true
 
 饐餲
 饐爻
-饐脱	i3 theh
+饐脱	i3 theh4
 餲爻
-餲脱	i3 theh
+餲脱	i3 theh4
 
 尋摗
 竹薒
@@ -390,7 +390,7 @@ use_preset_vocabulary: true
 四向
 四圈
 董牢
-街都	ka1 taeh
+街都	ka1 taeh4
 後背
 羊欄
 頭圈
@@ -438,8 +438,8 @@ use_preset_vocabulary: true
 閑時
 下世
 古時節
-夜都	ya3 taeh
-日都	nik taeh
+夜都	ya3 taeh4
+日都	nik4 taeh4
 天亮曉
 天亮星
 頭套
@@ -637,7 +637,7 @@ use_preset_vocabulary: true
 倦人
 䐁臉
 正是光
-都加都	taeh ko1 taeh
+都加都	taeh4 ko1 taeh4
 屋稅
 稅屋
 做隊
@@ -1054,7 +1054,7 @@ use_preset_vocabulary: true
 肥肉
 肥胖奶
 肥勺
-肥皂泛	bi1 zau2 vaeh
+肥皂泛	bi1 zau2 vaeh4
 皮蛋
 皮袋
 皮吸
@@ -5964,7 +5964,7 @@ use_preset_vocabulary: true
 洋芋子
 洋皂
 洋皂盒
-洋皂泛	yang1 zau2 vaeh
+洋皂泛	yang1 zau2 vaeh4
 陽珓
 陽曆過年
 楊梅瘡
@@ -6442,7 +6442,7 @@ use_preset_vocabulary: true
 孃舅
 阿舅
 孃妗	niang1 ging1
-阿妗	ak ging1
+阿妗	ak4 ging1
 姑孃
 姑夫
 姑丈
@@ -7791,10 +7791,10 @@ use_preset_vocabulary: true
 地栿頭
 島地頭
 家生貨
-蹔蝍	zae3 tsik
+蹔蝍	zae3 tsik4
 口灠水	kheu2 lae2 shiu2
-攔扎下	laeh tsaeh gho2
-攔胳肢	laeh kok tsy1
+攔扎下	laeh4 tsaeh4 gho2
+攔胳肢	laeh4 kok4 tsy1
 鉸剪	kao1 tsie2
 㵾水	tsheng3 shiu2
 蟹骹	ha2 khao1
@@ -7805,26 +7805,26 @@ use_preset_vocabulary: true
 許瑲	
 手䘼	
 蝤蛑	
-是我	zek ngou2
-是汝	zek ni2
-是汝	zek neo2
-是渠	zek gei1
-是渠	zek geo1
-是佢	zek gei1
+是我	zek4 ngou2
+是汝	zek4 ni2
+是汝	zek4 neo2
+是渠	zek4 gei1
+是渠	zek4 geo1
+是佢	zek4 gei1
 佢倈	gei1 la1
 佢儂	gei1 nung1
 渠儂	gei1 nung1
 渠儂	geo1 nung1
-佢都	gei1 taeh
-渠都	gei1 taeh
-渠都	geo1 taeh
-汝都	gei1 taeh
-我都	ngou2 taeh
+佢都	gei1 taeh4
+渠都	gei1 taeh4
+渠都	geo1 taeh4
+汝都	gei1 taeh4
+我都	ngou2 taeh4
 汝儂	ni2 nung1
 汝儂	neo2 nung1
 我儂	ngou2 nung1
-佢個	gei1 keh
-佢倈個	gei1 la1 keh
+佢個	gei1 keh4
+佢倈個	gei1 la1 keh4
 磉礎	
 埲塵	
 打降	

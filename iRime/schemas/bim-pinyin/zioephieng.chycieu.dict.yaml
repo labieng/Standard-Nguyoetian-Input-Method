@@ -23,11 +23,11 @@
 #	* opencc - 開放中文轉換
 #		 http://code.google.com/p/opencc/
 #
-# 版本號：24.8.2
+# 版本號：26.12.07
 
 ---
 name: zioephieng.chycieu
-version:	"2024.8.2"
+version:	"26.12.07"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -963,12 +963,12 @@ use_preset_vocabulary: true
 心口頭	
 #懷□	
 #懷□	
-朏臀	khuek doeng1
-朏臀穿	khuek doeng1 chioe1
+朏臀	khuek4 doeng1
+朏臀穿	khuek4 doeng1 chioe1
 屁股穿	
 屁股穿洞	
-朏臀洞	khuek doeng1 dung3
-朏臀孔	khuek doeng1 khung2
+朏臀洞	khuek4 doeng1 dung3
+朏臀孔	khuek4 doeng1 khung2
 髎子	
 尿奶	
 老八	
@@ -1077,7 +1077,7 @@ use_preset_vocabulary: true
 拐骹	
 蹺腳	
 撇腳	
-跛腳	pa2 kiak
+跛腳	pa2 kiak4
 
 #蝦背	
 #□背	
@@ -1438,8 +1438,8 @@ use_preset_vocabulary: true
 田圈	diae1 khioe1
 田耙	
 樵刀	
-樵䥛	ziau1 kiaeh
-樵鍥	ziau1 kiaeh
+樵䥛	ziau1 kiaeh4
+樵鍥	ziau1 kiaeh4
 鉤刀	
 刈ㄦ	
 鐮鍥ㄦ	
@@ -1548,17 +1548,17 @@ use_preset_vocabulary: true
 項頸領	ghong2 kieng2 lieng2
 頭頸領	deu1 kieng2 lieng2
 圍領	yu1 lieng2
-攔腰片	laeh iau1 phiae3
-攔身裙	laeh shing1 giuing1
-攔裙	laeh giuing1
-攔腰裙	laeh iau1 giuing1
-攔腰	laeh iau1
+攔腰片	laeh4 iau1 phiae3
+攔身裙	laeh4 shing1 giuing1
+攔裙	laeh4 giuing1
+攔腰裙	laeh4 iau1 giuing1
+攔腰	laeh4 iau1
 腰裙	iau1 giuing1
-攔腰布	laeh iau1 pu3
+攔腰布	laeh4 iau1 pu3
 	
 #18.起居行爲	
-捾起	uoeh khi2
-捾起	uaeh khi2
+捾起	uoeh4 khi2
+捾起	uaeh4 khi2
 到徛	tau3 gai2
 起徛	khi2 gai2
 #爬□	
@@ -1793,8 +1793,8 @@ use_preset_vocabulary: true
 	
 咥飯	
 食飯	
-夾菜	kaeh tshai3
-夾菜	gaeh tshai3
+夾菜	kaeh4 tshai3
+夾菜	gaeh4 tshai3
 #□菜	
 	
 倒酒	
@@ -1947,9 +1947,9 @@ use_preset_vocabulary: true
 
 	
 #23.學校行爲	
-批鉛筆	phi1 khae1 pik
-𠜱鉛筆	phi1 khae1 pik
-㓟鉛筆	phi1 khae1 pik
+批鉛筆	phi1 khae1 pik4
+𠜱鉛筆	phi1 khae1 pik4
+㓟鉛筆	phi1 khae1 pik4
 	
 繪畫	
 畫圖畫	
@@ -2305,7 +2305,7 @@ use_preset_vocabulary: true
 壞相	
 難相	
 難瞭	nae1 liao1
-#㽺	hik/hiek
+#㽺	hik/hiek4
 	
 	
 	
