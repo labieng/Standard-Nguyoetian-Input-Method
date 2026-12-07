@@ -23,11 +23,11 @@
 #	* opencc - 開放中文轉換
 #		 http://code.google.com/p/opencc/
 #
-# 版本號：24.10.4
+# 版本號：26.12.07
 
 ---
 name: zioephieng.uengcieu
-version:	"2024.10.4"
+version:	"2026.12.07"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -38,20 +38,20 @@ use_preset_vocabulary: true
 
 ###1 天文氣象
 
-太陽佛	tha3 yang1 vek
-熱頭	nieh deu1
+太陽佛	tha3 yang1 vek4
+熱頭	nieh4 deu1
 太陽光	tha3 yang1 kuong1
-太陽佛下	tha3 yang1 vek gho2
-月光佛	ngioeh kuong1 vek
+太陽佛下	tha3 yang1 vek4 gho2
+月光佛	ngioeh4 kuong1 vek4
 橫河	wang1 ghou1
 星過渡	sieng1 kou3 du3
 掃帚星	sau3 cieu2 sieng1
 天光曉	thiae1 kuong1 hiao2
 地藏王轉肩	di3 zong3 yong1 cioe2 kiae1
-太陽佛畀天狗喫爻	tha3 yang1 vek pek thiae1 keu2 khiek ghao1
-太陽佛乞天狗喫爻	tha3 yang1 vek khik thiae1 keu2 khiek ghao1
-月光佛畀天狗喫爻	ngioeh kuong1 vek pek thiae1 keu2 khiek ghao1
-月光佛乞天狗喫爻	ngioeh kuong1 vek pek thiae1 keu2 khiek ghao1
+太陽佛畀天狗喫爻	tha3 yang1 vek4 pek4 thiae1 keu2 khiek4 ghao1
+太陽佛乞天狗喫爻	tha3 yang1 vek4 khik4 thiae1 keu2 khiek4 ghao1
+月光佛畀天狗喫爻	ngioeh4 kuong1 vek4 pek4 thiae1 keu2 khiek4 ghao1
+月光佛乞天狗喫爻	ngioeh4 kuong1 vek4 pek4 thiae1 keu2 khiek4 ghao1
 烏雲	u1 yuing1
 打風	tang2 fung1
 頂頭風	tieng2 deu1 fung1
@@ -62,50 +62,50 @@ use_preset_vocabulary: true
 風颸	fung1 tshy1
 暴頭	pau3 deu1
 風靜爻	fung1 zieng2 ghao1
-風靜落	fung1 zieng2 lok
+風靜落	fung1 zieng2 lok4
 響雷	hiang2 lei1
-響佛	hiang2 vek
-龍爍起	lung1 shiak khi2
-爍龍	shiak lung
-爍電	shiak diae3
-落雨	lok yu2
+響佛	hiang2 vek4
+龍爍起	lung1 shiak4 khi2
+爍龍	shiak4 lung
+爍電	shiak4 diae3
+落雨	lok4 yu2
 潒河	ziang2 ghou1
-落潒河	lok ziang2 ghou1
+落潒河	lok4 ziang2 ghou1
 雨毛絲ㄦ	yu2 mau1 sy1 ng1
 雨毛颸	yu2 mau1 tshy1
 雨毛坌	yu2 mau1 beng3
 汏浪	da3 long3
 汏浪天	da3 long3 thiae1
-落落晴晴	lok lok zieng1 zieng1
+落落晴晴	lok4 lok4 zieng1 zieng1
 雨靜爻	yu2 zieng2 ghao1
-雨落歇罷	yu2 lok hieh ba2
-乞雨淋爻	khik yu2 ling1 ghao1
-畀雨淋爻	pek yu2 ling1 ghao
+雨落歇罷	yu2 lok4 hieh4 ba2
+乞雨淋爻	khik4 yu2 ling1 ghao1
+畀雨淋爻	pek4 yu2 ling1 ghao
 雨水	yu2 shiu2
-落雪	lok sioeh
-雪落起	sioeh lok khi2
-雪煬爻	sioeh yang1 ghao1
+落雪	lok4 sioeh4
+雪落起	sioeh4 lok4 khi2
+雪煬爻	sioeh4 yang1 ghao1
 降霜	kong3 shiong1
 霜降起	shiong1 kong3 khi2
-冰結起	pieng1 kiaeh khi2
-霜冰結起	shiong1 pieng1 kiaeh khi2
+冰結起	pieng1 kiaeh4 khi2
+霜冰結起	shiong1 pieng1 kiaeh4 khi2
 冰煬爻	pieng1 yang1 ghao1
 銀綰ㄦ	nging1 uae2 ng1
 掛銀綰ㄦ	kuo3 nging1 uae2 ng1
-龍雹	lung1 bok
-雪𩂨子	sioeh sak tsy2
+龍雹	lung1 bok4
+雪𩂨子	sioeh4 sak4 tsy2
 露水	lu3 shiu2
 霧露
 霧露發起
-發幔	faeh moe3
+發幔	faeh4 moe3
 幔重	moe3 jiung2
 掛鱟	kuo3 heu3
 天氣	thiae1 khi3
 天時	thiae1 zy1
-天色	thiae1 sek
-天色晴	thiae1 sek zieng1
+天色	thiae1 sek4
+天色晴	thiae1 sek4 zieng1
 陰時天	ing1 zy1 thiae1
-落雨天	lok yu2 thiae1
+落雨天	lok4 yu2 thiae1
 鱟天	heu3 thiae1
 濘風天	nieng3 fung1 thiae1
 乾旱	koe1 ghoe2
@@ -115,9 +115,9 @@ use_preset_vocabulary: true
 
 ###2 地理
 
-落垟	lok yang1
+落垟	lok4 yang1
 世界	shi3 ka3
-種幾仂世界	ciung3 ki2 lek shi3 ka3
+種幾仂世界	ciung3 ki2 lek4 shi3 ka3
 空地	khung1 di3
 空坦	khung1 dae3
 荒地	huong1 di3
@@ -127,7 +127,7 @@ use_preset_vocabulary: true
 田岸	diae1 ngoe3
 草坦	tshau2 dae3
 平地	bieng1 di3
-河夾ㄦ	ghou1 kaeh ng1
+河夾ㄦ	ghou1 kaeh4 ng1
 河臀	ghou1 doeng2
 河灘	ghou1 thae1
 河股	ghou1 ku2
@@ -139,7 +139,7 @@ use_preset_vocabulary: true
 塘股	dong1 ku2
 河塘	ghou1 dong1
 陡門	teu2 meng1
-水溝瀆	shiu2 keu1 duk
+水溝瀆	shiu2 keu1 duk4
 水潭	shiu2 de1
 水池	shiu2 dzy1
 池塘	dzy1 dong1
@@ -150,21 +150,21 @@ use_preset_vocabulary: true
 潮水	jiau1 shiu2
 漲潮	ciang2 jiau1
 潮漲起	jiau1 ciang2 khi2
-落潮	lok jiau1
+落潮	lok4 jiau1
 潮平去	jiau1 bieng1 khei3
-潮落去	jiau1 lok khei3
+潮落去	jiau1 lok4 khei3
 山水	sae1 shiu2
 水泡鈴	shiu2 phao3 lieng1
-石頭	zhiek deu1
-石頭子ㄦ	zhiek deu tsy2 ng1
-石板卵	zhiek pae2 leng2
-石板卵卵	zhiek pae2 leng2 leng2
-石頭	zhiak deu1
-石頭子ㄦ	zhiak deu tsy2 ng1
-石板卵	zhiak pae2 leng2
-石板卵卵	zhiak pae2 leng2 leng2
+石頭	zhiek4 deu1
+石頭子ㄦ	zhiek4 deu tsy2 ng1
+石板卵	zhiek4 pae2 leng2
+石板卵卵	zhiek4 pae2 leng2 leng2
+石頭	zhiak4 deu1
+石頭子ㄦ	zhiak4 deu tsy2 ng1
+石板卵	zhiak4 pae2 leng2
+石板卵卵	zhiak4 pae2 leng2 leng2
 磚坯	cioe1 phei1
-磚頭橛	cioe1 deu1 gioeh
+磚頭橛	cioe1 deu1 gioeh4
 瓦礫爿ㄦ	nguo2 like bae1 ng1
 瓦礫爿鋒	nguo2 like bae1 fung1
 水門汀	shiu2 meng1 thieng1
@@ -178,35 +178,35 @@ use_preset_vocabulary: true
 糞掃塘	feng3 sau3 dong1
 爛糊泥	lae3 wu1 ni1
 爛糊泥塊	lae3 wu1 ni1 khuei3
-泥坺	ni1 vaeh
+泥坺	ni1 vaeh4
 黃泥	wong1 ni1
 黃金	wong1 king1
 土墩	thu2 toeng1
 半山腰	poe3 sae1 iau1
-山腳	sae1 kiak
+山腳	sae1 kiak4
 山坳	sae1 ao1
 山彎	sae1 uae1
 山丼	sae1 te2
 山澸	sae1 te2
-山峽	sae1 ghaeh
-山峽	sae1 gaeh
-山陿	sae1 ghaeh
-山陿	sae1 gaeh
+山峽	sae1 ghaeh4
+山峽	sae1 gaeh4
+山陿	sae1 ghaeh4
+山陿	sae1 gaeh4
 洋油	yang1 yeu1
 汽油	khi3 yeu1
 戤士林	ga3 zy2 ling1
-石灰	zhiek huei1
+石灰	zhiek4 huei1
 蠣灰	li3 huei1
-白玉	bak ngiuk
+白玉	bak4 ngiuk4
 細蠣灰ㄦ	si3 li3 huei1 ng1
-小白玉	siau2 bak ngiuk
+小白玉	siau2 bak4 ngiuk4
 生火	sang1 hou2
 火種星	hou2 ciung2 sieng1
-火燭	hou2 ciuk
-火燭燒起	hou2 ciuk shiao1 khi2
-馬鋼鐵	mo2 kong1 thiaeh
+火燭	hou2 ciuk4
+火燭燒起	hou2 ciuk4 shiao1 khi2
+馬鋼鐵	mo2 kong1 thiaeh4
 生鏽	sang1 sieu3
-吸鐵石	hik thiaeh zhiek
+吸鐵石	hik4 thiaeh4 zhiek4
 外地	nga3 di3
 城底	zhieng1 ti2
 鄉下	hiang1 gho2
@@ -214,12 +214,12 @@ use_preset_vocabulary: true
 街路	ka1 lu3
 墟場	khei1 jiang1
 巷弄	ghong3 lung3
-巷弄峽	ghong3 lung3 ghaeh
-巷弄峽	ghong3 lung3 gaeh
-巷弄陿	ghong3 lung3 ghaeh
-巷弄陿	ghong3 lung3 gaeh
-轉彎角	cioe2 uae1 kok
-角落ㄦ	kok lok ng1
+巷弄峽	ghong3 lung3 ghaeh4
+巷弄峽	ghong3 lung3 gaeh4
+巷弄陿	ghong3 lung3 ghaeh4
+巷弄陿	ghong3 lung3 gaeh4
+轉彎角	cioe2 uae1 kok4
+角落ㄦ	kok4 lok4 ng1
 地方	di3 fong1
 地宕	di3 dong3
 陰溝	ing1 keu1
@@ -239,95 +239,95 @@ use_preset_vocabulary: true
 年初	niae1 tshu1
 年頭	niae1 deu1
 年底	niae1 ti2
-每一年	mei2 ik niae1
+每一年	mei2 ik4 niae1
 年加年	niae1 ko1 niae1
 成年	zhieng1 niae1
-十幾年	zhik ki2 niae1
+十幾年	zhik4 ki2 niae1
 多年	tou1 niae1
 好釐年	hau2 li1 niae1
 幾許年	ki2 hei2 niae1
-一兩年	ik liang2 niae1
-一二年	ik ni3 niae1
+一兩年	ik4 liang2 niae1
+一二年	ik4 ni3 niae1
 年成	niae1 zhieng1
-季節	kiu3 tsiaeh
-正月初一	cieng1 ngioeh tshu1 ik
-正月十五	cieng1 ngioeh zhik ngu2
-正月十五	cieng1 ngioeh zhik ng2
-元宵節	ngioe1 siau1 tsiaeh
-清明日	tshieng1 mieng1 nik
-重五日	jiung1 ngu2 nik
-重五日	jiung1 ng2 nik
-七月七	tshik ngioeh tshik
-七月半	tshik ngioeh poe3
-八月十五	paeh ngioeh zhik ngu2
-八月十五	paeh ngioeh zhik ng2
-九月九	kieu2 ngioeh kieu2
-冬節	tung1 tsiaeh
-冬節日	tung1 tsiaeh nik
+季節	kiu3 tsiaeh4
+正月初一	cieng1 ngioeh4 tshu1 ik4
+正月十五	cieng1 ngioeh4 zhik4 ngu2
+正月十五	cieng1 ngioeh4 zhik4 ng2
+元宵節	ngioe1 siau1 tsiaeh4
+清明日	tshieng1 mieng1 nik4
+重五日	jiung1 ngu2 nik4
+重五日	jiung1 ng2 nik4
+七月七	tshik4 ngioeh4 tshik4
+七月半	tshik4 ngioeh4 poe3
+八月十五	paeh4 ngioeh4 zhik4 ngu2
+八月十五	paeh4 ngioeh4 zhik4 ng2
+九月九	kieu2 ngioeh4 kieu2
+冬節	tung1 tsiaeh4
+冬節日	tung1 tsiaeh4 nik4
 廿四夜	niae3 sy3 ya3
-三十日	sae1 zhik nik
-三十年夜	sae1 zhik niae1 ya3
+三十日	sae1 zhik4 nik4
+三十年夜	sae1 zhik4 niae1 ya3
 三九年夜	sae1 kieu2 niae1 ya3
-三伏	sae1 vuk
-上個月日	zhiang3 keh ngioeh nik
-前個月日	ziae1 keh ngioeh nik
-下個月日	gho2 keh ngioeh nik
-本月	peng2 ngioeh
-正月	cieng1 ngioeh
+三伏	sae1 vuk4
+上個月日	zhiang3 keh4 ngioeh4 nik4
+前個月日	ziae1 keh4 ngioeh4 nik4
+下個月日	gho2 keh4 ngioeh4 nik4
+本月	peng2 ngioeh4
+正月	cieng1 ngioeh4
 星期兩	sieng1 gi1 liang2
 禮拜兩	li2 pa3 liang2
-星期日	sieng1 gi1 nik
+星期日	sieng1 gi1 nik4
 星期天	sieng1 gi1 thiae1
-禮拜日	li2 pa3 nik
-皇曆	wong1 liek
-陽曆	yang1 liek
-陰曆	ing1 liek
-閏月	niuing3 ngioeh
-月頭	ngioeh deu1
-月半	ngioeh poe3
-月底	ngioeh ti2
-月加月	ngioeh ko1 ngioeh
-幾月	ki2 ngioeh
-幾個月日	ki2 keh ngioeh nik
-好幾個月日	hau2 ki2 keh ngioeh nik
-個半月日	keh poe3 ngioeh nik
-該日	kai1 nik
-居日	kei1 nik
+禮拜日	li2 pa3 nik4
+皇曆	wong1 liek4
+陽曆	yang1 liek4
+陰曆	ing1 liek4
+閏月	niuing3 ngioeh4
+月頭	ngioeh4 deu1
+月半	ngioeh4 poe3
+月底	ngioeh4 ti2
+月加月	ngioeh4 ko1 ngioeh4
+幾月	ki2 ngioeh4
+幾個月日	ki2 keh4 ngioeh4 nik4
+好幾個月日	hau2 ki2 keh4 ngioeh4 nik4
+個半月日	keh4 poe3 ngioeh4 nik4
+該日	kai1 nik4
+居日	kei1 nik4
 明朝	mieng1 ciau1
-昨夜	zok ya3
-後日	gheu2 nik
-大後日	dou3 gheu2 nik
-前日	ziae1 nik
-大前日	dou3 ziae1 nik
-前幾日	ziae1 ki2 nik
-當日	tong1 nik
-日日	nik nik
-日加日	nik ko1 nik
-十幾天	zhik ki2 thiae1
-大半日	dou3 poe3 nik
-成日	zhieng1 nik
-透長日	theu3 jiang1 nik
-半日	poe3 nik
-一日	ik nik
-三日五日	sae1 nik ngu2 nik
-三日五日	sae1 nik ng2 nik
-日子	nik tsy2
-過日	kou3 nik
-時節	zy1 tsiaeh
-日裏	nik li2
-日地	nik di3
+昨夜	zok4 ya3
+後日	gheu2 nik4
+大後日	dou3 gheu2 nik4
+前日	ziae1 nik4
+大前日	dou3 ziae1 nik4
+前幾日	ziae1 ki2 nik4
+當日	tong1 nik4
+日日	nik4 nik4
+日加日	nik4 ko1 nik4
+十幾天	zhik4 ki2 thiae1
+大半日	dou3 poe3 nik4
+成日	zhieng1 nik4
+透長日	theu3 jiang1 nik4
+半日	poe3 nik4
+一日	ik4 nik4
+三日五日	sae1 nik4 ngu2 nik4
+三日五日	sae1 nik4 ng2 nik4
+日子	nik4 tsy2
+過日	kou3 nik4
+時節	zy1 tsiaeh4
+日裏	nik4 li2
+日地	nik4 di3
 夜裏	ya3 li2
 夜地	ya3 di3
 天光早	thiae1 kuong1 tsau2
 天光頭	thiae1 kuong deu1
 天光起	thiae1 kuong1 khi2
-天暗落	thiae1 e3 lok
+天暗落	thiae1 e3 lok4
 天光	thiae1 kuong1
-上半日	zhiang3 poe3 nik
-日晝	nik cieu3
-日晝陣	nik cieu3 jing3
-後半日	gheu2 poe3 nik
-下半日	gho2 poe3 nik
+上半日	zhiang3 poe3 nik4
+日晝	nik4 cieu3
+日晝陣	nik4 cieu3 jing3
+後半日	gheu2 poe3 nik4
+下半日	gho2 poe3 nik4
 閑昏屆	ghae1 hueng1 ka3
 閑昏頭	ghae1 hueng1 deu1
 閑昏邊	ghae1 hueng1 piae1
@@ -343,26 +343,26 @@ use_preset_vocabulary: true
 下半夜	gho2 poe3 ya3
 鐘頭	ciung1 deu1
 年把兩年	niae1 po2 liang2 niae1
-當原初	tong1 ngioeh tshu1
+當原初	tong1 ngioeh4 tshu1
 以早	yi2 tsau2
-早日	tsau2 nik
-一下ㄦ	ik gho3 ng1
-一下	ik gho3
+早日	tsau2 nik4
+一下ㄦ	ik4 gho3 ng1
+一下	ik4 gho3
 單下	tae1 gho3
 擂頭轉	lei3 deu1 cioe2
 礌	lei3
 礌頭轉	lei3 deu cioe2
-隔ㄦ	kak ng1
+隔ㄦ	kak4 ng1
 後半來	gheu2 poe3 lai1
 久後	kieu2 gheu2
 後來昶	gheu2 lai1 chiang3
 下來昶	gho2 lai1 chiang3
-早日	tsau2 nik	
+早日	tsau2 nik4	
 然介	neng1 ka3
 該然介	kai1 neng1 ka3
 居然介	kei1 neng1 ka3
 許然介	hei2 neng1 ka3
-一世	ik shi3
+一世	ik4 shi3
 盡世	zing2 shi3
 成世	zhieng1 shi3
 好乎長久	hau2 wu1 jiang1 kieu2
@@ -371,63 +371,63 @@ use_preset_vocabulary: true
 永也	yoeng2 gha2
 永後	yoeng2 gheu2
 長遠	jiang1 yoe2
-弗近	fek ging2
+弗近	fek4 ging2
 前竟	ziae1 kieng3
 居竟	kei1 kieng3
-下日	gho2 nik
-旁日	bong1 nik
-轉日	cioe2 nik
+下日	gho2 nik4
+旁日	bong1 nik4
+轉日	cioe2 nik4
 將來	tsiang1 lai1
 將來三	tsiang1 lai1 sae1
-日後	nik gheu2
+日後	nik4 gheu2
 
 ###C 農事農具
 
 種田	ciung3 diae1
-落垟	lok yang1
+落垟	lok4 yang1
 走田裏	tseu2 diae1 li2
 拖田	tha1 diae1
 犁田	li1 diae1
-割稻	koeh dau2
-早稻熟	tsau2 dau2 zhiuk
-晚稻熟	mae2 dau2 zhiuk
+割稻	koeh4 dau2
+早稻熟	tsau2 dau2 zhiuk4
+晚稻熟	mae2 dau2 zhiuk4
 下種	gho2 ciung2
-插田	tshaeh diae1
+插田	tshaeh4 diae1
 耘草	yuing1 tshau2
 摜稻	guae3 dau2
 打稻	tang2 dau2
-割麥	koeh mak
-斫柴	ciak za1
+割麥	koeh4 mak4
+斫柴	ciak4 za1
 昧火泥	mei3 hou2 ni1
 壅田	iung3 diae1
 壅壅	iung3 iung3
 茅坑	mao1 khang1
 壅桶	iung3 dung2
-壅勺	iung3 zhiak
-沓壅	deh iung3
+壅勺	iung3 zhiak4
+沓壅	deh4 iung3
 撿豬沙	kie2 tsy1 so1
 耙豬沙	bo1 tsy1 so1
 䣼水	liang3 shiu2
-踏水	deh shiu2
+踏水	deh4 shiu2
 掏水	dau1 shiu2
 水井	shiu2 tsieng2
 水車	shiu2 chio1
 車板	chio1 pae2
-牛軛	ngieu1 ak
-牛穿鼻	ngieu1 chioe1 bik
+牛軛	ngieu1 ak4
+牛穿鼻	ngieu1 chioe1 bik4
 犁楤	li1 tshung1
 犁尾巴	li1 mi2 po1
-犁鐴	li1 piek
+犁鐴	li1 piek4
 筢ㄦ	bo1 ng1
-稻鍥	dau2 kiaeh
-稻䥛	dau2 kiaeh
+稻鍥	dau2 kiaeh4
+稻䥛	dau2 kiaeh4
 彎刀	uae1 tau1
 稻桶	dau2 dung2
 風車	fung1 chio1
-石礌	zhiek lei3
-石礌	zhiak lei3
+石礌	zhiek4 lei3
+石礌	zhiak4 lei3
 碾米	nie2 mi2
-軋米	gaeh mi2
+軋米	gaeh4 mi2
 磨盤	mou1 boe1
 磨擔	mou1 tae1
 磨心	mou1 sing1
@@ -435,69 +435,69 @@ use_preset_vocabulary: true
 粉篩	feng2 sy1
 米篩	mi2 sa1
 粉篩	feng2 sa1
-番薯䉭	fae1 zhy3 lieh
-踏碓	deh tei3
+番薯䉭	fae1 zhy3 lieh4
+踏碓	deh4 tei3
 水碓	shiu2 tei3
 搗杵	tau2 chy2
 耙拏	bo1 no1
 鋤銖	zu1 zhiu1
-十字鎬	zhik zy3 kau2
+十字鎬	zhik4 zy3 kau2
 板鋤	pae2 zu1
-鐵板	thiaeh pae2
+鐵板	thiaeh4 pae2
 鏟草	tshae2 tshau2
-斫草	ciak tshau2
+斫草	ciak4 tshau2
 搗米	tau2 mi2
 柴刀	za1 tau1
 簟籮	diae2 lou1
-打繓	tang2 tsoeh
+打繓	tang2 tsoeh4
 扁擔	piae2 tae3
 楤擔	tshung1 tae3
 
 ###D 莊稼植物
 
-雜糧	zeh liang1
-小麥	siau2 mak
-大麥	dou3 mak
-麥䅴	mak sak
-麥芒	mak mong1
+雜糧	zeh4 liang1
+小麥	siau2 mak4
+大麥	dou3 mak4
+麥䅴	mak4 sak4
+麥芒	mak4 mong1
 唐稞	dong1 khou1
-花麥	huo1 mak
+花麥	huo1 mak4
 稻稈樁	dau2 koe2 ciong1
-稻䅴	dau2 sak
+稻䅴	dau2 sak4
 稻稈	dau2 koe2
 早稻	tsau2 dau2
 晚稻	mae2 dau2
-喫米	khiek mi2
-白兒	bak ng1
-早白	tsau2 bak
+喫米	khiek4 mi2
+白兒	bak4 ng1
+早白	tsau2 bak4
 金城	king1 zhieng1
 占城	cie1 zhieng1
 礱糠	lung1 khong1
-麥麩皮	mak fu1 bi1
-稴穀	ghae1 kuk
+麥麩皮	mak4 fu1 bi1
+稴穀	ghae1 kuk4
 穇子	tsheng1 tsy2
 茼子	tsheng1 tsy2
 棉花	mie1 huo1
-絡麻	lok mo1
+絡麻	lok4 mo1
 苧麻	dzy2 mo1
-粟麥	siuk mak
-包羅粟	pao1 lou1 siuk
-攀粟	phae1 siuk
-粟米	siuk mi2
-高粱粟	kau1 liang1 siuk
-落角生	lok kok sang1
-落花生	lok huo1 sang1
+粟麥	siuk4 mak4
+包羅粟	pao1 lou1 siuk4
+攀粟	phae1 siuk4
+粟米	siuk4 mi2
+高粱粟	kau1 liang1 siuk4
+落角生	lok4 kok4 sang1
+落花生	lok4 huo1 sang1
 生仁	sang1 ning1
-白豆	bak deu3
+白豆	bak4 deu3
 烏豆	u1 deu3
-麥麥酒	mak mak tsieu2
+麥麥酒	mak4 mak4 tsieu2
 豇豆	kong1 deu3
 紫帶豆	tsy2 ta3 deu3
-麥麥	mak mak
-麥豆	mak deu3
+麥麥	mak4 mak4
+麥豆	mak4 deu3
 淮豆	wa1 deu3
 蠶豆	ze1 deu3
-綠豆	luk deu3
+綠豆	luk4 deu3
 紅豆	wung1 deu3
 紅豆ㄦ	wung1 deu3 ng1
 扁豆	piae2 deu3
@@ -506,8 +506,8 @@ use_preset_vocabulary: true
 豆芽	deu3 ngo1
 芝麻	tsy1 mo1
 脂麻	tsy1 mo1
-太陽佛花	tha3 yang1 vek huo1
-太陽佛花子	tha3 yang1 vek huo1 tsy2
+太陽佛花	tha3 yang1 vek4 huo1
+太陽佛花子	tha3 yang1 vek4 huo1 tsy2
 蕃薯藤	fae1 zhy3 deng1
 番人芋	fae1 ning1 yu1
 楊梅芋	yang1 mei1 yu1
@@ -525,8 +525,8 @@ use_preset_vocabulary: true
 莧菜	hae3 tshai3
 菠薐菜	pou1 leng1 tshai3
 芥菜	ka3 tshai3
-小白菜	siau2 bak tshai3
-白菜	bak tshai3
+小白菜	siau2 bak4 tshai3
+白菜	bak4 tshai3
 球菜	gieu1 tshai3
 花菜	huo1 tshai3
 大頭菜	da3 deu1 tshai3
@@ -549,9 +549,9 @@ use_preset_vocabulary: true
 茄ㄦ	gia1 ng1
 番茄	fae1 gia1
 青椒	tshieng1 tsiau1
-辣椒	laeh tsiau1
-薄荷	bok ghou1
-木耳	muk ni2
+辣椒	laeh4 tsiau1
+薄荷	bok4 ghou1
+木耳	muk4 ni2
 甘蔗	ke1 cio3
 葫蘆	wu1 lu1
 蒲瓜	bu1 kuo1
@@ -565,7 +565,7 @@ use_preset_vocabulary: true
 西瓜	si1 kuo1
 瓜子	kuo1 tsy2
 西瓜子	si1 kuo1 tsy2
-木瓜	muk kuo1
+木瓜	muk4 kuo1
 瓜蒂	kuo1 ti3
 瓜心	kuo1 sing1
 天羅瓜絮	thiae1 lou1 kuo1 si3
@@ -586,34 +586,34 @@ use_preset_vocabulary: true
 圓眼	yoe1 ngae2
 荔枝	li3 tsy1
 冬筍	tung1 siuing2
-筍殼	siuing2 khok
-竹葉	ciuk yeh
-蔑黃	miaeh wong
-蔑青	miaeh tshieng1
-竹衣	ciuk i1
+筍殼	siuing2 khok4
+竹葉	ciuk4 yeh4
+蔑黃	miaeh4 wong
+蔑青	miaeh4 tshieng1
+竹衣	ciuk4 i1
 花心	huo1 sing1
-麥稈	mak koe2
-月月紅	ngioeh ngioeh wung1
+麥稈	mak4 koe2
+月月紅	ngioeh4 ngioeh4 wung1
 山茶花	sae1 dzo1 huo1
-指甲花	tsy2 kaeh huo1
+指甲花	tsy2 kaeh4 huo1
 雞冠花	ki1 kuoe1 huo1
-茉莉花	moeh li3 huo1
+茉莉花	moeh4 li3 huo1
 芙蓉	vu1 yung1
 芙蓉花	vu1 yung1 huo1
 菜園籬	tshai3 yoe1 li1
-摘花	tsak huo1
-摘花	tiek huo1
+摘花	tsak4 huo1
+摘花	tiek4 huo1
 栽花	tsai1 huo1
 樹林	zhiu3 ling1
 樹栽	zhiu3 tsai1
-樹葉	zhiu3 yeh
+樹葉	zhiu3 yeh4
 樹杈	zhiu3 tsho1
 樹根	zhiu3 keng1
 樹段	zhiu3 doe3
 樹頂	zhiu3 tieng2
-芽㑚玍出	ngo1 na3 nang1 chiuik
+芽㑚玍出	ngo1 na3 nang1 chiuik4
 栽樹	tsai1 zhiu3
-斫樹	ciak zhiu3
+斫樹	ciak4 zhiu3
 松樹	ziung1 zhiu3
 松樹	ziung1 zhiu3
 松樹毛	ziung1 zhiu3 mau1
@@ -628,16 +628,16 @@ use_preset_vocabulary: true
 橩子	gioeng2 tsy2
 苦楝樹	khu2 liae3 zhiu3
 桑樹	song1 zhiu3
-桑葉	song1 yeh
+桑葉	song1 yeh4
 桑樹棗ㄦ	song1 zhiu3 tsau2 ng1
 梧桐樹	ngu1 dung1 zhiu3
-白腳蟆衣	bak kiak mo1 i1
+白腳蟆衣	bak4 kiak4 mo1 i1
 黃狗孿孿	wong1 keu2 lioe1 lioe1
 草子	tshau2 tsy2
 
 ###E 牲畜動物
 
-六畜	luk chiuk
+六畜	luk4 chiuk4
 馬ㄦ	mo2 ng1
 牛牯	ngieu1 ku2
 牛娘	ngieu1 niang1
@@ -653,7 +653,7 @@ use_preset_vocabulary: true
 草狗娘ㄦ	tshau2 keu2 niang1 ng1
 狗ㄦ	keu2 ng1
 哈巴狗	ha1 bo1 keu2
-發惶狗	faeh wong1 keu2
+發惶狗	faeh4 wong1 keu2
 羊ㄦ	yang1 ng1
 羊兒	yang1 ni1
 貓ㄦ	mao1 ng1
@@ -673,31 +673,31 @@ use_preset_vocabulary: true
 狐狸	wu1 li1
 貓狸	mao1 li1
 老鼠黃	lau2 tshy2 wong1
-老鼠皮翼	lau2 tshy2 bi1 yek
-皮翼	bi1 yek
+老鼠皮翼	lau2 tshy2 bi1 yek4
+皮翼	bi1 yek4
 鳥ㄦ	tiao2 ng1
 嘴嘴	tsy2 tsy2
-叫嘴夾	kiao3 tsy2 kaeh
-腳爪	kiak tsao2
+叫嘴夾	kiao3 tsy2 kaeh4
+腳爪	kiak4 tsao2
 尾巴	mi2 po1
-腳蹄	kiak di1
+腳蹄	kiak4 di1
 鳥ㄦ窠	tiao2 ng1 khou1
 燕ㄦ	iae3 ng1
 斑鳩	pae1 kieu1
-白鴿	bak keh
+白鴿	bak4 keh4
 雕鷹	tiao1 ieng1
 鸕鶿	lu1 zy1
 鸚鵡	ang1 mu2
 鸚哥	ang1 kou1
 野雞	ya2 ki1
-逐萑	jiuk woe1
-老逐	lau2 jiuk
-喜鵲	hi2 tshiak
-八哥ㄦ	paeh kou1 ng1
+逐萑	jiuk4 woe1
+老逐	lau2 jiuk4
+喜鵲	hi2 tshiak4
+八哥ㄦ	paeh4 kou1 ng1
 天雁鵝	thiae1 ngae3 ngou1
 老鴉	lau2 o1
-雀ㄦ	tsiak ng1
-喫穀雀ㄦ	khiek kuk tsiak ng1
+雀ㄦ	tsiak4 ng1
+喫穀雀ㄦ	khiek4 kuk4 tsiak4 ng1
 雞ㄦ	ki1 ng1
 雄雞	yung1 ki1
 草雞	tshau2 ki1
@@ -705,15 +705,15 @@ use_preset_vocabulary: true
 雞娘	ki1 niang1
 草雞ㄦ	tshau2 ki1 ng1
 雞冠	ki1 kuoe1
-雞腳爬	ki1 kiak bo1
+雞腳爬	ki1 kiak4 bo1
 生卵	sang1 leng2
 伏雞ㄦ	bu3 ki1 ng1
 賴伏雞	la3 bu3 ki1
-雄鴨	yung1 aeh
-草鴨	tshau2 aeh
-番鴨	fae1 aeh
-鴨ㄦ	aeh ng1
-野鴨	ya2 aeh
+雄鴨	yung1 aeh4
+草鴨	tshau2 aeh4
+番鴨	fae1 aeh4
+鴨ㄦ	aeh4 ng1
+野鴨	ya2 aeh4
 野水雞ㄦ	ya2 shiu2 ki1 ng1
 雁鵝	ngae3 ngou1
 鯽魚
@@ -725,19 +725,19 @@ use_preset_vocabulary: true
 烏狼	u1 long1
 烏莨	u1 long1
 鯉魚
-鰨鰻	thaeh moe1
+鰨鰻	thaeh4 moe1
 鰻魚
 河鰻	ghou1 moe1
-鱸甲	lu1 kaeh
+鱸甲	lu1 kaeh4
 蛇魚
 鮎魚
-白小鬼	bak siau2 kiu2
+白小鬼	bak4 siau2 kiu2
 包頭魚
 金魚
 章魚
 望潮ㄦ	mong3 jiau1 ng1
 魷魚
-烏賊	u1 zek
+烏賊	u1 zek4
 章舉	ciang1 kei2
 墨魚脯
 螟脯	mieng1 fu2
@@ -751,11 +751,11 @@ use_preset_vocabulary: true
 釣魚竿ㄦ
 漁簍
 駭蛇	gha2 zhio1
-蛇蛐	zhio1 khiuk
-蛇蛐ㄦ	zhio1 khiuk ng1
+蛇蛐	zhio1 khiuk4
+蛇蛐ㄦ	zhio1 khiuk4 ng1
 五爪龍
-白蟻龍	bak ngi2 lung1
-白蟻龍	bak nga2 lung1
+白蟻龍	bak4 ngi2 lung1
+白蟻龍	bak4 nga2 lung1
 烏龜	u1 kiu1
 團魚
 蟶子	chieng1 tsy2
@@ -789,44 +789,44 @@ use_preset_vocabulary: true
 虎蟻	hu2 nga2
 伙蟻	hou2 ngi2
 伙蟻	hou2 nga2
-白蟻	bak ngi2
-白蟻	bak nga2
+白蟻	bak4 ngi2
+白蟻	bak4 nga2
 土狗	thu2 keu2
-毛蛓蝲	mau1 tshy3 laeh
+毛蛓蝲	mau1 tshy3 laeh4
 飯竈雞ㄦ	vae3 tsau3 ki1 ng1
-膠蚻	kao1 zaeh
-膠蠽	kao1 zaeh
+膠蚻	kao1 zaeh4
+膠蠽	kao1 zaeh4
 蟑蜢	ciang1 mang2
 頭毛公公	deu1 mau1 kung1 kung1
 剪絹娘	tsie2 kioe3 niang1
-紡車蹹	fong2 chio1 deh
-紡車踏	fong2 chio1 deh
+紡車蹹	fong2 chio1 deh4
+紡車踏	fong2 chio1 deh4
 臭桶甏	chieu3 dung2 bang1
-蝴蝶	wu1 diaeh
-八腳蟹	paeh kiak ha2
+蝴蝶	wu1 diaeh4
+八腳蟹	paeh4 kiak4 ha2
 扁蟹	piae2 ha2
 康䘆	khong1 hie2
 蜈蚣	ngu1 kung1
 魚蚣
 絲網	sy1 mong2
 飛絲	fi1 sy1
-長腳蜂	jiang1 kiak fung1
-九里達	kieu2 li2 daeh
-蜜蜂	mik fung1
+長腳蜂	jiang1 kiak4 fung1
+九里達	kieu2 li2 daeh4
+蜜蜂	mik4 fung1
 蜂窠	fung1 khou1
-蜂蜜	fung1 mik
+蜂蜜	fung1 mik4
 燈蛾	teng1 ngou1
 火螢光光	hou2 yung1 kuong1 kuong1
 蜻蜓	tshieng1 dieng1
 蛵蜓	hieng1 dieng1
 知了	tsy1 liao2
-蟀蟀	siuik siuik
+蟀蟀	siuik4 siuik4
 蚊蟲	meng1 jiung1
-赤蟲	tshak jiung1
+赤蟲	tshak4 jiung1
 蛆蟲	tshi1 jiung1
-蝨子	sek tsy2
+蝨子	sek4 tsy2
 跳蚤	diao1 tsau2
-茭蝨	kao1 sek
+茭蝨	kao1 sek4
 蒼蠅	tshong1 yeng1
 污蒼	u1 tshong1
 蒼蠅螫	tshong1 yeng1 shio3
@@ -839,19 +839,19 @@ use_preset_vocabulary: true
 
 ###F 飲食
 
-伙食	hou2 zhiek
-喫天光	khiek thiae1 kuong1
-喫日晝	khiek nik cieu3
-煮日晝	cy2 nik cieu3
-喫閑昏	khiek ghae1 hueng1
-喫黃昏	khiek wong1 hueng1
+伙食	hou2 zhiek4
+喫天光	khiek4 thiae1 kuong1
+喫日晝	khiek4 nik4 cieu3
+煮日晝	cy2 nik4 cieu3
+喫閑昏	khiek4 ghae1 hueng1
+喫黃昏	khiek4 wong1 hueng1
 夜廚	ya3 jiu1
 點心	tiae2 sing1
-零食	lieng1 zhiek
-路食	lu3 zhiek
+零食	lieng1 zhiek4
+路食	lu3 zhiek4
 糖ㄦ	dong1 ng1
 飯飲	vae3 ing2
-粥飲	ciuk ing2
+粥飲	ciuk4 ing2
 水晶糕	shiu2 tsieng1 kau1
 糖糕	dong1 kau1
 鬆糕	sung1 kau1
@@ -860,24 +860,24 @@ use_preset_vocabulary: true
 陳飯	jing1 vae3
 卵飯	leng2 vae3
 炒卵飯	tshao2 leng2 vae3
-生硬粒	sang1 ngang3 lik
+生硬粒	sang1 ngang3 lik4
 飯生	vae3 sang1
-夾生飯	kaeh sang1 vae3
+夾生飯	kaeh4 sang1 vae3
 飛麵	fi1 miae3
 糊ㄦ	wu1 ng1
-麥雞ㄦ	mak ki1 ng1
+麥雞ㄦ	mak4 ki1 ng1
 鮮麵	sie1 miae3
 麵乾	miae3 koe1
-索麵	sok miae3
-索麵湯	sok miae3 thong1
+索麵	sok4 miae3
+索麵湯	sok4 miae3 thong1
 卵湯	leng2 thong1
 窖配	kao3 phei3
-葷個	hiuing1 keh
-素個	su3 keh
+葷個	hiuing1 keh4
+素個	su3 keh4
 暖鍋	noe2 kou1
 餡心	ghae2 sing1
 餡心	gae2 sing1
-實心包	zhik sing1 pao1
+實心包	zhik4 sing1 pao1
 獃大包	ngai1 dou3 pao1
 饅頭	moe1 deu1
 麵包	miae3 pao1
@@ -905,20 +905,20 @@ use_preset_vocabulary: true
 粉乾	feng2 koe1
 山粉	sae1 feng2
 炮稃	phao3 veu1
-肥肉	bi1 niuk
-精肉	tsieng1 niuk
-腳蹄	kiak di1
+肥肉	bi1 niuk4
+精肉	tsieng1 niuk4
+腳蹄	kiak4 di1
 髈蹄	phong2 di1
 豬肝	tsy1 koe1
 豬口近	tsy1 kheu2 ging2
 腰子	iau1 tsy2
 肚內	du2 nei3
 豬臟	tsy1 zong3
-豬血	tsy1 hioeh
-肉鬆	niuk sung1
-臘腸	laeh jiang1
+豬血	tsy1 hioeh4
+肉鬆	niuk4 sung1
+臘腸	laeh4 jiang1
 卵黃	leng2 wong1
-卵白	leng2 bak
+卵白	leng2 bak4
 卵清	leng2 tshieng1
 雞卵	ki1 leng2
 雞肫	ki1 ciuing1
@@ -937,8 +937,8 @@ use_preset_vocabulary: true
 澆頭	kiao1 deu1
 豬油	tsy1 yeu1
 麻油	mo1 yeu1
-落角生油	lok kok sang1 yeu1
-落花生油	lok huo1 sang1 yeu1
+落角生油	lok4 kok4 sang1 yeu1
+落花生油	lok4 huo1 sang1 yeu1
 菜油	tshai3 yeu1
 醬油	tsiang3 yeu1
 糖霜	dong1 shiong1
@@ -948,15 +948,15 @@ use_preset_vocabulary: true
 陰豆豉	ing1 deu3 zy3
 老酒	lau2 tsieu2
 燒酒	shiao1 tsieu2
-蜜林檎	mik ling1 ging1
-茶葉	dzo1 yeh
-茶葉渣	dzo1 yeh tso1
-發劑	faeh zi3
+蜜林檎	mik4 ling1 ging1
+茶葉	dzo1 yeh4
+茶葉渣	dzo1 yeh4 tso1
+發劑	faeh4 zi3
 冷水	lang2 shiu2
-暖個水	noe2 keh shiu2
+暖個水	noe2 keh4 shiu2
 溫暾湯	ueng1 thoeng1 thong1
 涌湯	yung2 thong1
-白滾湯	bak kueng2 thong1
+白滾湯	bak4 kueng2 thong1
 開水	khai1 shiu2
 冰條	pieng1 diao1
 煺雞	thei1 ki1
@@ -964,9 +964,9 @@ use_preset_vocabulary: true
 熯番茄	hoe3 fae1 gia1
 熯鬆糕	hoe3 sung1 kau1
 燣田螺	le1 diae1 lou1
-煠雞蛋	zaeh ki1 dae3
-搨餅	thaeh pieng2
-燘肉	huei2 niuk
+煠雞蛋	zaeh4 ki1 dae3
+搨餅	thaeh4 pieng2
+燘肉	huei2 niuk4
 茶濃	dzo1 niung1
 燒火	shiao1 hou2
 洗米	si2 mi2
@@ -977,15 +977,15 @@ use_preset_vocabulary: true
 
 ###G 服飾
 
-衣著	i1 ciak
+衣著	i1 ciak4
 縫衣裳	vung1 i1 zhiang1
 絎衣裳	ghong1 i1 zhiang1
 衣裳	i1 zhiang1
 汗衫ㄦ	ghoe3 sae1 ng1
 長衫	jiang1 sae1
 襯衫	tsheng3 sae1
-可克衫	khou2 khek sae1
-夾襖	kaeh au2
+可克衫	khou2 khek4 sae1
+夾襖	kaeh4 au2
 棉襖	mie1 au2
 皮襖	bi1 au2
 大衣	da3 i1
@@ -995,10 +995,10 @@ use_preset_vocabulary: true
 內衣	nei3 i1
 布衫頭	pu3 sae1 deu1
 絨衫	niung1 sae1
-刺絨衫	tshiek niung1 sae1
+刺絨衫	tshiek4 niung1 sae1
 雨衣	yu2 i1
 蓑衣	sou1 i1
-領甲ㄦ	lieng2 kaeh ng1
+領甲ㄦ	lieng2 kaeh4 ng1
 領褂ㄦ	lieng2 kuo3 ng1
 背心	pei1 sing1
 馬褂	mo2 kuo3
@@ -1014,23 +1014,23 @@ use_preset_vocabulary: true
 對襟	tei3 king1
 閯擺	so3 pa2
 下皮頭	gho2 bi1 deu1
-貼邊	thiaeh piae1
+貼邊	thiaeh4 piae1
 領頭	lieng2 deu1
 頭頸領	deu1 kieng2 lieng2
 衫袖	sae1 zieu3
-衫袖捋起	sae1 zieu3 loeh khi2
-衫袖紮起	sae1 zieu3 tsaeh khi2
-佮裏	keh li2
+衫袖捋起	sae1 zieu3 loeh4 khi2
+衫袖紮起	sae1 zieu3 tsaeh4 khi2
+佮裏	keh4 li2
 兜兜	teu1 teu1
 紐珠	nieu2 ciu1
 紐珠襻	nieu2 ciu1 phae3
-紐珠窟	nieu2 ciu1 khuek
+紐珠窟	nieu2 ciu1 khuek4
 帽幡ㄦ	mau3 fae1 ng1
-帽牐	mau3 zaeh
+帽牐	mau3 zaeh4
 草帽	tshau2 mau3
-學士帽	ghok zy2 mau3
+學士帽	ghok4 zy2 mau3
 帽頭ㄦ	mau3 deu1 ng1
-箬笠	niak lik
+箬笠	niak4 lik4
 灠䙔兜	lae2 eu1 teu1
 灠䙔ㄦ	lae2 eu1 ng1
 頭巾	deu1 king1
@@ -1043,48 +1043,48 @@ use_preset_vocabulary: true
 兩椏褲	liang2 o1 khu3
 褲襠	khu3 tong1
 褲腰	khu3 iau1
-褲腳	khu3 kiak
+褲腳	khu3 kiak4
 褲帶	khu3 ta3
 褲頭	khu3 deu1
 褲頭ㄦ	khu3 deu1 ng1
 單皮褲	tae1 bi1 khu3
 單褲	tae1 khu3
 單爿褲	tae1 bae1 khu3
-肚褡	du2 taeh
+肚褡	du2 taeh4
 飯單	vae3 tae1
-飯褡	vae3 taeh
+飯褡	vae3 taeh4
 圍身布	yu1 shing1 pu3
 布襴	pu3 lae1
 圍裙	yu1 giuing1
 捎馬袋	sao1 mo2 dai3
 尿布	siu1 pu3
-月經帶	ngioeh kieng1 ta3
+月經帶	ngioeh4 kieng1 ta3
 草鞋	tshau2 gha1
 鞋拖	gha1 tha1
 履鞋拖	li2 gha1 tha1
 涼鞋	liang1 gha1
 班鞋拖	pae1 gha1 tha1
-木屐板ㄦ	muk giek pae2 ng1
+木屐板ㄦ	muk4 giek4 pae2 ng1
 套鞋	thau3 gha1
 橡皮鞋套	ziang2 bi1 gha1 thau3
 鞋墊	gha1 diae3
 鞋㼭	gha1 diae3
 鞋楦	gha1 hioe3
-鞋拔	gha1 baeh
-刺鞋底	tshiek gha1 ti2
-鞋絔	gha1 pak
+鞋拔	gha1 baeh4
+刺鞋底	tshiek4 gha1 ti2
+鞋絔	gha1 pak4
 躺底	thong2 ti2
 鞋幫	gha1 pong1
-踏鞋幫	deh gha1 pong1
+踏鞋幫	deh4 gha1 pong1
 蹹鞋幫	deh1 gha1 pong1
 鞋面	gha1 mie3
-紗襪	so1 maeh
-長筩襪	jiang1 dung1 maeh
-長筒襪	jiang1 dung1 maeh
-短筩襪	toe2 dung1 maeh
-短筒襪	toe2 dung1 maeh
+紗襪	so1 maeh4
+長筩襪	jiang1 dung1 maeh4
+長筒襪	jiang1 dung1 maeh4
+短筩襪	toe2 dung1 maeh4
+短筒襪	toe2 dung1 maeh4
 綁腿	pong2 thei2
-腳紗	kiak so1
+腳紗	kiak4 so1
 毛巾	mau1 king1
 面巾	mie3 king1
 絨巾	niung1 king1
@@ -1095,12 +1095,12 @@ use_preset_vocabulary: true
 綰ㄦ	uae2 ng1
 簪ㄦ	tse1 ng1
 戒指	ka3 tsy2
-別針	bieh cing1
-㧙針	bieh cing1
-心頭㧙	sing1 deu1 bieh
+別針	bieh4 cing1
+㧙針	bieh4 cing1
+心頭㧙	sing1 deu1 bieh4
 丁香	tieng1 hiang1
 棒柱	bong2 jiu2
-司的克	sy1 tiek khek
+司的克	sy1 tiek4 khek4
 文明棒	meng1 mieng1 bong2
 煙筒	iae1 dung1
 煙筒杯ㄦ	iae1 dung1 pei1 ng1
@@ -1108,19 +1108,19 @@ use_preset_vocabulary: true
 手錶	shieu2 piau2
 掛錶	kuo3 piau3
 
-###H 房屋建築
+###H4 房屋建築
 
-起屋	khi2 uk
+起屋	khi2 uk4
 道壇	dau2 dae1
 天井	thiae1 tsieng2
 灰壇	huei1 dae1
 水泥壇	shiu2 ni1 dae1
 簟坦	diae2 dae3
-曬穀坦	sa3 kuk dae3
-屋裏	uk li2
-屋宕	uk dong3
-平屋	bieng1 uk
-矮屋ㄦ	a2 uk ng1
+曬穀坦	sa3 kuk4 dae3
+屋裏	uk4 li2
+屋宕	uk4 dong3
+平屋	bieng1 uk4
+矮屋ㄦ	a2 uk4 ng1
 洋房	yang1 bong1
 茅蓬廠	mao1 bung1 chiang2
 廠ㄦ	chiang2 ng1
@@ -1129,14 +1129,14 @@ use_preset_vocabulary: true
 軒間	hie1 kae1
 偏軒	phie1 hie1
 後宕	gheu2 dong3
-客廳	khak thieng1
-客宕ㄦ	khak dong3 ng1
+客廳	khak4 thieng1
+客宕ㄦ	khak4 dong3 ng1
 飯宕ㄦ	vae3 dong3 ng1
-鑊竈間	wok tsau3 kae1
+鑊竈間	wok4 tsau3 kae1
 廚房間	jiu1 bong1 kae1
 庰牆	bieng3 ziang1
 板障	pae2 ciang3
-隔柵	kak sae3
+隔柵	kak4 sae3
 牆圍	ziang1 yu1
 照屏	ciau3 bieng1
 封火牆	fung1 hou2 ziang1
@@ -1148,7 +1148,7 @@ use_preset_vocabulary: true
 豬欄	tsy1 lae1
 豬欄間	tsy1 lae1 kae1
 豬槽盂	tsy1 zau1 yu1
-豬食	tsy1 zhiek
+豬食	tsy1 zhiek4
 羊欄	yang1 lae1
 狗窠	keu2 khou1
 雞窠	ki1 khou1
@@ -1157,11 +1157,11 @@ use_preset_vocabulary: true
 雞𠥴	ki1 ghe1
 稻稈牆	dau2 koe2 ziang
 稻稈塘	dau2 koe2 dong1
-屋脊頭	uk tsiek deu1
-屋頂	uk tieng2
+屋脊頭	uk4 tsiek4 deu1
+屋頂	uk4 tieng2
 瓦背頭	nguo2 pei3 deu1
 瓦檐頭	nguo2 ye1 deu1
-屋檐頭	uk ye1 deu1
+屋檐頭	uk4 ye1 deu1
 掛漏	kuo3 leu3
 桁條	ghang1 diao1
 水㮰	shiu2 bi1
@@ -1169,7 +1169,7 @@ use_preset_vocabulary: true
 棟柱	tung3 jiu2
 磉礎	song2 tshu2
 頂層	tieng2 zeng1
-倒吸	tau2 hik
+倒吸	tau2 hik4
 榫頭	siuing2 deu1
 正門	cieng3 meng1
 門前門	meng1 ziae1 meng1
@@ -1179,7 +1179,7 @@ use_preset_vocabulary: true
 腰門ㄦ	iau1 meng1 ng1
 門檻	meng1 khae2
 門後	meng1 gheu2
-門角後	meng1 kok gheu2
+門角後	meng1 kok4 gheu2
 門閂	meng1 sae1
 大門	dou3 meng1
 間門	kae1 meng1
@@ -1194,48 +1194,48 @@ use_preset_vocabulary: true
 洋皮	yang1 bi1
 搖皮	yau1 bi1
 鎖匙開	sou2 zy1 khai1
-鎖匙劃	sou2 zy1 wak
+鎖匙劃	sou2 zy1 wak4
 樓上	leu1 zhiang3
 樓下	leu1 gho2
-樓閣ㄦ	leu1 kok ng1
+樓閣ㄦ	leu1 kok4 ng1
 瓦光	nguo2 kuong1
 陽臺	yang1 dai1
 平臺	bieng1 dai1
 曬棚	sa3 bang1
 樓梯	leu1 thi1
-踏步級	deh bu3 kik
-蹹步級	deh bu3 kik
+踏步級	deh4 bu3 kik4
+蹹步級	deh4 bu3 kik4
 階沿頭	ka1 yoe1 deu1
 階沿坎	ka1 yoe1 khe2
-屋基	uk ki1
+屋基	uk4 ki1
 走廊	tseu2 long1
 路廊	lu3 long1
 欄檻	lae1 khae2
 欄杆	lae1 koe2
 柵欄齒	sae3 lae1 tshy2
-竹籬	ciuk li1
-水斛	shiu2 wuk
-角落ㄦ	kok lok ng1
-窟窿	khuek lung1
+竹籬	ciuk4 li1
+水斛	shiu2 wuk4
+角落ㄦ	kok4 lok4 ng1
+窟窿	khuek4 lung1
 洞眼	dung3 ngae2
 
 ###I 器具物品
 
-器物家生	khi3 mek ko1 sang1
+器物家生	khi3 mek4 ko1 sang1
 間底	kae1 ti2
 家生伙	ko1 sang1 hou2
-物事	mek zy3
-書案桌	shy1 oe3 ciok
-圓桌	yoe1 ciok
-方桌	fong1 ciok
-八仙桌	paeh sie1 ciok
-長條桌	jiang1 diao1 ciok
-公事桌	kung1 zy3 ciok
-喫飯桌	khiek vae3 ciok
-櫃格	giu3 kak
-櫃格桶	giu3 kak dung2
-格斗	kak teu2
-桌毯	ciok thae2
+物事	mek4 zy3
+書案桌	shy1 oe3 ciok4
+圓桌	yoe1 ciok4
+方桌	fong1 ciok4
+八仙桌	paeh4 sie1 ciok4
+長條桌	jiang1 diao1 ciok4
+公事桌	kung1 zy3 ciok4
+喫飯桌	khiek4 vae3 ciok4
+櫃格	giu3 kak4
+櫃格桶	giu3 kak4 dung2
+格斗	kak4 teu2
+桌毯	ciok4 thae2
 矮椅	a2 i2
 靠椅	khau3 i2
 睏椅	khueng3 i2
@@ -1246,7 +1246,7 @@ use_preset_vocabulary: true
 蒲墩	bu1 toeng1
 牀鋪	zhiong1 phu3
 牀板	zhiong1 pae2
-竹牀	ciok zhiong1
+竹牀	ciok4 zhiong1
 牀杠	zhiong1 kong3
 棕綳	tsung1 pang1
 布帳	pu3 ciang3
@@ -1256,9 +1256,9 @@ use_preset_vocabulary: true
 被面	bi2 mie3
 棉胎	mie1 thai1
 牀單	zhiong1 tae1
-草蓆	tshau2 ziek
+草蓆	tshau2 ziek4
 草薦	tshau2 tsiae3
-篾蓆	miaeh ziek
+篾蓆	miaeh4 ziek4
 枕頭	cing2 deu1
 枕頭巾	cing2 deu1 king1
 枕頭套	cing2 deu1 thau3
@@ -1266,14 +1266,14 @@ use_preset_vocabulary: true
 鏡臺	kieng3 dai1
 枕頭芯	cing2 deu1 sing1
 手袋	shieu2 dai3
-手挈袋	shieu2 khiaeh dai3
+手挈袋	shieu2 khiaeh4 dai3
 網袋	mong2 dai3
 番錢包	fae1 zie1 pao1
-皮夾	bi1 kaeh
+皮夾	bi1 kaeh4
 衣架	i1 ko3
 尿布棚	siu1 pu3 bang1
 三椏玍	sae1 o1 nang1
-三腳撐ㄦ	sae1 kiak tshang1 ng1
+三腳撐ㄦ	sae1 kiak4 tshang1 ng1
 笐杈	ghong3 tsho1
 笐竿	ghong3 koe1
 馬子桶	mo2 tsy2 dung2
@@ -1286,51 +1286,51 @@ use_preset_vocabulary: true
 火籠	hou1 lung1
 湯袋	thong1 dai3
 湯壺	thong1 wu1
-熱水瓶	nieh shiu2 bieng1
+熱水瓶	nieh4 shiu2 bieng1
 洋皂	yang1 zau2
-洋皂瀑	yang1 zau2 buk
+洋皂瀑	yang1 zau2 buk4
 面盂	mie3 yu1
 面盂架	mie3 yu1 ko3
 洗面湯	si2 mie3 thong1
-腳盂	kiak yu1
-洗浴個腳盂	si2 yuk keh kiak yu1
-鶴兜	ngok teu1
-繳腳布	kiao2 kiak pu3
+腳盂	kiak4 yu1
+洗浴個腳盂	si2 yuk4 keh4 kiak4 yu1
+鶴兜	ngok4 teu1
+繳腳布	kiao2 kiak4 pu3
 衣櫥	i1 jiu1
 箱鏆	siang1 guoe1
 窗簾	tshiong1 lie1
-鑊竈	wok tsau3
-鑊竈額頭	wok tsau3 ngak deu1
+鑊竈	wok4 tsau3
+鑊竈額頭	wok4 tsau3 ngak4 deu1
 煙囪	iae1 tshung1
 湯罐	thong1 kuoe3
 風箱	fung1 siang1
 火鉗	hou2 gie1
 草柴	tshau2 za1
 稻稈	dau2 koe2
-麥稈	mak ko2
-鋸末	kei3 moeh
+麥稈	mak4 ko2
+鋸末	kei3 moeh4
 刨花	bao1 huo1
-木柿	muk zy2
+木柿	muk4 zy2
 柴爿	za1 bae1
 柴刀	za1 tau1
 自來火	zy3 lai1 hou2
-鑊臀墨	wok doeng1 mek
-鑊戳	wok chiok
+鑊臀墨	wok4 doeng1 mek4
+鑊戳	wok4 chiok4
 鉛鍋ㄦ	khae1 kou1 ng1
 沙鍋	so1 kou1
 筅帚	siae2 cieu2
-鑊㔶	wok ke2
-鑊龍	wok lung1
+鑊㔶	wok4 ke2
+鑊龍	wok4 lung1
 蒸籠	cieng1 lung1
 蒸籠屜	cieng1 lung1 thi3
 飯挑ㄦ	vae3 thiao1 ng1
 飯槳	vae3 tsiang2
 飯兜	vae3 teu1
-銅勺	dung1 zhiak
+銅勺	dung1 zhiak4
 水管	shiu2 kuoe2
 湯管	thong1 kuoe2
-水勺	shiu2 zhiak
-水綽	shiu2 chiak
+水勺	shiu2 zhiak4
+水綽	shiu2 chiak4
 瓜瓢	kuo1 biau1
 拗兜	ao2 teu1
 庎櫥	ka3 jiu1
@@ -1341,12 +1341,12 @@ use_preset_vocabulary: true
 鉛碗	khae1 uoe2
 甌ㄦ	eu1 ng1
 大盜	dou3 dau3
-碟ㄦ	diaeh ng1
+碟ㄦ	diaeh4 ng1
 酒杯	tsieu2 pei1
 酒壺ㄦ	tsieu2 wu1 ng1
 酒埕	tsieu2 jieng1
 酒㽀	tsieu2 jieng3
-酒挈	tsieu2 khiaeh
+酒挈	tsieu2 khiaeh4
 酒漏	tsieu2 leu3
 笊籬	tsao2 li1
 水缸	shiu2 kong1
@@ -1362,53 +1362,53 @@ use_preset_vocabulary: true
 番瓶	fae1 bieng1
 瓶栫	bieng1 zoeng3
 水桶	shiu2 dung2
-挈梁	khiaeh liang1
+挈梁	khiaeh4 liang1
 板砧	pae2 cing1
 窖配刀	kao3 phei3 tau1
 筲箕	sao1 ki1
 地拖	di3 thou1
-繳桌布	kiao2 ciok pu3
+繳桌布	kiao2 ciok4 pu3
 掃帚	sau3 cieu2
 搽掃	dzo1 sau2
 𦿏帚	mung3 cieu2
 撣帚	tae2 cieu2
 雞毛帚	ki1 mau1 cieu2
-蒼蠅搭	tshong1 yeng1 taeh
+蒼蠅搭	tshong1 yeng1 taeh4
 籃ㄦ	lae1 ng1
 洋油燈	yang1 yeu1 teng1
 煤汽燈	mei1 khi3 teng1
-蠟燭	laeh ciuk
-洋燭	yang1 ciuk
+蠟燭	laeh4 ciuk4
+洋燭	yang1 ciuk4
 燈心	teng1 sing1
 燈罩	teng1 tsao3
 燈盞	teng1 tsae2
 燈釭	teng1 kong1
 手電筒	shieu2 diae3 dung1
-鐵裁縫	thiaeh zai1 vung1
+鐵裁縫	thiaeh4 zai1 vung1
 燙斗	thong3 teu2
-電燙烙	diae3 thong3 lok
+電燙烙	diae3 thong3 lok4
 彈花弓	dae1 huo1 kiung1
 紡車	fong2 chio1
 布機	pu3 ki1
 絹機	kioe3 ki1
 梭ㄦ	sou1 ng1
-針窟	cing1 khuek
+針窟	cing1 khuek4
 線礌ㄦ	sie3 lei3 ng1
 線板	sie3 pae2
-針腳	cing1 kiak
+針腳	cing1 kiak4
 穿針	chioe1 cing1
 頂針ㄦ	tieng2 cing1 ng1
 鞋栳	gha1 lau2
 鞋栳屜ㄦ	gha1 lau2 thi3 ng1
-盒ㄦ	gheh ng1
+盒ㄦ	gheh4 ng1
 樟腦丸	ciang1 nau2 woe1
 洗衣板	si2 i1 pae2
 湅鎚	liae3 jiu1
-湅鎚撻	liae3 jiu1 thaeh
+湅鎚撻	liae3 jiu1 thaeh4
 糊泥	wu1 ni1
 雨傘	yu2 sae2
 蒲扇	bu1 shie3
-牙刷	ngo1 saeh
+牙刷	ngo1 saeh4
 剃頭刀	thi3 deu1 tau1
 洋剪	yang1 tsie2
 剃頭剪	thi3 deu1 tsie2
@@ -1419,14 +1419,14 @@ use_preset_vocabulary: true
 耳朵耙ㄦ	ni2 tou2 bo1 ng1
 鉸剪	kao2 tsie2
 鞋錘ㄦ	gha1 jiu1 ng1
-打鐵錘ㄦ	tang2 thiaeh jiu1 ng1
+打鐵錘ㄦ	tang2 thiaeh4 jiu1 ng1
 榔頭	long1 deu1
 斧頭	fu2 deu1
 銇鑽	lei3 tsoe3
 車鑽	chio1 tsoe3
-墨斗	mek teu2
-夾鉗ㄦ	kaeh gie1 ng1
-夾鑷ㄦ	kaeh nieh ng1
+墨斗	mek4 teu2
+夾鉗ㄦ	kaeh4 gie1 ng1
+夾鑷ㄦ	kaeh4 nieh4 ng1
 刀ㄦ	tau1 ng1
 刀口	tau1 kheu2
 刀鋒	tau1 fung1
@@ -1441,11 +1441,11 @@ use_preset_vocabulary: true
 
 ###J 人品親屬
 
-男個	ne1 keh
-男子客	ne1 tsy2 khak
-女個	ni2 keh
-老人客	lau2 ning1 khak
-老安人客	lau2 oe1 ning1 khak
+男個	ne1 keh4
+男子客	ne1 tsy2 khak4
+女個	ni2 keh4
+老人客	lau2 ning1 khak4
+老安人客	lau2 oe1 ning1 khak4
 老老	lau2 lau2
 老老娘	lau2 lau2 niang1
 老老娘ㄦ	lau2 lau2 niang1 ng1
@@ -1455,8 +1455,8 @@ use_preset_vocabulary: true
 縣主	yoe3 ciu2
 老院主	lau2 yoe3 ciu2
 老縣主	lau2 yoe3 ciu2
-獨自人	duk zy3 ning1
-單獨自人	tae1 duk zy3 ning1
+獨自人	duk4 zy3 ning1
+單獨自人	tae1 duk4 zy3 ning1
 守寡老安人	shieu2 kuo2 lau2 oe1 ning1
 單邊人	tae1 piae1 ning1
 頭媌	deu1 mao1
@@ -1466,7 +1466,7 @@ use_preset_vocabulary: true
 姘頭	phieng1 deu1
 細ㄦ	si3 ng1
 瑣細ㄦ	sou2 si3 ng1
-瑣個ㄦ	sou2 keh ng1
+瑣個ㄦ	sou2 keh4 ng1
 蟹飯	ha2 vae3
 娒娒	mei1 mei1
 男ㄦ	ne1 ng1
@@ -1486,7 +1486,7 @@ use_preset_vocabulary: true
 打生人	tang2 sang1 ning1
 過路人	kou3 lu3 ning1
 行路過人	ghang1 lu3 kou3 ning1
-人客	ning1 khak
+人客	ning1 khak4
 城底人	zhieng1 ti2 ning1
 鄉下人	hiang1 gho2 ning1
 田礌	diae1 lei3
@@ -1494,22 +1494,22 @@ use_preset_vocabulary: true
 巖撞	ngae1 dziong3
 共家人	giung3 ko1 ning1
 本地人	peng2 di3 ning1
-外國人	nga3 kuek ning1
+外國人	nga3 kuek4 ning1
 番人	fae1 ning1
 華僑人	wo1 giau1 ning1
 內行	nei3 ghong1
 內行人	nei3 ghong1 ning1
 外行	nga3 ghong1 ning1
 外行人	nga3 ghong1 ning1
-三腳蝦蟆ㄦ	sae1 kiak ho1 mo1 ng1
-做生活	tsou3 sang1 woeh
-做息	tsou3 siek
-做夜息	tsou3 ya3 siek
+三腳蝦蟆ㄦ	sae1 kiak4 ho1 mo1 ng1
+做生活	tsou3 sang1 woeh4
+做息	tsou3 siek4
+做夜息	tsou3 ya3 siek4
 做工人	tsou3 kung1 ning1
 種田人	ciung3 diae1 ning1
 打魚人
 看牛細ㄦ	khoe3 ngieu1 si3 ng1
-打船客	tang2 zhioe1 khak
+打船客	tang2 zhioe1 khak4
 船老大	zhioe1 lau2 da3
 長年	jiang1 niae1
 相幫	siang1 pong1
@@ -1526,15 +1526,15 @@ use_preset_vocabulary: true
 醫生	i1 sang1
 醫師	i1 sy1
 先生	siae1 sang1
-醫藥先生	i1 yak siae1 sang1
+醫藥先生	i1 yak4 siae1 sang1
 教書先生	kao1 shy1 siae1 sang1
 先生母
 先生姥	siae1 sang1 mu2
-同學	dung1 ghok
-學生	ghok sang1
+同學	dung1 ghok4
+學生	ghok4 sang1
 師父	sy1 vu2
 徒弟	du1 di2
-學生意	ghok sang1 i3
+學生意	ghok4 sang1 i3
 鄰舍	ling1 shio3
 朋友	beng1 yeu2
 朋友	bang1 yeu2
@@ -1543,22 +1543,22 @@ use_preset_vocabulary: true
 打銅老師	tang2 dung1 lau2 sy1
 老司	lau2 sy1
 打銅擔	tang2 dung1 tae3
-補鑊老師	pu2 wok lau2 sy1
-打小鐵ㄦ	tang2 siau2 thiaeh ng1
-做木老師	tsou3 muk lau2 sy1
-大木老師	dou3 muk lau2 sy1
-方木老師	fong1 muk lau2 sy1
-圓木老師	yoe1 muk lau2 sy1
-木匠老師	muk ziang3 lau2 sy1
+補鑊老師	pu2 wok4 lau2 sy1
+打小鐵ㄦ	tang2 siau2 thiaeh4 ng1
+做木老師	tsou3 muk4 lau2 sy1
+大木老師	dou3 muk4 lau2 sy1
+方木老師	fong1 muk4 lau2 sy1
+圓木老師	yoe1 muk4 lau2 sy1
+木匠老師	muk4 ziang3 lau2 sy1
 泥水老師	ni1 shiu2 lau2 sy1
 做鞋老師	tsou3 gha1 lau2 sy1
 裁縫老師	zai1 vung1 lau2 sy1
 做衣裳老師	tsou3 i1 zhiang1 lau2 sy1
 剃面毛	thi3 mie3 mau1
-改額	kai2 ngak
-繞額	niao3 ngak
+改額	kai2 ngak4
+繞額	niao3 ngak4
 剃頭老師	thi3 deu1 lau2 sy1
-打鐵老師	tang2 thiaeh lau2 sy1
+打鐵老師	tang2 thiaeh4 lau2 sy1
 煺豬老師	thei1 tsy1 lau2 sy1
 廚房老師	jiu1 bong1 lau2 sy1
 供帳老師	kiung1 ciang3 lau2 sy1
@@ -1567,30 +1567,30 @@ use_preset_vocabulary: true
 傭人	yung1 ning1
 奶嫂	na2 sau2
 保姆
-阿嬤	ak mou2
-阿嫂	ak sau2
+阿嬤	ak4 mou2
+阿嫂	ak4 sau2
 丫環	o1 guae1
-息奶ㄦ	siek na2 ng1
+息奶ㄦ	siek4 na2 ng1
 洗生婆	si2 sang1 bou1
-出家人	chiuik ko1 ning1
+出家人	chiuik4 ko1 ning1
 和尚	ghou1 zhiang3
 師姑娘	sy1 ku1 niang1
 道人	dau2 ning1
 道士	dau2 zy2
 齋娘	tsa1 niang1
 殿居ㄦ	diae3 kei1 ng1
-極人	giek ning1
+極人	giek4 ning1
 財主	zai1 ciu2
-貓屄客	mao1 pi1 khak
+貓屄客	mao1 pi1 khak4
 走江湖個	tseu2 kong1 wu1
 丐ㄦ	ka3 ng1
 討飯丐ㄦ	thau2 vae3 ka3 ng1
 討飯人	thau2 vae3 ning1
 取米個	tshiu2 mi2
 土匪	thu2 fi2
-搶劫賊	tshiang2 kieh zek
-倭ㄦ賊	ou1 ng1 zek
-三隻手	sae1 tsak shieu2
+搶劫賊	tshiang2 kieh4 zek4
+倭ㄦ賊	ou1 ng1 zek4
+三隻手	sae1 tsak4 shieu2
 套手	thau3 shieu2
 剪綹	tsie2 lieu2
 拐ㄦ	ga2 ng1
@@ -1599,11 +1599,11 @@ use_preset_vocabulary: true
 唐頭三	dong1 deu1
 獃大	ngai1 dou3
 兩百五
-十三點	zhik sae1 tiae2
+十三點	zhik4 sae1 tiae2
 流氓	lieu1 mang1
-爛粒	lae3 lik
+爛粒	lae3 lik4
 闌淪	lae1 liuing1
-闌淪客	lae1 liuing1 khak
+闌淪客	lae1 liuing1 khak4
 倒散賴	tau2 sae2 la3
 空手飯人	khung1 shieu2 vae3 ning1
 傢伙	ko1 hou2
@@ -1614,44 +1614,44 @@ use_preset_vocabulary: true
 老太手裏	lau2 tha3 shieu2 li2
 老太墳	lau2 tha3 veng1
 太上太	tha3 zhiang3 tha3
-阿太	ak tha3
-阿爺	ak ya1
+阿太	ak4 tha3
+阿爺	ak4 ya1
 祖公爺	tsu2 kung1 ya1
 娘娘	niang1 niang1
 祖婆娘	tsu2 bou1 niang1
 外公爺	nga3 kung1 ya1
 姑婆爺	ku1 bou1 ya1
 娘婆	niang1 bou1
-阿伯	ak pak
-阿大	ak da3
-阿爸	ak pa1
-阿媽	ak mu2
+阿伯	ak4 pak4
+阿大	ak4 da3
+阿爸	ak4 pa1
+阿媽	ak4 mu2
 親爺	tshing1 ya1
 親娘	tshing1 niang1
 後嬸	gheu2 shing2
 晚娘	mae2 niang1
-後叔	gheu2 shiuk
-伯伯	pak pak
-大伯伯	dou3 pak pak
-二伯伯	ni3 pak pak
-阿嬤	ak mou2
-大阿嬤	dou3 ak mou2
-二阿嬤	ni3 ak mou2
-阿大	ak da3
+後叔	gheu2 shiuk4
+伯伯	pak4 pak4
+大伯伯	dou3 pak4 pak4
+二伯伯	ni3 pak4 pak4
+阿嬤	ak4 mou2
+大阿嬤	dou3 ak4 mou2
+二阿嬤	ni3 ak4 mou2
+阿大	ak4 da3
 二大	ni3 da3
 三大	sae1 da3
 瑣大	sou2 da3
-阿叔	ak shiuk
-二叔	ni3 shiuk
-三叔	sae1 shiuk
-瑣叔	sou2 shiuk
-阿嬸	ak shing2
+阿叔	ak4 shiuk4
+二叔	ni3 shiuk4
+三叔	sae1 shiuk4
+瑣叔	sou2 shiuk4
+阿嬸	ak4 shing2
 二嬸	ni3 shing2
 三嬸	sae1 shing2
 瑣嬸	sou2 shing2
 夫爺	fu1 ya1
-阿孃	ak niang1
-阿姑	ak ku1
+阿孃	ak4 niang1
+阿姑	ak4 ku1
 舅舅	gieu2 gieu2
 大舅舅	dou3 gieu2 gieu2
 二舅舅	ni3 gieu2 gieu2
@@ -1666,35 +1666,35 @@ use_preset_vocabulary: true
 男子	ne1 tsy2
 老安	lau2 oe1
 老安人	lau2 oe1 ning1
-屋裏	uk li2
-屋裏人ㄦ	uk li2 ning1 ng1
+屋裏	uk4 li2
+屋裏人ㄦ	uk4 li2 ning1 ng1
 前婚	ziae1 hueng1
 姨娘ㄦ	yi1 niang1 ng1
-阿哥	ak kou1
+阿哥	ak4 kou1
 大哥	da3 kou1
 二哥	ni3 kou1
 三哥	sae1 kou1
-阿大	ak dou3
-阿弟	ak di2
+阿大	ak4 dou3
+阿弟	ak4 di2
 兄弟	hioeng1 di2
 兄弟ㄦ	hioeng1 di2 ng1
 盟兄弟	mieng1 hioeng1 di2
-阿舅	ak gieu2
+阿舅	ak4 gieu2
 老婆舅	lau2 bou1 gieu2
-阿妗	ak ging1
-阿嫂	ak sau2
+阿妗	ak4 ging1
+阿嫂	ak4 sau2
 兄嫂	hioeng1 sau2
 弟新婦	di2 sing1 veu2
 姊妹	tsy2 mei3
 姊妹ㄦ	tsy2 mei3 ng1
 姊妹隊	tsy2 mei3 dei3
-阿姐	ak tsia2
-阿奼	ak tso3
+阿姐	ak4 tsia2
+阿奼	ak4 tso3
 姊夫	tsy2 fu1
-阿妹	ak mei3
+阿妹	ak4 mei3
 妹夫	mei3 fu1
-叔伯兄弟	shiuk pak hioeng1 di2
-叔伯姊妹	shiuk pak tsy2 mei3
+叔伯兄弟	shiuk4 pak4 hioeng1 di2
+叔伯姊妹	shiuk4 pak4 tsy2 mei3
 房份	bong1 veng3
 親房	tshing1 bong1
 表兄弟	piau2 hioeng1 di2
@@ -1703,9 +1703,9 @@ use_preset_vocabulary: true
 表兄	piau2 hioeng1
 表奼	piau2 tso3
 表妹	piau2 mei3
-大伯爺	dou3 pak ya1
-兄叔	hioeng1 shiuk
-瑣叔ㄦ	sou2 shiuk ng1
+大伯爺	dou3 pak4 ya1
+兄叔	hioeng1 shiuk4
+瑣叔ㄦ	sou2 shiuk4 ng1
 姑娘	ku1 niang1
 姑娘ㄦ	ku1 niang1 ng1
 叔伯母
@@ -1719,28 +1719,28 @@ use_preset_vocabulary: true
 兩親家母娘	liang2 tshing3 ko1 meu2 niang1
 兩親家母娘	liang2 tshing3 ko1 m2 niang1
 當大ㄦ	tong1 dou3 ng1
-單個ㄦ	tae1 keh ng1
+單個ㄦ	tae1 keh4 ng1
 瑣ㄦ	sou2 ng1
 新婦	sing1 veu2
-阿媛	ak yoe1
+阿媛	ak4 yoe1
 新婦媛	sing1 veu2 yoe1
 新婦ㄦ	sing1 veu2 ng1
 養新婦ㄦ	yang2 sing1 veu2 ng1
-帶來個	ta3 lai1 keh
+帶來個	ta3 lai1 keh4
 授ㄦ	zhieu3 ng1
 親ㄦ	tshing1 ng1
 親女兒	tshing1 na2 ng1
 女ㄦ婿	na2 ng1 si3
-阿侄	ak zhik
-阿侄	ak jik
-侄女	zhik ni2
-侄女	jik ni2
+阿侄	ak4 zhik4
+阿侄	ak4 jik4
+侄女	zhik4 ni2
+侄女	jik4 ni2
 外甥	nga3 sang1
 外甥女	nga3 sang1 ni2
-內侄	nei3 zhik
-內侄	nei3 jik
-內侄女	nei3 zhik ni2
-內侄女	nei3 jik ni2
+內侄	nei3 zhik4
+內侄	nei3 jik4
+內侄女	nei3 zhik4 ni2
+內侄女	nei3 jik4 ni2
 孫ㄦ	soeng1 ng1
 孫新婦	soeng1 sing1 veu2
 孫女	soeng1 ni2
@@ -1754,16 +1754,16 @@ use_preset_vocabulary: true
 兩老	liang2 lau2
 兩爺ㄦ	liang2 ya1 ng1
 兩娘ㄦ	liang2 niang1 ng1
-子息	tsy2 siek
+子息	tsy2 siek4
 子女	tsy2 ni2
 ㄦ奶ㄦ	ng1 na2 ng1
 親眷	tshing1 kioe3
 
-###K 身體
+###K4 身體
 
-荒額	huong1 ngak
-禿頂	thuk tieng2
-禿頭	thuk deu1
+荒額	huong1 ngak4
+禿頂	thuk4 tieng2
+禿頭	thuk4 deu1
 頭頂心	deu1 tieng2 sing1
 後枕㽘	gheu2 cing2 ghong2
 小氣丼	siau2 khi3 te2
@@ -1773,80 +1773,80 @@ use_preset_vocabulary: true
 面頷	mie3 ge2
 面頷	mie3 ghe2
 面股	mie3 ku2
-額頭	ngak deu1
-兩頜骨	liang2 ge2 kuek
-兩頜骨	liang2 ghe2 kuek
+額頭	ngak4 deu1
+兩頜骨	liang2 ge2 kuek4
+兩頜骨	liang2 ghe2 kuek4
 中楣	ciung1 mi1
 酒丼	tsieu2 te2
 酒澸	tsieu2 te2
-笑靨ㄦ	siau3 ieh ng1
+笑靨ㄦ	siau3 ieh4 ng1
 兩頜珠ㄦ	liang2 ge2 ciu1 ng1
 兩頜珠ㄦ	liang2 ghe2 ciu1 ng1
-鬢腳	ping3 kiak
+鬢腳	ping3 kiak4
 太陽筋	tha3 yang1 king1
-頭髮	deu1 faeh
-雙個頂	siong1 keh tieng2
-遁頭髮	doeng3 deu1 faeh
-蒜髮	soe3 faeh
+頭髮	deu1 faeh4
+雙個頂	siong1 keh4 tieng2
+遁頭髮	doeng3 deu1 faeh4
+蒜髮	soe3 faeh4
 頭毛纂	deu1 mau1 tsoe2
 髧ㄦ	de2 ng1
 和尚頭	ghou1 zhiang3 deu1
 西裝頭	si1 tsong1 deu1
 毛管	mau1 kuoe2
-風屑	fung1 siaeh
+風屑	fung1 siaeh4
 眼櫺珠	ngae2 lieng1 ciu1
-眼櫺珠窟	ngae2 lieng1 ciu1 khuek
+眼櫺珠窟	ngae2 lieng1 ciu1 khuek4
 眼櫺珠圈ㄦ	ngae2 lieng1 ciu1 khioe1 ng1
 仙人頭	sie1 ning1 deu1
 瞳人	dung1 ning1
 眼汪	ngae2 uong1
 眼黧毛	ngae2 li1 mau1
-眼睫毛	ngae2 tsieh mau1
-眼睫毛	ngae2 shieh mau1
+眼睫毛	ngae2 tsieh4 mau1
+眼睫毛	ngae2 shieh4 mau1
 眼細毛	ngae2 si3 mau1
 眼烏珠	ngae2 u1 ciu1
 眼烏	ngae2 u1
-眼白	ngae2 bak
+眼白	ngae2 bak4
 繳眼淚	kiao2 ngae2 liu3
 眼皮	ngae2 bi1
 眼幬	ngae2 dau3
 眼袋	ngae2 dai3
 單臺眼	tae1 dai1 ngae2
 雙臺眼	siong1 dai1 ngae2
-鼻頭	bik deu1
-鼻頭	bek deu1
-鼻頭孔	bik deu1 khung2
-鼻頭孔	bek deu1 khung2
-𪖥鼻涕	hi2 bek thi3
-𪖥鼻涕	hi2 bik thi3
-鼻頭涴	bik deu1 ou3
-鼻頭涴	bek deu1 ou3
-鼻頭嘴ㄦ	bik deu1 tsy2 ng1
-鼻頭嘴ㄦ	bek deu1 tsy2 ng1
-鼻頭錐ㄦ	bik deu1 ciu1 ng1
-鼻頭錐ㄦ	bek deu1 ciu1 ng1
-鼻頭梁	bik deu1 liang1
-鼻頭樑	bek deu1 liang1
-紅鼻頭	wung1 bik deu1
-紅鼻頭	wung1 bek deu1
-鼻頭孔毛	bik deu1 khung2 mau1
-鼻頭孔毛	bek deu1 khung2 mau1
+鼻頭	bik4 deu1
+鼻頭	bek4 deu1
+鼻頭孔	bik4 deu1 khung2
+鼻頭孔	bek4 deu1 khung2
+𪖥鼻涕	hi2 bek4 thi3
+𪖥鼻涕	hi2 bik4 thi3
+鼻頭涴	bik4 deu1 ou3
+鼻頭涴	bek4 deu1 ou3
+鼻頭嘴ㄦ	bik4 deu1 tsy2 ng1
+鼻頭嘴ㄦ	bek4 deu1 tsy2 ng1
+鼻頭錐ㄦ	bik4 deu1 ciu1 ng1
+鼻頭錐ㄦ	bek4 deu1 ciu1 ng1
+鼻頭梁	bik4 deu1 liang1
+鼻頭樑	bek4 deu1 liang1
+紅鼻頭	wung1 bik4 deu1
+紅鼻頭	wung1 bek4 deu1
+鼻頭孔毛	bik4 deu1 khung2 mau1
+鼻頭孔毛	bek4 deu1 khung2 mau1
 耳朵	ni2 tou2
 耳朵涴	ni2 tou2 ou3
 耳朵孔	ni2 tou2 khung2
 叫嘴	kiao3 tsy2
 嘴脣	tsy2 zhiuing1
 痰唾灠	dae1 thou3 lae2
-白瀑灠	bak buk lae2
+白瀑灠	bak4 buk4 lae2
 口灠水	kheu2 lae2 shiu2
 流灠	lieu1 lae2
-口舌頭	kheu2 zhieh deu1
-小口舌ㄦ	siau2 kheu2 zhieh ng1
-口舌頭ㄦ	kheu2 zhieh deu1 ng1
-大舌	dou3 zhieh
+口舌頭	kheu2 zhieh4 deu1
+小口舌ㄦ	siau2 kheu2 zhieh4 ng1
+口舌頭ㄦ	kheu2 zhieh4 deu1 ng1
+大舌	dou3 zhieh4
 門牙	meng1 ngo1
 槽牙	zau1 ngo1
-牙牀肉	ngo1 zhiong1 niuk
+牙牀肉	ngo1 zhiong1 niuk4
 牙齒涴	ngo1 tshy2 ou3
 牙𥀃	ngo1 gheu3
 爛牙	lae3 ngo1
@@ -1855,28 +1855,28 @@ use_preset_vocabulary: true
 鬍鬚	wu1 siu1
 生胡	sang1 wu1
 滿面生胡	moe2 mie3 sang1 wu1
-八字鬍ㄦ	paeh zy3 wu1 ng1
+八字鬍ㄦ	paeh4 zy3 wu1 ng1
 頭頸	deu1 kieng2
 頭頸下	deu1 kieng2 gho2
 櫺喉樁	lieng1 gheu1 ciong1
 櫺喉	lieng1 gheu1
-肩胛頭	kiae1 kaeh deu1
-肩胛骨	kiae1 kaeh kuek
-塌肩	thaeh kiae1
-手基骨	shieu2 ki1 kuek
+肩胛頭	kiae1 kaeh4 deu1
+肩胛骨	kiae1 kaeh4 kuek4
+塌肩	thaeh4 kiae1
+手基骨	shieu2 ki1 kuek4
 手基肚	shieu2 ki1 du2
-肋扎下	lek tsaeh gho2
-脟扎下	lioeh tsaeh gho2
-肋肢胛下	lek tsy1 kaeh gho2
-脟肢胛下	lioeh tsy1 kaeh gho2
+肋扎下	lek4 tsaeh4 gho2
+脟扎下	lioeh4 tsaeh4 gho2
+肋肢胛下	lek4 tsy1 kaeh4 gho2
+脟肢胛下	lioeh4 tsy1 kaeh4 gho2
 㧕癢	lieu1 yang2
-籠心骨	lung1 sing1 kuek
-背脊身	pei3 tsiek shing1
-背脊骨	pei3 tsiek kuek
+籠心骨	lung1 sing1 kuek4
+背脊身	pei3 tsiek4 shing1
+背脊骨	pei3 tsiek4 kuek4
 胸脯	hiung1 bu1
 奶脯下	na2 bu1 gho2
 肚膀	du2 bong1
-肚膀骨	du2 bong1 kuek
+肚膀骨	du2 bong1 kuek4
 心頭	sing1 deu1
 心肝丼	sing1 koe1 te2
 心肝澸	sing1 koe1 te2
@@ -1884,15 +1884,15 @@ use_preset_vocabulary: true
 奶頭ㄦ	na2 deu1 ng1
 腰脯	iau1 bu1
 小肚	siau2 du2
-肚臍窟	du2 zi1 khuek
+肚臍窟	du2 zi1 khuek4
 手㬹頭	shieu2 tsang1 deu1
 手手	shieu2 shieu2
 濟手	tsi2 shieu2
 左手	tsou2 shieu2
 順手	zhiuing3 shieu2
-脈門	mak meng1
+脈門	mak4 meng1
 拳頭	gioe1 deu1
-手掌拍	shieu2 ciang2 phak
+手掌拍	shieu2 ciang2 phak4
 巴掌	po1 ciang2
 手掌心	shieu2 ciang2 sing1
 手甌ㄦ	shieu2 eu1 ng1
@@ -1906,33 +1906,33 @@ use_preset_vocabulary: true
 當中指頭ㄦ	tong1 ciung1 tsy2 deu1 ng1
 無名指
 手指頭椏	shieu2 tsy2 deu1 o1
-指甲	tsy2 kaeh
+指甲	tsy2 kaeh4
 指頭印	tsy2 deu1 ing3
 冇腡	meu2 lou1
 虎口	hu2 kheu2
-腳腳	kiak kiak
-腳腿	kiak thei2
+腳腳	kiak4 kiak4
+腳腿	kiak4 thei2
 小腿	siau2 thei2
-腳肚	kiak du2
-腳肚珠錐ㄦ	kiak du2 ciu1 ciu1 ng1
-腳胐頭	kiak khuek deu1
-腳胐頭㔶	kiak khuek deu1 ke2
-腳眼㬹ㄦ	kiak ngae2 tsang1 ng1
-腳正前	kiak cieng3 ziae1
-腳正臁	kiak cieng3 lie1
-腳底板	kiak ti2 pae2
-腳地板	kiak di3 pae2
-腳尖	kiak tsie1
-腳指頭ㄦ	kiak tsy2 deu1 ng1
-腳下跟頭	kiak gho2 keng1 deu1
-腳下根臀	kiak gho2 keng1 doeng1
-腳背	kiak pei3
-腳印	kiak ing3
-出巴腳	chiu3 po1 kiak
-赤裏巴腳	tshak li2 po1 kiak
-腳底心	kiak ti2 sing1
+腳肚	kiak4 du2
+腳肚珠錐ㄦ	kiak4 du2 ciu1 ciu1 ng1
+腳胐頭	kiak4 khuek4 deu1
+腳胐頭㔶	kiak4 khuek4 deu1 ke2
+腳眼㬹ㄦ	kiak4 ngae2 tsang1 ng1
+腳正前	kiak4 cieng3 ziae1
+腳正臁	kiak4 cieng3 lie1
+腳底板	kiak4 ti2 pae2
+腳地板	kiak4 di3 pae2
+腳尖	kiak4 tsie1
+腳指頭ㄦ	kiak4 tsy2 deu1 ng1
+腳下跟頭	kiak4 gho2 keng1 deu1
+腳下根臀	kiak4 gho2 keng1 doeng1
+腳背	kiak4 pei3
+腳印	kiak4 ing3
+出巴腳	chiu3 po1 kiak4
+赤裏巴腳	tshak4 li2 po1 kiak4
+腳底心	kiak4 ti2 sing1
 皮膚	bi1 fu1
-血脈	hioeh mak
+血脈	hioeh4 mak4
 肚腸	du2 jiang1
 屁股臀	phi3 ku2 doeng1
 臀髖	doeng1 khuoe1
@@ -1941,14 +1941,14 @@ use_preset_vocabulary: true
 臀椏	doeng1 o1
 臀卵孔	doeng1 loe2 khung2
 臀卵屁頭ㄦ	doeng1 loe2 phi3 deu1 ng1
-尾巴𩪘骨	mi2 po1 dziong1 kuek
+尾巴𩪘骨	mi2 po1 dziong1 kuek4
 脬脬ㄦ	phao1 phao1 ng1
 奶哥鳥ㄦ	na2 kou1 tiao2 ng1
-八哥鳥ㄦ	paeh kou1 tiao2 ng1
+八哥鳥ㄦ	paeh4 kou1 tiao2 ng1
 荔枝袋ㄦ	li3 tsy1 dai3 ng1
 臀卵脬	doeng1 loe2 phao1
-臀卵峽	doeng1 loe2 ghaeh
-臀卵峽	doeng1 loe2 gaeh
+臀卵峽	doeng1 loe2 ghaeh4
+臀卵峽	doeng1 loe2 gaeh4
 卵袋	loe2 dai3
 陰袋	ing1 dai3
 卵袋子	loe2 dai3 tsy2
@@ -1956,13 +1956,13 @@ use_preset_vocabulary: true
 屄毛	pi1 mau1
 裝屄	tsong1 pi1
 頹漿	dei1 tsiang1
-月經	ngioeh kieng1
+月經	ngioeh4 kieng1
 身上有	shing1 zhiang3 yeu2
 身上有	shing1 long3 yeu2
 胎盤	thai1 boe1
 出身裸體	chiu3 shing1 lou2 thi2
-出臀胐	chiu3 doeng1 khuek
-出膊裸	chiu3 pok lou2
+出臀胐	chiu3 doeng1 khuek4
+出膊裸	chiu3 pok4 lou2
 身體	shing1 thi2
 身胴	shing1 dung3
 身材	shing1 zai1
@@ -1979,58 +1979,58 @@ use_preset_vocabulary: true
 相貌	siang3 mao3
 相道	siang3 dau2
 念頭	niae3 deu1
-記駁	ki3 pok
+記駁	ki3 pok4
 腔款	khong1 khuoe2
 勁道	kieng3 dau2
-力道	liek dau2
+力道	liek4 dau2
 氣道	khi3 dau2
 味道	mi3 dau2
 樣致	yang3 tsy3
 聲音	shieng1 ing1
 胎記	thai1 ki3
-顏色	ngae1 sek
+顏色	ngae1 sek4
 鱗臟	ling1 zong3
 
 ###L 疾病醫療
 
 生病	sang1 bieng3
-病著	bieng3 jiak
+病著	bieng3 jiak4
 病起	bieng3 khi2
-人裝弗動	ning1 tsong1 fek dung2
-人弗好過	ning1 fek hau2 kou3
-人弗暢快	ning1 fek chiang3 khua3
+人裝弗動	ning1 tsong1 fek4 dung2
+人弗好過	ning1 fek4 hau2 kou3
+人弗暢快	ning1 fek4 chiang3 khua3
 人裝懀爻	ning1 tsong1 ua3 ghao1
 傷風	shiang1 fung1
 破傷冷	pha3 shiang1 lang2
-破傷冷熱	pha3 shiang1 lang2 nieh
+破傷冷熱	pha3 shiang1 lang2 nieh4
 傷冷痯	shiang1 lang2 kuoe2
-凍著	tung3 jiak
+凍著	tung3 jiak4
 身體暖起	shing1 thi2 noe2 khi2
 頭暈	deu1 yuing3
 打冷膯ㄦ	tang2 lang2 teng1 ng1
 放屁	fong3 phi3
-尿瀨出爻	siu1 la3 chiuik ghao1
-瀨尿伯	la3 siu1 pak
+尿瀨出爻	siu1 la3 chiuik4 ghao1
+瀨尿伯	la3 siu1 pak4
 鐾牙	bi3 ngo1
 痯肚	kuoe2 du2
 瀉肚	sia3 du2
 坑鬆	khang1 sung1
-瀨積	la3 tsiek
+瀨積	la3 tsiek4
 瀨涴ㄦ	la3 ou3 ng1
-兩頭脫	liang2 deu1 thoeh
+兩頭脫	liang2 deu1 thoeh4
 小腸氣	siau2 jiang1 khi3
 打潮	tang2 jiau1
-打三陰瘧	tang2 sae1 ing1 ngiak
+打三陰瘧	tang2 sae1 ing1 ngiak4
 驚冷	kieng1 lang2
 抖起	teu2 khi2
 毛管隑起	mau1 kuoe2 gai3 khi2
 風癉	fung1 tae1
-打阿嚏	tang2 ak ti3
+打阿嚏	tang2 ak4 ti3
 種寶	ciung3 pau2
-出寶	chiuik pau2
-做客	tsou3 khak
-做小客	tsou3 siau2 khak
-做大客	tsou3 dou3 khak
+出寶	chiuik4 pau2
+做客	tsou3 khak4
+做小客	tsou3 siau2 khak4
+做大客	tsou3 dou3 khak4
 野寶	ya2 pau2
 雞抽風	ki1 chieu1 fung1
 疔生起	tieng1 sang1 khi2
@@ -2038,29 +2038,29 @@ use_preset_vocabulary: true
 凍癗	tung3 lei2
 癗ㄦ	lei2 ng1
 生癗ㄦ	sang1 lei2 ng1
-坼起	tshak khi2
+坼起	tshak4 khi2
 麻風病	mo1 fung1 bieng3
 俰人	ghou3 ning1
 烏星	u1 sieng1
 老老斑	lau2 lau2 pae1
-腳氣	kiak khi3
-濕氣	shik khi3
+腳氣	kiak4 khi3
+濕氣	shik4 khi3
 手釘	shieu2 tieng1
-腳釘	kiak tieng1
+腳釘	kiak4 tieng1
 快大疵ㄦ	khua3 dou3 zy1 ng1
 面疵ㄦ	mie3 zy1 ng1
-𥀬ㄦ結起	ie2 ng1 kiaeh khi2
+𥀬ㄦ結起	ie2 ng1 kiaeh4 khi2
 抽筋	chieu1 king1
-帶疾個	ta3 zik keh
-躄腳	biek kiak
-躄腳	piek kiak
-躄腳人	biek kiak ning1
-躄腳人	piek kiak ning1
+帶疾個	ta3 zik4 keh4
+躄腳	biek4 kiak4
+躄腳	piek4 kiak4
+躄腳人	biek4 kiak4 ning1
+躄腳人	piek4 kiak4 ning1
 佝背	heu1 pei3
 佝背佬	heu1 pei3 lau2
-禿頭	thuk deu1
-摸瞊	mok dong2
-摸瞊人	mok dong2 ning1
+禿頭	thuk4 deu1
+摸瞊	mok4 dong2
+摸瞊人	mok4 dong2 ning1
 光眼人	kuong1 ngae2 ning1
 聾耳朵	lung1 ni2 tou2
 耳朵背	ni2 tou2 bei3
@@ -2074,36 +2074,36 @@ use_preset_vocabulary: true
 推眶眼	thei1 khiong1 ngae2
 雞盲眼	ki1 mang1 ngae2
 睉光	zou1 kuong1
-大舌	dou3 zhieh
+大舌	dou3 zhieh4
 破嘴	pha3 tsy2
 大頭頸	dou3 deu1 kieng2
-齆鼻	ung3 bik
-齆鼻	ung3 bek
+齆鼻	ung3 bik4
+齆鼻	ung3 bek4
 遁牙佬ㄦ	doeng3 ngo1 lau2 ng1
-六指頭ㄦ	luk tsy2 deu1 ng1
+六指頭ㄦ	luk4 tsy2 deu1 ng1
 濟手撟	tsi2 shieu2 giau1
 左手撟	tsou2 shieu2 giau1
 癱手	thae1 shieu2
-白羊ㄦ	bak yang1 ng1
+白羊ㄦ	bak4 yang1 ng1
 癲起	tiae1 khi2
 癲人	tiae1 ning1
-熱頭氣逼底	nieh deu1 khi3 piek ti2
+熱頭氣逼底	nieh4 deu1 khi3 piek4 ti2
 痧氣	so1 khi3
-熱起	nieh khi2
-喫傷爻	khiek shiang1 ghao1
-食傷底	zhiek shiang1 ti2
-打酸噆	tang2 soe1 tseh
-惡心	ok sing1
-噦起	ioeh khi2
+熱起	nieh4 khi2
+喫傷爻	khiek4 shiang1 ghao1
+食傷底	zhiek4 shiang1 ti2
+打酸噆	tang2 soe1 tseh4
+惡心	ok4 sing1
+噦起	ioeh4 khi2
 胃病	yu3 bieng3
-塌臟	thaeh zong3
-兒窠塌落	ni1 khou1 thaeh lok
+塌臟	thaeh4 zong3
+兒窠塌落	ni1 khou1 thaeh4 lok4
 黃腫	uong1 ciung2
-皮擦破爻	bi1 tshaeh pha3 ghao1
+皮擦破爻	bi1 tshaeh4 pha3 ghao1
 搗破	tau2 pha3
-割破	koeh pha3
-血流出	hioeh lieu1 chiuik
-烏紫血	u1 tsy2 hioeh
+割破	koeh4 pha3
+血流出	hioeh4 lieu1 chiuik4
+烏紫血	u1 tsy2 hioeh4
 烏青	u1 tshieng1
 紅起腫起	wung1 khi2 ciung2 khi2
 肒膿	gueng3 nung1
@@ -2116,56 +2116,56 @@ use_preset_vocabulary: true
 中風	ciung3 fung1
 癱瘋	thae1 fung1
 獃痴	ngai1 tshy1
-熱黃臭	nieh uong1 chieu3
+熱黃臭	nieh4 uong1 chieu3
 鸕鶿臭	lu1 zy1 chieu3
 老鼠痣	lau2 tshy2 tsy3
 痔瘡	dzy2 tshong1
 眙病	tshy3 bieng3
-病好仂	bieng3 hau2 lek
+病好仂	bieng3 hau2 lek4
 會起	wei3 khi2
 慧起	wi3 khi2
-搭脈	teh mak
-開藥方	khai1 yak fong1
-藥房	yak bong1
-𢳀藥	mo1 yak
-摹藥	mu1 yak
-藥引	yak ying2
-藥粉	yak feng2
-搽藥	thaeh yak
-膏藥	kau1 yak
+搭脈	teh4 mak4
+開藥方	khai1 yak4 fong1
+藥房	yak4 bong1
+𢳀藥	mo1 yak4
+摹藥	mu1 yak4
+藥引	yak4 ying2
+藥粉	yak4 feng2
+搽藥	thaeh4 yak4
+膏藥	kau1 yak4
 打針	tang2 cing1
 打鹽水針	tang2 ye1 shiu2 cing1
 掛起打	kuo3 khi2 tang2
-手術	shieu2 zhiuik
+手術	shieu2 zhiuik4
 開刀	khai1 tau1
-懵藥	mung2 yak
+懵藥	mung2 yak4
 烏煙	u1 iae1
-𤴰倒	nguek tau2
-瘚去	gioeh khei3
-瘚去	kioeh khei3
+𤴰倒	nguek4 tau2
+瘚去	gioeh4 khei3
+瘚去	kioeh4 khei3
 針灸	cing1 kieu2
-吸官升筒ㄦ	hik kuoe1 shieng1 dung1 ng1
-煎藥	tsie1 yak
-藥茶	yak dzo1
-藥渣	yak tso1
-藥鍋ㄦ	yak kou1 ng1
+吸官升筒ㄦ	hik4 kuoe1 shieng1 dung1 ng1
+煎藥	tsie1 yak4
+藥茶	yak4 dzo1
+藥渣	yak4 tso1
+藥鍋ㄦ	yak4 kou1 ng1
 表汗	piau2 ghoe3
 散風	sae3 fung1
 清火	tshieng1 hou2
-利濕	li3 shik
-解毒	ka2 duk
-化食	huo3 zhiek
+利濕	li3 shik4
+解毒	ka2 duk4
+化食	huo3 zhiek4
 
 ###M 婚喪社俗
 
 過年	kou3 niae1
-過節	kou3 tsiaeh
+過節	kou3 tsiaeh4
 守夜	shieu2 ya3
 分歲	feng1 siu3
 拜年	pa3 niae1
 掃墓	sau2 mu3
 上墳	zhiang2 veng1
-做節	tsou3 tsiaeh
+做節	tsou3 tsiaeh4
 迎燈	ngieng1 teng1
 求雨	gieu1 yu2
 降童	kong3 dung1
@@ -2175,37 +2175,37 @@ use_preset_vocabulary: true
 皇天	wong1 thiae1
 頭上	deu1 zhiang3
 頭上	deu1 long3
-鑊竈佛	wok tsau3 vek
+鑊竈佛	wok4 tsau3 vek4
 土地爺	thu2 di3 ya1
-觀世音菩薩	kuoe1 shi3 ing1 bu1 saeh
-觀音佛	kuoe1 ing1 vek
+觀世音菩薩	kuoe1 shi3 ing1 bu1 saeh4
+觀音佛	kuoe1 ing1 vek4
 天妃宮娘娘	thiae1 fi1 kiung1 niang1 niang1
 娘娘宮	niang1 niang1 kiung1
-佛殿	vek diae3
+佛殿	vek4 diae3
 寺院寮	zy3 yoe3 liao1
 庵堂	e1 dong1
 道觀	dau2 kuoe3
-木主	muk ciu2
+木主	muk4 ciu2
 神櫥	zhing1 jiu1
 香案	hiang1 oe3
-蠟燭臺ㄦ	laeh ciuk dai1 ng1
+蠟燭臺ㄦ	laeh4 ciuk4 dai1 ng1
 燒香	shiao1 hiang1
-跪落拜	giu2 lok pa3
+跪落拜	giu2 lok4 pa3
 相喚	siang1 huoe3
-九十	kieu2 zhik
-拔簽詩	baeh tshie1 sy1
+九十	kieu2 zhik4
+拔簽詩	baeh4 tshie1 sy1
 解簽詩	ga2 tshie1 sy1
 佈舍	pu3 shio3
 佈施	pu3 sy1
-拜佛珠珠	pa3 vek ciu1 ciu1
-木螺	muk lou1
-木螺𢽚	muk lou1 tuk
+拜佛珠珠	pa3 vek4 ciu1 ciu1
+木螺	muk4 lou1
+木螺𢽚	muk4 lou1 tuk4
 土地殿	thu2 di3 diae3
 關老爺殿	kuae1 lau2 ya1 diae3
 海龍王殿	hai2 lung1 yong1 diae3
 閻羅王	ye1 lou1 yong1
-䰡佬	chik lau2
-畀䰡佬跟牢	pek chik lau2 keng1 lau1
+䰡佬	chik4 lau2
+畀䰡佬跟牢	pek4 chik4 lau2 keng1 lau1
 陰界	ing1 ka3
 陰司	ing1 sy1
 算命	soe3 mieng3
@@ -2215,14 +2215,14 @@ use_preset_vocabulary: true
 許願	hei2 ngioe3
 還願	wae1 ngioe3
 化緣	huo3 yoe1
-迎佛	ngieng1 vek
+迎佛	ngieng1 vek4
 打卦	tang2 kuo3
 打珓杯	tang2 kao3 pei1
 教友	kao3 yeu2
 耶穌堂	ya1 su1 dong1
 禮拜堂	li2 pa3 dong1
 天主堂	thiae1 ciu2 dong1
-信佛	sing3 vek
+信佛	sing3 vek4
 信天主	sing3 thiae1 ciu2
 信耶穌	sing3 ya1 su1
 信教門	sing3 kao3 meng1
@@ -2232,10 +2232,10 @@ use_preset_vocabulary: true
 搝	khieu2
 搝親	khieu2 tshing1
 匄人	ka3 ning1
-匄出	ka3 chiuik
+匄出	ka3 chiuik4
 做媒	tsou3 mei1
 媒人	mei1 ning1
-踏親	deh tshing1
+踏親	deh4 tshing1
 生肖	sang1 siau3
 肖虎	siau3 hu2
 肖鼠	siau3 tshy2
@@ -2249,8 +2249,8 @@ use_preset_vocabulary: true
 肖雞	siau3 ki1
 肖狗	siau3 keu2
 肖豬	siau3 tsy1
-揀日	kae2 nik
-起帖	khi2 thiaeh
+揀日	kae2 nik4
+起帖	khi2 thiaeh4
 訂婚	tieng3 hueng1
 定親	dieng3 tshing1
 財禮	zai1 li2
@@ -2265,7 +2265,7 @@ use_preset_vocabulary: true
 新孺人	sing1 niu3 ning1
 洞房間	dung3 bong1 kae1
 鬧洞房	nao3 dung3 bong1
-阿婆ㄦ	ak bou1 ng1
+阿婆ㄦ	ak4 bou1 ng1
 陪郎	bei1 long1
 回花	wei1 huo1
 進舍	tsing3 shio3
@@ -2276,15 +2276,15 @@ use_preset_vocabulary: true
 拖大肚	tha1 dou3 du2
 拖大肚人	tha1 dou3 du2 ning1
 娒遁爻	mei1 doeng3 ghao1
-做小月裏	tsou3 siau2 ngioeh li2
+做小月裏	tsou3 siau2 ngioeh4 li2
 洗生婆	si2 sang1 bou1
-接生	tsieh sang1
-當坐月	tong1 zou2 ngioeh
-做月裏	tsou3 ngioeh li2
+接生	tsieh4 sang1
+當坐月	tong1 zou2 ngioeh4
+做月裏	tsou3 ngioeh4 li2
 生娒	sang1 mei1
 頭生	deu1 sang1
 雙生	siong1 sang1
-喫奶	khiek na2
+喫奶	khiek4 na2
 豢奶	wae3 na2
 賣奶	ma3 na2
 領娒	lieng2 mei1
@@ -2296,8 +2296,8 @@ use_preset_vocabulary: true
 摹周	mu1 cieu1
 對周	tei3 cieu1
 對對	tei3 tei3
-生日日	sang1 nik nik
-做十	tsou3 zhik
+生日日	sang1 nik4 nik4
+做十	tsou3 zhik4
 做壽	tsou3 zhieu3
 拜壽	pa3 zhieu3
 冇爻	meu2 ghao1
@@ -2310,13 +2310,13 @@ use_preset_vocabulary: true
 棺材	kuoe1 zai1
 壽枋	zhieu3 fong1
 老壽	lau2 zhieu3
-百歲	pak siu3
+百歲	pak4 siu3
 做孝	tsou3 hao3
 做素	tsou3 su3
 功子巾ㄦ	kung1 tsy2 king1 ng1
 孝頭㔶	hao3 deu1 ke2
-出喪	chiuik song1
-發喪	faeh song1
+出喪	chiuik4 song1
+發喪	faeh4 song1
 做墳	tsou3 veng1
 眙風水	tshy3 fung1 shiu2
 生壽墳	sang1 zhieu3 veng1
@@ -2326,14 +2326,14 @@ use_preset_vocabulary: true
 召魂	jiau3 weng1
 超度	chiau1 du3
 毒爻	deu3 ghao1
-𩑦爻	uek ghao1
+𩑦爻	uek4 ghao1
 
 ###N 交際訴訟
 
 事幹	zy3 koe3
 來往	lai1 yong2
 來去	lai1 khei3
-上落	zhiang2 lok
+上落	zhiang2 lok4
 走來嬉	tseu2 lai1 hi1
 商量	shiang1 liang1
 講閑談	kong2 ghae1 dae1
@@ -2341,33 +2341,33 @@ use_preset_vocabulary: true
 打電話	tang2 diae3 wo3
 應酬	ieng3 zhieu1
 相喚	siang1 huoe3
-請客	tshieng2 khak
+請客	tshieng2 khak4
 招待	ciau1 dai2
-待客	dai2 khak
+待客	dai2 khak4
 伴手	boe2 shieu2
 人情	ning1 zieng1
 送人情	sung3 ning1 zieng1
-做人客	tsou3 ning1 khak
+做人客	tsou3 ning1 khak4
 走親眷	tseu2 tshing1 kioe3
-客氣	khak khi3
+客氣	khak4 khi3
 泡茶	phao3 dzo1
 名片	mieng1 phiae3
 片子ㄦ	phiae3 tsy2 ng1
 請酒	tshieng2 tsieu2
-走去喫酒	tseu2 khei3 khiek tsieu2
+走去喫酒	tseu2 khei3 khiek4 tsieu2
 茶點	dzo1 tiae2
-茶食	dzo1 zhiek
-發請帖	faeh tshieng2 thiaeh
+茶食	dzo1 zhiek4
+發請帖	faeh4 tshieng2 thiaeh4
 擺酒	pa2 tsieu2
 擺酒水	pa2 tsieu2 shiu2
 篩酒	sa1 tsieu2
 酒干	tsieu2 koe1
-配夾別人飯碗頭	phei3 kaeh bieh ning1 vae3 uoe2 deu1
+配夾別人飯碗頭	phei3 kaeh4 bieh4 ning1 vae3 uoe2 deu1
 揩油	kha1 yeu1
 吩咐	feng1 fu3
-碰著	bang3 jiak
-撞著	dziong3 jiak
-接應	tsieh ieng3
+碰著	bang3 jiak4
+撞著	dziong3 jiak4
+接應	tsieh4 ieng3
 叫句渠	kiao3 kiu3 gei1
 開頑笑	khai1 nguae1 siau3
 開𠆩笑	khai1 vae1 siau3
@@ -2376,27 +2376,27 @@ use_preset_vocabulary: true
 麻煩唄	mo1 vae1 ba3
 生受	sang1 zhieu2
 謝謝	zia3 zia3
-得罪	tek zei2
-對弗起	tei3 fek khi2
-對弗住	tei3 fek jiu3
+得罪	tek4 zei2
+對弗起	tei3 fek4 khi2
+對弗住	tei3 fek4 jiu3
 冇關系	meu2 kuae1 yi3
-弗來緊	fek lai1 king2
-弗用客氣	fek yung3 khak khi3
+弗來緊	fek4 lai1 king2
+弗用客氣	fek4 yung3 khak4 khi3
 回爻	wei1 ghao1
 慢慢走	mae3 mae3 tseu2
-慢慢踏	mae3 mae3 deh
-踏好仂	deh hau2 lek
+慢慢踏	mae3 mae3 deh4
+踏好仂	deh4 hau2 lek4
 幫忙	pong1 mong1
 相幫忙	siang1 pong1 mong1
 做隊	tsou3 dei3
-合伙	keh hou2
-合伙	gheh hou2
-搭股份	teh ku2 veng3
-搭一股	teh ik ku2
-答應	teh ieng3
-弗答應	fek teh ieng3
+合伙	keh4 hou2
+合伙	gheh4 hou2
+搭股份	teh4 ku2 veng3
+搭一股	teh4 ik4 ku2
+答應	teh4 ieng3
+弗答應	fek4 teh4 ieng3
 討好	thau2 hau2
-眙弗起	tshy3 fek khi2
+眙弗起	tshy3 fek4 khi2
 尋亂	zing1 loe3
 扳岔頭	pae1 tsho3 deu1
 爭起	tsang1 khi2
@@ -2414,14 +2414,14 @@ use_preset_vocabulary: true
 碓你㚷	tei3 ni2 na2
 團圈讖來	doe1 khioe1 tshae3 lai1
 讖願	tshae3 ngioe3
-學嘴	ghok tsy2
+學嘴	ghok4 tsy2
 有關系	yeu2 kuae1 yi3
-軋姘頭	gaeh phieng1 deu1
+軋姘頭	gaeh4 phieng1 deu1
 共親家	giung3 tshing1 ko1
 打弸	tang2 peng1
-講弗來	kong2 fek lai1
+講弗來	kong2 fek4 lai1
 冇講話	meu2 kong2 wo3
-弗講個	fek kong2 keh
+弗講個	fek4 kong2 keh4
 弄鬆	lung3 sung1
 裝打	tsong1 tang2
 裝狡	tsong1 kao2
@@ -2429,61 +2429,61 @@ use_preset_vocabulary: true
 死對頭	sy2 tei3 deu1
 罪頭	zei2 deu1
 頓罪頭	toeng3 zei2 deu1
-插嘴	tshaeh tsy2
+插嘴	tshaeh4 tsy2
 欺侮	khi1 mu2
-做作	tsou3 tsok
+做作	tsou3 tsok4
 做起	tsou3 khi2
 擺架子	pa2 ko3 tsy2
-擺架落子	pa2 ko3 lok tsy2
+擺架落子	pa2 ko3 lok4 tsy2
 假病	ko2 bieng3
 假懵	ko2 mung2
-講瞎話	kong2 haeh wo3
-講譀話	kong2 haeh wo3
+講瞎話	kong2 haeh4 wo3
+講譀話	kong2 haeh4 wo3
 吹牛屄	chiu1 ngieu1 pi1
-拍馬匹	phak mo2 phik
+拍馬匹	phak4 mo2 phik4
 打圓場	tang2 yoe1 jiang1
-趕出爻	koe2 chiuik ghao1
+趕出爻	koe2 chiuik4 ghao1
 打官司	tang2 kuoe1 sy1
 告狀	kau3 zong3
 告起	kau3 khi2
 承認	zhieng1 ning3
 口供	kheu2 kiung3
-得賄	tek huei3
+得賄	tek4 huei3
 行賄	ghang1 huei3
-罰款	vaeh khuoe2
-殺頭	saeh deu1
+罰款	vaeh4 khuoe2
+殺頭	saeh4 deu1
 槍斃	tshiang1 bi3
 手銬	shieu2 khau3
-腳鏈	kiak lie1
-腳鐐	kiak liao1
+腳鏈	kiak4 lie1
+腳鐐	kiak4 liao1
 捆起	khueng2 khi2
 牢監	lau1 kae1
 班房	pae1 bong1
 犯人	vae2 ning1
-解出	ka3 chiuik
+解出	ka3 chiuik4
 通行證	thung1 ghang1 cieng3
 公印	kung1 ing3
 私章	sy1 ciang1
 蓋圖章	ka3 du1 ciang1
-及印	gik ing3
-掘印	gioeh ing3
+及印	gik4 ing3
+掘印	gioeh4 ing3
 繳稅銀	kiao2 shiu3 nging1
 房租	bong1 tsu1
-屋租錢	uk tsu1 zie1
+屋租錢	uk4 tsu1 zie1
 田租銀	diae1 tsu1 nging1
-租穀	tsu1 kuk
+租穀	tsu1 kuk4
 田契	diae1 khi3
 高利貸	kau1 li3 thai3
-寫契墨	sia2 khi3 mek
+寫契墨	sia2 khi3 mek4
 字眼寫爻	zy3 ngae2 sia2 ghao1
-圈花押	khioe1 huo1 aeh
-捺指頭印	naeh tsy2 deu1 ing3
+圈花押	khioe1 huo1 aeh4
+捺指頭印	naeh4 tsy2 deu1 ing3
 
 ###O 商貿行業
 
 會市	wei3 zy2
-市日	zy2 nik
-墟日	khei1 nik
+市日	zy2 nik4
+墟日	khei1 nik4
 店號	tiae3 ghau3
 招牌	ciau1 ba1
 店面	tiae3 mie3
@@ -2492,30 +2492,30 @@ use_preset_vocabulary: true
 行販	ghong1 fae3
 攤ㄦ	thae1 ng1
 擺攤ㄦ	pa2 thae1 ng1
-賣嘯客	ma3 siao3 khak
-賣小客	ma3 siau2 khak
-貨色	hou3 sek
+賣嘯客	ma3 siao3 khak4
+賣小客	ma3 siau2 khak4
+貨色	hou3 sek4
 開店	khai1 tiae3
 做生意	tsou3 sang1 i3
 跑單幫	bao1 tae1 pong1
 撍鈔票	tse1 tshao1 phiau3
-走菜館喫	tseu2 tshai3 kuoe2 khiek
+走菜館喫	tseu2 tshai3 kuoe2 khiek4
 堂倌	dong1 kuoe1
 行俏	ghong1 tshiau3
 開起	khai1 khi2
-發興	faeh hieng3
+發興	faeh4 hieng3
 關爻	kuae1 ghao1
 倒場	tau2 jiang1
 盤貨	boe1 hou3
 盤存	boe1 zoeng1
 大櫃	da3 giu3
 牙郎	ngo1 long1
-發薪水	faeh sing1 shiu2
+發薪水	faeh4 sing1 shiu2
 工錢	kung1 zie1
 伙計	hou2 ki3
-做學生意	tsou3 ghok sang1 i3
-人客	ning1 khak
-買客	ma2 khak
+做學生意	tsou3 ghok4 sang1 i3
+人客	ning1 khak4
+買客	ma2 khak4
 主顧	ciu2 ku3
 老主顧	lau2 ciu2 ku3
 賬房間	ciang3 bong1 kae1
@@ -2527,16 +2527,16 @@ use_preset_vocabulary: true
 欠場面	khie3 jiang1 mie3
 場面	jiang1 mie3
 揹場面	pei1 jiang1 mie3
-拆賬	tshak ciang3
-拆場面	tshak jiang1 mie3
+拆賬	tshak4 ciang3
+拆場面	tshak4 jiang1 mie3
 上賬	zhiang2 ciang3
 賒賬	shio1 ciang3
 取賬	tshiu2 ciang3
 開價	khai1 ko3
 還價	wae1 ko3
-實碼	zhik mo2
+實碼	zhik4 mo2
 漲起	ciang2 khi2
-塌爻	thaeh ghao1
+塌爻	thaeh4 ghao1
 摶堆	doe1 tei1
 倒來	tau2 lai1
 算盤	soe3 boe1
@@ -2547,46 +2547,46 @@ use_preset_vocabulary: true
 秤花	chieng3 huo1
 秤錘	chieng3 jiu1
 稱重量	chieng1 jiung2 liang3
-遁落	doeng3 lok
+遁落	doeng3 lok4
 盤纏	boe1 jie3
 盤傳	boe1 jioe1
-行綱水腳	ghang1 kong1 shiu2 kiak
+行綱水腳	ghang1 kong1 shiu2 kiak4
 行綱	ghang1 kong1
-水腳	shiu2 kiak
+水腳	shiu2 kiak4
 本錢	peng2 zie1
-利息	li3 siek
+利息	li3 siek4
 近錢	ging2 zie1
 利子ㄦ	li3 tsy2 ng1
 運道好	yuing3 dau2 hau2
 便宜	bie3 ngi1
 近銅錢	ging2 dung1 zie1
-畀人𤳘去	pek ning1 theng1 khei3
+畀人𤳘去	pek4 ning1 theng1 khei3
 贐女兒	zing3 na2 ni1
 贐兒子	zing3 ni1 tsy2
 贐泥子	zing3 ni1 tsy2
-贐石膏	zing3 zhiek kau1
-贐石膏	zing3 zhiak kau1
-折本	zhieh peng2
-錄銅錢	luk dung1 zie1
-錄番錢	luk fae1 zie1
-錄鈔票	luk tshao1 phiau3
+贐石膏	zing3 zhiek4 kau1
+贐石膏	zing3 zhiak4 kau1
+折本	zhieh4 peng2
+錄銅錢	luk4 dung1 zie1
+錄番錢	luk4 fae1 zie1
+錄鈔票	luk4 tshao1 phiau3
 銅錢	dung1 zie1
 銅板	dung1 pae2
-鉛角子	khae1 kok tsy2
+鉛角子	khae1 kok4 tsy2
 零碎	lieng1 sei3
 鈔票	tshao1 phiau3
 番錢	fae1 zie1
 銀番錢	nging1 fae1 zie1
 單個	tae1 kou3
-單角	tae1 kok
+單角	tae1 kok4
 單分	tae1 feng1
-稅屋宕	shiu3 uk dong3
-雜貨店	zeh hou3 tiae3
+稅屋宕	shiu3 uk4 dong3
+雜貨店	zeh4 hou3 tiae3
 醬園	tsiang3 yoe1
 酒戶	tsieu2 wu2
 酒味店ㄦ	tsieu2 mi3 tiae3 ng1
 布店	pu3 tiae3
-百貨店	pak hou3 tiae3
+百貨店	pak4 hou3 tiae3
 碗店	uoe2 tiae3
 菜館	tshai3 kuoe2
 麵店	miae3 tiae3
@@ -2594,29 +2594,29 @@ use_preset_vocabulary: true
 酒店	tsieu2 tiae3
 酒家	tsieu2 ko1
 茶館店	dzo1 kuoe2 tiae3
-客棧	khak zae3
+客棧	khak4 zae3
 旅館	li2 kuoe2
 剃頭店	thi3 deu1 tiae3
 混堂	weng2 dong1
-浴室	yuk shik
+浴室	yuk4 shik4
 盆湯	beng1 thong1
 鉎缸	sang1 kong1
-肉店	niuk tiae3
-肉架	niuk ko3
+肉店	niuk4 tiae3
+肉架	niuk4 ko3
 剪布	tsie2 pu3
-打肉	tang2 niuk
+打肉	tang2 niuk4
 舀油	yau2 yeu1
 粜米	thiao3 mi2
-撮藥	tshoeh yak
-買藥	ma2 yak
+撮藥	tshoeh4 yak4
+買藥	ma2 yak4
 
 ###P 交通
 
 街路	ka1 lu3
 巷弄	ghong3 lung3
 巷弄㽘	ghong3 lung3 ghong2
-巷弄峽	ghong3 lung3 ghaeh
-巷弄峽	ghong3 lung3 gaeh
+巷弄峽	ghong3 lung3 ghaeh4
+巷弄峽	ghong3 lung3 gaeh4
 公路	kung1 lu3
 車路	chio1 lu3
 走路	tseu2 lu3
@@ -2634,16 +2634,16 @@ use_preset_vocabulary: true
 料車	liao3 chio1
 三輪車	sae1 liuing1 chio1
 板車	pae2 chio1
-馬達卡	mo2 daeh kha2
-蹋腳車	daeh kiak chio1
-踏腳車	deh kiak chio1
+馬達卡	mo2 daeh4 kha2
+蹋腳車	daeh4 kiak4 chio1
+踏腳車	deh4 kiak4 chio1
 暈車	yuing3 chio1
 趁車	ching3 chio1
-落車	lok chio1
+落車	lok4 chio1
 上車	zhiang2 chio1
 輪盤	liuing1 boe1
-竹排	ciuk ba1
-竹簰	ciuk ba1
+竹排	ciuk4 ba1
+竹簰	ciuk4 ba1
 船篷	zhioe1 bung1
 槳𥫷	tsiang2 khieu1
 道士頭	dau2 zy2 deu1
@@ -2662,81 +2662,81 @@ use_preset_vocabulary: true
 梭船ㄦ	sou1 zhioe1 ng1
 蟑蜢船ㄦ	ciang1 mang2 zhioe1 ng1
 趁船	ching3 zhioe1
-踫落	bae1 lok
+踫落	bae1 lok4
 划船	wo1 zhioe1
 暈船	yuing3 zhioe1
 
 ###Q 文化教育
 
-讀書人	duk shy1 ning1
-識字眼個	shiek zy3 ngae2 keh
-弗識字眼個	fek shiek zy3 ngae2 keh
-學堂	ghok dong1
-教室	kao3 shik
+讀書人	duk4 shy1 ning1
+識字眼個	shiek4 zy3 ngae2 keh4
+弗識字眼個	fek4 shiek4 zy3 ngae2 keh4
+學堂	ghok4 dong1
+教室	kao3 shik4
 課堂	khou3 dong1
-上學堂	zhiang2 ghok dong1
-上學	zhiang2 ghok
-放學	fong3 ghok
+上學堂	zhiang2 ghok4 dong1
+上學	zhiang2 ghok4
+放學	fong3 ghok4
 上課	zhiang2 khou3
 退班	thei3 pae1
-懶學	lae2 ghok
+懶學	lae2 ghok4
 關堂	kuae1 dong1
 大考	da3 khau2
 改考卷	kai2 khau2 kioe3
 頭名	deu1 mieng1
-塌拉名	thaeh leh mieng1
-單百分	tae1 pak feng1
+塌拉名	thaeh4 leh4 mieng1
+單百分	tae1 pak4 feng1
 簿ㄦ	bu2 ng1
 信紙	sing3 tsy2
 信封	sing3 fung1
-信殼	sing3 khok
-墨筆	mek pik
-自來水筆	zy3 lai1 shiu2 pik
-藍水筆	lae1 shiu2 pik
-圓珠筆	yoe1 ciu1 pik
-原珠筆	ngioe1 ciu1 pik
-鉛筆	khae1 pik
-筆㔶	pik ke2
-墨汁	mek cik
-墨水	mek shiu2
+信殼	sing3 khok4
+墨筆	mek4 pik4
+自來水筆	zy3 lai1 shiu2 pik4
+藍水筆	lae1 shiu2 pik4
+圓珠筆	yoe1 ciu1 pik4
+原珠筆	ngioe1 ciu1 pik4
+鉛筆	khae1 pik4
+筆㔶	pik4 ke2
+墨汁	mek4 cik4
+墨水	mek4 shiu2
 園瓦	yoe1 nguo2
 苑瓦	ioe2 nguo2
-磨墨	mou1 mek
+磨墨	mou1 mek4
 灤開	loe1 khai1
-蕩筆	dong3 pik
-黑板	hek pae2
-粉筆	feng2 pik
-黑板擦	hek pae2 tshaeh
-粉板擦	feng2 pae2 tshaeh
+蕩筆	dong3 pik4
+黑板	hek4 pae2
+粉筆	feng2 pik4
+黑板擦	hek4 pae2 tshaeh4
+粉板擦	feng2 pae2 tshaeh4
 皮𥫷ㄦ	bi1 khieu1 ng1
-橡皮擦	ziang2 bi1 tshaeh
-一畫	ik wo3
-一橫	ik wang1
-一直	ik jiek
-一踢	ik thiek
-一點	ik tiae2
-一撇	ik phiaeh
-一捺	ik naeh
+橡皮擦	ziang2 bi1 tshaeh4
+一畫	ik4 wo3
+一橫	ik4 wang1
+一直	ik4 jiek4
+一踢	ik4 thiek4
+一點	ik4 tiae2
+一撇	ik4 phiaeh4
+一捺	ik4 naeh4
 排邊	ba1 piae1
 單徛人	tae1 gi2 ning1
 雙徛人	siong1 gi2 ning1
-撲甌	phuk eu1
+撲甌	phuk4 eu1
 豎心	zhiu2 sing1
 耳朵排邊	ni2 tou2 ba1 piae1
 反文	fae2 meng1
 反犬	fae2 khioe2
 挑土	thiao1 thu2
 挑王	thiao1 yong1
-病殼	bieng3 khok
+病殼	bieng3 khok4
 走之	tseu2 tsy1
 挑手	thiao1 shieu2
 草頭	tshau2 deu1
 涂爻	du1 ghao1
 迵爻	dung3 ghao1
-寫白字	sia2 bak zy3
-字眼寫拉爻	zy3 ngae2 sia2 leh ghao1
-字眼拙	zy3 ngae2 cioeh
-讀書	duk shy1
+寫白字	sia2 bak4 zy3
+字眼寫拉爻	zy3 ngae2 sia2 leh4 ghao1
+字眼拙	zy3 ngae2 cioeh4
+讀書	duk4 shy1
 
 ###R 娛樂
 
@@ -2745,56 +2745,56 @@ use_preset_vocabulary: true
 瞞樁ㄦ	moe1 ciong1 ng1
 擺擺盆ㄦ	pa2 pa2 beng1 ng1
 翻筋倒	fae1 king1 tau2
-㧒臺勁	yuik dai1 kieng3
-甩臺勁	huaeh dai1 kieng3
+㧒臺勁	yuik4 dai1 kieng3
+甩臺勁	huaeh4 dai1 kieng3
 甩臺勁	huae2 dai1 kieng3
 打火輪	tang2 hou2 liuing1
 頂水鰭	tieng2 shiu2 gi1
-打撲克	tang2 phuk khek
+打撲克	tang2 phuk4 khek4
 照相	ciau3 siang3
 照相	ciau3 siang3
 人ㄦ	ning1 ng1
-狡調個物事	kao2 diao3 keh mek zy3
-打弗倒ㄦ	tang2 fek tau2 ng1
+狡調個物事	kao2 diao3 keh4 mek4 zy3
+打弗倒ㄦ	tang2 fek4 tau2 ng1
 賤螺陀	zie3 lou1 dou1
 旋盤ㄦ	zioe3 boe1 ng1
 吹簫ㄦ	chiu1 siao1 ng1
 礌銅錢ㄦ	lei3 dung1 zie1 ng1
-踢毽子	thiek kie3 tsy2
-踢仔ㄦ	thiek tsy1 ng1
+踢毽子	thiek4 kie3 tsy2
+踢仔ㄦ	thiek4 tsy1 ng1
 𢳀仔ㄦ	mo1 tsy1 ng1
 摹仔ㄦ	mu1 tsy1 ng1
 打彈子	tang2 dae3 tsy2
 跳繩	diao1 zhieng1
 做寓猜	tsou3 ngiu3 tshai1
 猜寓	tshai1 ngiu3
-豁拳	huoeh gioe1
+豁拳	huoeh4 gioe1
 騰丁炮	deng1 tieng1 phao3
-著棋	ciak gi1
+著棋	ciak4 gi1
 車馬炮	kei1 mo2 phao3
-卒ㄦ拱過	tsoek ng1 kiung2 kou3
+卒ㄦ拱過	tsoek4 ng1 kiung2 kou3
 士岔起	zy2 tsho3 khi2
 相飛上	siang3 fi1 zhiang2
 炮耨去	phao3 neu3 khi2
 炮㧸去	phao3 phang1 khei3
-王坐出	yong1 zou2 chiuik
-將一軍	tsiang1 ik kiuing1
-喫小卒	khiek siau2 tsoek
-馬踏爻	mo2 deh ghao1
-馬蹋爻	mo2 daeh ghao1
+王坐出	yong1 zou2 chiuik4
+將一軍	tsiang1 ik4 kiuing1
+喫小卒	khiek4 siau2 tsoek4
+馬踏爻	mo2 deh4 ghao1
+馬蹋爻	mo2 daeh4 ghao1
 划龍船	wo1 lung1 zhioe1
 划龍燈	wo1 lung1 teng1
 滾獅子	kueng2 sy1 tsy2
-踏高蹺	deh kau1 khiau1
-蹋高蹺	daeh kau1 khiau1
-㧒千秋	yuik tshiae1 tshieu1
-甩千秋	huaeh tshiae1 tshieu1
+踏高蹺	deh4 kau1 khiau1
+蹋高蹺	daeh4 kau1 khiau1
+㧒千秋	yuik4 tshiae1 tshieu1
+甩千秋	huaeh4 tshiae1 tshieu1
 甩千秋	huae tshiae1 tshieu1
 打籃球	tang2 lae1 gieu1
-打蠟球	tang2 laeh gieu1
-踢足球	thiek tsiuk gieu1
+打蠟球	tang2 laeh4 gieu1
+踢足球	thiek4 tsiuk4 gieu1
 打拳	tang2 gioe1
-搩擂跤	gieh lei3 khao1
+搩擂跤	gieh4 lei3 khao1
 泅水ㄦ	zieu1 shiu2 ng1
 泅河ㄦ	zieu1 ghou1 ng1
 拱水ㄦ	kiung2 shiu2 ng1
@@ -2802,10 +2802,10 @@ use_preset_vocabulary: true
 仰攤ㄦ	ngiang2 thae1 ng1
 打水漂漂	tang2 shiu2 phiau1 phiau1
 賽跑	sai3 bao1
-射跑	zhiak bao1
+射跑	zhiak4 bao1
 變把戲	pie3 po2 hi3
-㧒流星	yuik lieu1 sieng1
-甩流星	huaeh lieu1 sieng1
+㧒流星	yuik4 lieu1 sieng1
+甩流星	huaeh4 lieu1 sieng1
 甩流星	huae lieu1 sieng1
 講書ㄦ	kong2 shy1 ng1
 講故事	kong2 ku3 zy3
@@ -2813,15 +2813,15 @@ use_preset_vocabulary: true
 講古話	kong2 ku2 wo3
 講笑話	kong2 siau3 wo3
 唱詞	chiang3 zy1
-唱蓮花落	chiang3 liae1 huo1 lok
+唱蓮花落	chiang3 liae1 huo1 lok4
 唱道情	chiang3 dau2 zieng1
 順口溜	zhiuing3 kheu2 lieu3
 做戲	tsou3 hi3
 京戲	kieng1 hi3
 紹興戲	zhiau2 hieng1 hi3
-越劇	yoeh giek
+越劇	yoeh4 giek4
 亂彈班	loe3 dae1 pae1
-木頭戲	muk deu1 hi3
+木頭戲	muk4 deu1 hi3
 戲班	hi3 pae1
 帶班	ta3 pae1
 戲臺人ㄦ	hi3 dai1 ning1 ng1
@@ -2838,7 +2838,7 @@ use_preset_vocabulary: true
 花旦	huo1 tae3
 小花臉	siau2 huo1 lae2
 行唱	ghong1 chiang3
-戲出	hi3 chiuik
+戲出	hi3 chiuik4
 後臺	gheu2 dai1
 鼓板	ku2 pae2
 行頭	ghang1 deu1
@@ -2851,60 +2851,60 @@ use_preset_vocabulary: true
 影戲	ieng2 hi3
 電影	diae3 ieng2
 留聲機	lieu1 shieng1 ki1
-拉二胡	leh ni3 wu1
+拉二胡	leh4 ni3 wu1
 挨胡琴	a2 wu1 ging1
 吹簫	chiu1 siao1
 打炮仗	tang2 phao3 jiang3
-百子炮	pak tsy2 phao3
+百子炮	pak4 tsy2 phao3
 焰火	ye3 hou2
 打賭	tang2 tu2
-骨牌九	kuek ba1 kieu2
-骨牌九牌ㄦ	kuek ba1 kieu2 ba1 ng1
+骨牌九	kuek4 ba1 kieu2
+骨牌九牌ㄦ	kuek4 ba1 kieu2 ba1 ng1
 打五關
 麻將	mo1 tsiang3
 搓麻將	tshou1 mo1 tsiang3
 做樁	tsou3 ciong1
-捺寶	naeh pau2
-擲骰子	jiek deu1 tsy2
-擲骰子	dzak deu1 tsy2
+捺寶	naeh4 pau2
+擲骰子	jiek4 deu1 tsy2
+擲骰子	dzak4 deu1 tsy2
 
 ###S 日常生活
 
 餓爻	ngou3 ghao1
 煮飯	cy2 vae3
 兜飯	teu1 vae3
-爭起喫	tsang1 khi2 khiek
-噎牢	iaeh lau1
-嚼弗動	ziak fek dung2
-打飽嗝	tang2 pao2 goeh 
+爭起喫	tsang1 khi2 khiek4
+噎牢	iaeh4 lau1
+嚼弗動	ziak4 fek4 dung2
+打飽嗝	tang2 pao2 goeh4 
 打噯	tang2 a3
-夾配	kaeh phei3
-呷茶	haeh dzo1
-呷酒	haeh tsieu2
-喫煙	khiek iae1
+夾配	kaeh4 phei3
+呷茶	haeh4 dzo1
+呷酒	haeh4 tsieu2
+喫煙	khiek4 iae1
 水煙筒	shiu2 iae1 dung1
 煙筒	iae1 dung1
 洗面	si2 mie3
-刷牙	saeh ngo1
-嗀口	huk kheu2
+刷牙	saeh4 ngo1
+嗀口	huk4 kheu2
 爬爬癢	bo1 bo1 yang2
 爬起	bo1 khi2
 捱牀	nga1 zhiong1
-著衣裳	ciak i1 zhiang1
+著衣裳	ciak4 i1 zhiang1
 帶帽子	ta3 mau3 tsy2
 戴帽子	tai3 mau3 tsy2
-脫衣裳	thoeh i1 zhiang1
-衫袖捋起	sae1 zieu3 loeh khi2
-洗浴	si2 yuk
+脫衣裳	thoeh4 i1 zhiang1
+衫袖捋起	sae1 zieu3 loeh4 khi2
+洗浴	si2 yuk4
 繳身體	kiao2 shing1 thi2
 衝把	chiung3 po2
 衝身體	chiung3 shing1 thi2
 梳頭	sy1 deu1
-杚頭	kuek deu1
+杚頭	kuek4 deu1
 剃頭	thi3 deu1
-燙頭髮	thong3 deu1 faeh
+燙頭髮	thong3 deu1 faeh4
 打辮ㄦ	tang2 biae2 ng1
-鐯指甲	jiak tsy2 kaeh
+鐯指甲	jiak4 tsy2 kaeh4
 剾鬍鬚	geu1 wu1 siu1
 𠞭耳朵	leu1 ni2 tou2
 剅耳朵	leu1 ni2 tou2
@@ -2919,79 +2919,79 @@ use_preset_vocabulary: true
 烘烘暖	hung1 hung1 noe2
 燂燂暖	de1 de1 noe2
 㶣㶣暖	dae1 dae1 noe2
-燈捺爻	teng1 naeh ghao1
+燈捺爻	teng1 naeh4 ghao1
 燈打過爻	teng1 tang2 kou3 ghao1
 嬉下ㄦ	hi1 gho3 ng1
-蕩一蕩	dong3 ik dong3
+蕩一蕩	dong3 ik4 dong3
 蕩街	dong3 ka1
-翻落	fae1 lok
+翻落	fae1 lok4
 㔶被	ke2 bi2
-睏落寣	khueng3 lok huek
+睏落寣	khueng3 lok4 huek4
 睏底深	khueng3 ti2 shing1
 睏沉險	khueng3 jing1 hie2
-睏弗著	khueng3 fek jiak
+睏弗著	khueng3 fek4 jiak4
 鼾起	hoe1 khi2
 挻懶腰	chie1 lae2 iau1
 打困喟	tang2 khueng3 khua3
 愛睏起	ai3 khueng3 khi2
-睉著	zou1 jiak
-咄起	toeh khi2
+睉著	zou1 jiak4
+咄起	toeh4 khi2
 做夢	tsou3 mung3
 做夢	tsou3 mong3
 睏講	khueng3 kong2
 熬夜	ngau1 ya3
 開夜車	khai1 ya3 chio1
-夾夜趕	kaeh ya3 koe2
+夾夜趕	kaeh4 ya3 koe2
 透夜衝	theu3 ya3 chiung1
 上班	zhiang2 pae1
-落班	lok pae1
-出門	chiuik meng1
+落班	lok4 pae1
+出門	chiuik4 meng1
 走歸	tseu2 kiu1
 走轉	tseu2 cioe2
-做生活	tsou3 sang1 woeh
+做生活	tsou3 sang1 woeh4
 洗衣	si2 i1
 汏衣裳	da3 i1 zhiang1
 掃地下	sau2 di3 gho2
-罨糞掃	ieh feng3 sau3
-㪑糞掃	ieh feng3 sau3
+罨糞掃	ieh4 feng3 sau3
+㪑糞掃	ieh4 feng3 sau3
 
 ###T 动作感觉
 
-聽著	thieng1 jiak
-眙著	tshy3 jiak
+聽著	thieng1 jiak4
+眙著	tshy3 jiak4
 綻開	diae3 khai1
 綻開	dzae3 khai1
-合攏	keh lung2
-眼珠密密著	ngae2 ciu1 mik mik jiak
-著眼睛	jiak ngae2 tsieng1
+合攏	keh4 lung2
+眼珠密密著	ngae2 ciu1 mik4 mik4 jiak4
+著眼睛	jiak4 ngae2 tsieng1
 眼瞪起	ngae2 jieng3 khi2
 眉頭皺攏	mi1 deu1 tseu3 lung2
 流眼淚	lieu1 ngae2 liu3
 㪗氣	theu2 khi3
 嘴繃開	tsy2 pang1 khai1
-喫飯	khiek vae3
-喫茶	khiek dzo1
-喫煙	khiek iae1
-喫酒	khiek tsieu2
-含一口水	ghe1 ik kheu2 shiu2
-啜一口湯	chioeh ik kheu2 thong1
-㰵一口湯	tsiuik ik kheu2 thong1
+喫飯	khiek4 vae3
+喫茶	khiek4 dzo1
+喫煙	khiek4 iae1
+喫酒	khiek4 tsieu2
+含一口水	ghe1 ik4 kheu2 shiu2
+啜一口湯	chioeh4 ik4 kheu2 thong1
+㰵一口湯	tsiuik4 ik4 kheu2 thong1
 吮奶頭
 舔舐
 吹氣
 𧮙人
 頭𩔝𩔝	deu1 khing3 khing3
-頭咄咄	deu1 toeh toeh
+頭咄咄	deu1 toeh4 toeh4
 頭玍起	deu1 nang1 khi2
 頭㑚起	deu1 na3 khi2
 頭礌轉	deu1 lei3 cioe2
 手揹起	shieu2 pei1 khi2
-手敫敫	shieu2 yak yak
-手撎撎	shieu2 iaeh iaeh
+手敫敫	shieu2 yak4 yak4
+手撎撎	shieu2 iaeh4 iaeh4
 手放爻	shieu2 fong3 ghao1
-手敒出	shieu2 shing1 chiuik
+手敒出	shieu2 shing1 chiuik4
 動手	dung2 shieu2
-拍手	phak shieu2
+拍手	phak4 shieu2
 盲眼睛
 盲碗口
 盲耳朵
@@ -3000,8 +3000,8 @@ use_preset_vocabulary: true
 拶柴火
 摜石頭
 摜炸彈
-夾在肋肢胛下	gaeh lai2 lek tsy1 kaeh gho2
-夾在肋扎下	gaeh lai2 lek tsaeh gho2
+夾在肋肢胛下	gaeh4 lai2 lek4 tsy1 kaeh4 gho2
+夾在肋扎下	gaeh4 lai2 lek4 tsaeh4 gho2
 遞過去
 拉手
 𠡒緊
@@ -3029,8 +3029,8 @@ use_preset_vocabulary: true
 掐蝨子
 掐老白蝨
 捧大卵脬
-摸著	mok jiak
-摸丸	mok woe1
+摸著	mok4 jiak4
+摸丸	mok4 woe1
 攂皮膚
 飭緊繩
 飭繩
@@ -3052,13 +3052,13 @@ use_preset_vocabulary: true
 擎起
 揹起
 托牢
-接牢	tsieh lau1
+接牢	tsieh4 lau1
 連起	lie1 khi2
-接起	tsieh khi2
+接起	tsieh4 khi2
 擡起
 壓牢
 揹在肩胛上
-掇碗	toeh uoe2
+掇碗	toeh4 uoe2
 搦筷子
 搦箸
 搬物事
@@ -3079,11 +3079,11 @@ use_preset_vocabulary: true
 削生梨
 削菠蘿
 削皮
-切開	tshiaeh khai1
+切開	tshiaeh4 khai1
 𠞭鼻頭涴
 甩乾	huae2 koe1
-甩乾	huaeh koe1
-㧒乾	yuik koe1
+甩乾	huaeh4 koe1
+㧒乾	yuik4 koe1
 掀開	hie1 khai1
 枵開	hiau1 khai1
 開鑊㔶
@@ -3122,7 +3122,7 @@ use_preset_vocabulary: true
 折衣裳
 拗斷
 重起	jiung3 khi2
-集起	zik khi2
+集起	zik4 khi2
 鋪磚頭
 鋪席子
 鋪席
@@ -3146,11 +3146,11 @@ use_preset_vocabulary: true
 趕走
 𧼱上
 趕上
-撲在	phuk lai2
+撲在	phuk4 lai2
 拱底	kiung2 ti2
 步水
 絆腳
-軋上車	gaeh zhiang2 chio1
+軋上車	gaeh4 zhiang2 chio1
 稹險
 擔擔
 跟牢
@@ -3180,15 +3180,15 @@ use_preset_vocabulary: true
 過爻	kou3 ghao1
 火過爻
 拌水泥
-鼓藥水	ku2 yak shiu2
+鼓藥水	ku2 yak4 shiu2
 匄渠鈔票
 匄渠銅錢
 挨畀
 掗畀
 揹包
-佝落	heu1 lok
-磕落	kheh lok
-矻落	khuek lok
+佝落	heu1 lok4
+磕落	kheh4 lok4
+矻落	khuek4 lok4
 槌背	jiu1 pei3
 囥臺子上向
 摻酒	sae1 tsieu2
@@ -3204,7 +3204,7 @@ use_preset_vocabulary: true
 入袋
 打圓圈	tang2 yoe1 khioe1
 裝裝爽	tsong1 tsong1 song2
-捉牢	ciok lau1
+捉牢	ciok4 lau1
 劃自來火
 遁爻
 銅錢遁爻
@@ -3212,17 +3212,17 @@ use_preset_vocabulary: true
 囥物事
 囥事幹
 躲起來
-尋著	zing1 jiak
+尋著	zing1 jiak4
 尋物事
 尋事幹
-遁落	doeng3 lok
-攔牢	laeh lau1
-長落	dzang3 lok
+遁落	doeng3 lok4
+攔牢	laeh4 lau1
+長落	dzang3 lok4
 褪地方
 糟糧食
 糟爻
 擠皁	tsi2 zau2
-滿出	moe2 chiuik
+滿出	moe2 chiuik4
 漏水
 衣裳縮爻
 衣裳縮脫
@@ -3240,7 +3240,7 @@ use_preset_vocabulary: true
 球礌落去爻
 水涌爻
 褪皮
-砑腳	ngo3 kiak
+砑腳	ngo3 kiak4
 䞁䞁相
 䞁䞁看
 迫牢
@@ -3250,65 +3250,65 @@ use_preset_vocabulary: true
 打碼	tang2 mo2
 想辦法
 想去
-曉得	hiao2 tek
+曉得	hiao2 tek4
 懂罷	tung2 ba2
-認著	ning3 jiak
-弗識	fek shiek
+認著	ning3 jiak4
+弗識	fek4 shiek4
 喜歡	hi2 huoe1
-作興	tsok hieng1
+作興	tsok4 hieng1
 高興	kau1 hieng3
-快活	khua3 woeh
+快活	khua3 woeh4
 生氣	sang1 khi3
-發脾氣	faeh bi1 khi3
+發脾氣	faeh4 bi1 khi3
 討厭	thau2 ie3
-說䛚	shiu3 liak
-數䛚	su3 liak
+說䛚	shiu3 liak4
+數䛚	su3 liak4
 護牢
-樂事	lok zy3
+樂事	lok4 zy3
 眼黃	ngae2 wong1
-得人憎	tek ning1 tseng1
+得人憎	tek4 ning1 tseng1
 可憐	khou2 liae1
-苦極	khu2 giek
+苦極	khu2 giek4
 慌起	huong2 khi2
 流起	lieu1 khi2
 懰起	lieu2 khi2
 眙妒	tshy3 tu3
 詈世	li3 shi3
-夾活詈	kaeh woeh li3
-夾活戾	kaeh woeh li3
+夾活詈	kaeh4 woeh4 li3
+夾活戾	kaeh4 woeh4 li3
 嫌憎	yae1 tseng1
 取笑	tshiu2 siau3
 好過	hau2 kou3
 寫意	sia2 i3
-舒服	shy1 vuk
+舒服	shy1 vuk4
 痛快	thung3 khua3
-值錢	jiek zie1
+值錢	jiek4 zie1
 值錢渠
 心痛	sing1 thung3
-愛惜	ai3 siek
+愛惜	ai3 siek4
 怪渠
 怪汝
 怪我
 怪你
 埋怨	ma1 ioe3
-口渴	kheu2 khoeh
+口渴	kheu2 khoeh4
 打悔心	tang2 huei3 sing1
 留心	lieu1 sing1
-驚一驚	kieng1 ik kieng1
+驚一驚	kieng1 ik4 kieng1
 擔心架	tae1 sing1 ko3
 勞心	lau1 sing1
-玍得	nang1 tek
-巴弗得	po1 fek tek
-弗捨得	fek shio2 tek
-喫弗落	khiek fek lok
+玍得	nang1 tek4
+巴弗得	po1 fek4 tek4
+弗捨得	fek4 shio2 tek4
+喫弗落	khiek4 fek4 lok4
 疑心	ngi1 sing1
 記掛心	ki3 kuo3 sing1
 弔戀	tiao3 lioe3
 想念	siang2 niae3
 記牢	ki3 lau1
 悗記爻	meng2 ki3 ghao1
-覺得	kok tek
-覺著	kok jiak
+覺得	kok4 tek4
+覺著	kok4 jiak4
 猜想	tshai1 siang2
 相信	siang1 sing3
 只怕	tsy2 pho3
@@ -3317,21 +3317,21 @@ use_preset_vocabulary: true
 獃爻	ngai1 ghao1
 拉倒	la1 tau2
 賴爻	la3 ghao1
-賴都爻	la3 taeh ghao1
+賴都爻	la3 taeh4 ghao1
 好罷	hau2 ba2
 裝好罷	tsong1 hau2 ba2
-用著罷	yung3 jiak ba2
-弗興	fek hieng1
-用弗著	yung3 fek jiak
-弗啻	fek sy3
+用著罷	yung3 jiak4 ba2
+弗興	fek4 hieng1
+用弗著	yung3 fek4 jiak4
+弗啻	fek4 sy3
 趕逮	koe2 dai3
-趕弗逮	koe2 fek dai3
+趕弗逮	koe2 fek4 dai3
 
 ###U 形容性狀
 
 好險	hau2 hie2
-弗蟊	fek meu1
-用弗著	yung3 fek jiak
+弗蟊	fek4 meu1
+用弗著	yung3 fek4 jiak4
 噋扳	thoeng2 pae1
 噋頭勢
 褪寬	thoeng3 khuoe1
@@ -3339,8 +3339,8 @@ use_preset_vocabulary: true
 衣裳緊
 路闊
 路狹
-了得	liao2 tek
-了弗得	liao2 fek tek
+了得	liao2 tek4
+了弗得	liao2 fek4 tek4
 懵過過	mung2 kou3 kou3
 曬黑
 青布
@@ -3357,7 +3357,7 @@ use_preset_vocabulary: true
 地上濫
 水渾
 水清
-割切	koeh tshiaeh
+割切	koeh4 tshiaeh4
 生好	sang1 hau2
 漂亮	phiau3 liang3
 難眙	nae1 tshy3
@@ -3369,7 +3369,7 @@ use_preset_vocabulary: true
 拌得勻
 打生	tang2 sang1
 愛緊	ai3 king2
-鬧熱	nao3 nieh
+鬧熱	nao3 nieh4
 冷清	lang2 tshieng1
 喑靜	ing1 zieng2
 門市	meng1 zy2
@@ -3381,7 +3381,7 @@ use_preset_vocabulary: true
 了滯	liao2 ji3
 光生	kuong1 sang1
 清水	tshieng1 shiu2
-𩝨肉	huo1 niuk
+𩝨肉	huo1 niuk4
 𩝨爛	huo lae3
 衣裳破
 菜老
@@ -3390,8 +3390,8 @@ use_preset_vocabulary: true
 後生	gheu2 sang1
 嫩遜	noeng3 soeng3
 菜嫩
-迫脂膠黏	pak tsy1 kao1 nie1
-滑池池	waeh dzy1 dzy1
+迫脂膠黏	pak4 tsy1 kao1 nie1
+滑池池	waeh4 dzy1 dzy1
 刀快
 木頭爛爻
 木頭爛脫
@@ -3416,78 +3416,78 @@ use_preset_vocabulary: true
 人㾹
 精肉
 弄賺
-快活	khua3 woeh
+快活	khua3 woeh4
 暢快	chiang3 khua3
 順徑	zhiuing3 kieng3
 難過	nae1 kou3
 便當	bie3 tong1
-驚得人憎	kieng1 tek ning1 tseng1
-怕得人憎	pho3 tek ning1 tseng1
-踔躍	chiok yak
+驚得人憎	kieng1 tek4 ning1 tseng1
+怕得人憎	pho3 tek4 ning1 tseng1
+踔躍	chiok4 yak4
 靜定	zieng2 dieng3
 善份	zhie2 veng3
 糊塗	wu1 du1
-勤力	ging1 liek
-巴給	po1 kik
+勤力	ging1 liek4
+巴給	po1 kik4
 有空	yeu2 khung3
 靈泛	lieng1 fae3
-活動	woeh dung2
-老實	lau2 zhik
+活動	woeh4 dung2
+老實	lau2 zhik4
 憨氣	he1 khi3
-滑頭	waeh deu1
-滑頭	guaeh deu1
-體格好	thi2 kak hau2
-體格蟊	thi2 kak meu1
+滑頭	waeh4 deu1
+滑頭	guaeh4 deu1
+體格好	thi2 kak4 hau2
+體格蟊	thi2 kak4 meu1
 人懀
 軟場	nioe2 jiang1
 倒黴	tau2 mei3
-各樣	kok yang3
-各經	kok kieng1
+各樣	kok4 yang3
+各經	kok4 kieng1
 死板	sy2 pae2
-死執	sy2 cik
+死執	sy2 cik4
 全無用個
 頹灰	dei1 huei1
 貓屄	mao1 pi1
 小氣	siau2 khi3
 皮臭	bi1 chieu3
-臀ㄦ夾	doeng1 ng1 kaeh
-苦極	khu2 giek
+臀ㄦ夾	doeng1 ng1 kaeh4
+苦極	khu2 giek4
 省徑	sang2 kieng3
 用大	yung3 dou3
-大局	dou3 giuk
-舍割	shio2 koeh
-舍力大	shio2 liek da3
+大局	dou3 giuk4
+舍割	shio2 koeh4
+舍力大	shio2 liek4 da3
 大方	da3 fong1
 全身	zioe1 shing1
 統身	thung2 shing1
-弸出	phung1 chiuik
-㠮出	phung1 chiuik
+弸出	phung1 chiuik4
+㠮出	phung1 chiuik4
 杠起	kong3 khi2
-吸底	hik ti2
+吸底	hik4 ti2
 相像	siang1 ziang2
 相似	siang1 zy2
 共樣	giung3 yang3
-一色	ik sek
+一色	ik4 sek4
 扁底	piae2 ti2
 麻煩	mo1 vae1
 生受	sang1 zhieu2
-用著	yung3 jiak
-用著險	yung3 jiak hie2
+用著	yung3 jiak4
+用著險	yung3 jiak4 hie2
 有坯	yeu2 phei1
 有坯險	yeu2 phei1 hie2
 冇用	meu2 yung3
-用弗著	yung3 fek jiak
+用弗著	yung3 fek4 jiak4
 無坯
 冇坯	meu2 phei1
 鏖糟裝	au1 tsau1 tsong1
 罪過黴	zei2 kou3 mei3
 乾脆	koe1 tshiu3
-條直	diao1 jiek
+條直	diao1 jiek4
 豪𢜶	ghau1 sau3
 爽快	song2 khua3
-嚕嗦	lu2 sok
+嚕嗦	lu2 sok4
 獃板	ngai1 pae2
-活潑	woeh phoeh
+活潑	woeh4 phoeh4
 難爲情	nae1 yu1 zieng1
 詈世	li3 shi3
 倒黴	tau2 mei3
@@ -3496,12 +3496,12 @@ use_preset_vocabulary: true
 香人	hiang1 ning1
 皮蚩	bi1 tshy1
 賣娘	ma3 niang1
-拗彆	ao2 piaeh
-拗孽	ao2 ngieh
+拗彆	ao2 piaeh4
+拗孽	ao2 ngieh4
 刁鑽	tiao1 tsoe1
 奇怪	gi1 kua3
 道地	dau2 di3
-實在	zhik zai2
+實在	zhik4 zai2
 溫暾	ueng1 thoeng1
 
 ###V 虛詞
@@ -3518,8 +3518,8 @@ use_preset_vocabulary: true
 新走
 正好	cieng3 hau2
 扣門ㄦ	kheu3 meng1 ng1
-恰兩恰ㄦ	khaeh liang2 khaeh ng1
-恰恰ㄦ	khaeh khaeh ng1
+恰兩恰ㄦ	khaeh4 liang2 khaeh4 ng1
+恰恰ㄦ	khaeh4 khaeh4 ng1
 正想	cieng3 siang2
 起先	khi2 siae1
 頭先	deu1 siae1
@@ -3527,14 +3527,14 @@ use_preset_vocabulary: true
 後半來	gheu2 poe3 lai1
 本來	peng2 lai1
 本柢	peng2 ti2
-一向	ik hiang3
-一出	ik chiuik
-出來	chiuik lai1
+一向	ik4 hiang3
+一出	ik4 chiuik4
+出來	chiuik4 lai1
 向來	hiang3 lai1
 事先	zy3 siae1
-先弗先	siae1 fek siae1
+先弗先	siae1 fek4 siae1
 清清	tshieng1 tshieng1
-刻刻	khek khek
+刻刻	khek4 khek4
 走罷
 跑罷
 做罷
@@ -3550,9 +3550,9 @@ use_preset_vocabulary: true
 跑肇	bau2 dau2
 做肇	tsou3 dau2
 裝肇	tsong1 dau2
-喫肇	khiek dau2
-白得	bak tek
-白實	bak zhik
+喫肇	khiek4 dau2
+白得	bak4 tek4
+白實	bak4 zhik4
 好險
 冷險
 好甚
@@ -3590,7 +3590,7 @@ use_preset_vocabulary: true
 講添
 單清	tae1 tshieng1
 單門	tae1 meng1
-有仂ㄦ	yeu2 lek ng1
+有仂ㄦ	yeu2 lek4 ng1
 有眼ㄦ	yeu2 ngae2 ng1
 天快光	thiae1 khua3 kuong1
 恐怕	khiung2 pho3
@@ -3598,23 +3598,23 @@ use_preset_vocabulary: true
 原舊	ngioe1 gieu3
 到老沃一色
 到老統一色
-到煞	tau3 saeh
-橫直	wang1 jiek
+到煞	tau3 saeh4
+橫直	wang1 jiek4
 大概	da3 kai3
 大致	da3 tsy3
-一定	ik dieng3
-一準	ik ciuing2
+一定	ik4 dieng3
+一準	ik4 ciuing2
 準定	ciuing2 dieng3
-決著	kioeh jiak
-特特ㄦ	dek dek ng1
-只特ㄦ然	tsy2 dek ng1 neng1
+決著	kioeh4 jiak4
+特特ㄦ	dek4 dek4 ng1
+只特ㄦ然	tsy2 dek4 ng1 neng1
 #只特ㄦ能
-用弗著	yung3 fek jiak
-非走弗興	fi1 tseu2 fek hieng1
+用弗著	yung3 fek4 jiak4
+非走弗興	fi1 tseu2 fek4 hieng1
 應當	ieng1 tong1
 只當	tsy2 tong1
-白白	bak bak
-弗用	fek yung3
+白白	bak4 bak4
+弗用	fek4 yung3
 懵裝	mung2 tsong1
 胡亂講	wu1 loe3 kong2
 懵講	mung2 kong2
@@ -3625,14 +3625,14 @@ use_preset_vocabulary: true
 偏偏	phie1 phie1
 清清	tshieng1 tshieng1
 乾脆	koe1 tshiu3
-或許	wek hei2
-算弗牢	soe3 fek lau1
+或許	wek4 hei2
+算弗牢	soe3 fek4 lau1
 岔見岔	tsho3 kiae3 tsho3
-恰兩恰ㄦ	khaeh liang2 khaeh ng1
+恰兩恰ㄦ	khaeh4 liang2 khaeh4 ng1
 做下	tsou3 gho3
 單下	tae1 gho3
 兩下ㄦ	liang2 gho3 ng1
-份格	veng3 kak
+份格	veng3 kak4
 莽然	mong2 neng1
 份格麻煩
 隨便	ziu1 bie3
@@ -3642,27 +3642,27 @@ use_preset_vocabulary: true
 裝緊走
 趕緊	koe2 king2
 爭眼ㄦ	tsang1 ngae2 ng1
-爭仂ㄦ添	tsang1 lek ng1 thiae1
+爭仂ㄦ添	tsang1 lek4 ng1 thiae1
 裝下ㄦ添	tsong1 gho3 ng1 thiae1
 根本	keng1 peng2
-直頭	jiek deu1
-實在	zhik zai2
-嶄實	tsae2 zhik
+直頭	jiek4 deu1
+實在	zhik4 zai2
+嶄實	tsae2 zhik4
 真真	cing1 cing1
-的確	tiek khok
-一共	ik giung3
-弗用	fek yung3
+的確	tiek4 khok4
+一共	ik4 giung3
+弗用	fek4 yung3
 對渠好
 靠邊埏走	khau3 piae1 shie1 tseu2
-若是	niak zy2
-爲著	yu3 jiak
-弗過	fek kou3
-卻情	khiak zieng1
+若是	niak4 zy2
+爲著	yu3 jiak4
+弗過	fek4 kou3
+卻情	khiak4 zieng1
 好戲	hau2 hi3
-許物	hei2 mek
-或者	wek cio2
-弗物	fek mek
-弗得	fek tek
+許物	hei2 mek4
+或者	wek4 cio2
+弗物	fek4 mek4
+弗得	fek4 tek4
 快快然
 好好然
 乘瑣ㄦ	zhieng1 sou2 ng1
@@ -3671,8 +3671,8 @@ use_preset_vocabulary: true
 講過罷
 裝過罷
 喫過罷
-落來	lok lai1
-趕弗逮	koe2 fek dai3
+落來	lok4 lai1
+趕弗逮	koe2 fek4 dai3
 
 #（嘆詞）
 啊唷
@@ -3681,7 +3681,7 @@ use_preset_vocabulary: true
 
 當中	tong1 ciung1
 中央	ciung1 iang1
-半中攔腰	poe3 ciung1 laeh iau1
+半中攔腰	poe3 ciung1 laeh4 iau1
 上面	zhiang3 mie3
 上轉	zhiang3 cioe2
 下面	gho2 mie3
@@ -3689,8 +3689,8 @@ use_preset_vocabulary: true
 濟手面	tsi2 shieu2 mie3
 左手面	tsou2 shieu2 mie3
 順手面	zhiuing3 shieu2 mie3
-拉塌	la1 thaeh
-拉結塌	la1 kiaeh thaeh
+拉塌	la1 thaeh4
+拉結塌	la1 kiaeh4 thaeh4
 門前	meng1 ziae1
 門前	meng1 ziae1
 門前頭	meng1 ziae1 deu1
@@ -3700,25 +3700,25 @@ use_preset_vocabulary: true
 對面	tei3 mie3
 底面	ti2 mie3
 底轉	ti2 cioe2
-底角	ti2 kok
-牀底角	zhiong1 ti2 kok
+底角	ti2 kok4
+牀底角	zhiong1 ti2 kok4
 外面	nga3 mie3
 外轉	nga3 cioe2
-外角	nga3 kok
+外角	nga3 kok4
 邊埏	piae1 shie1
 橫旁	wang1 bong1
-隔壁	kak piek
+隔壁	kak4 piek4
 脣	zhiuing1
 碗臀	uoe2 doeng1
 盡臀	zing2 doeng1
 團圈	doe1 khioe1
 地下	di3 gho2
 地底	di3 ti2
-拉塌尾ㄦ	la1 thaeh mi2 ng1
+拉塌尾ㄦ	la1 thaeh4 mi2 ng1
 開頭	khai1 deu1
 開頭始時	khai1 deu1 sy2 zy1
-後結煞	gheu2 kiaeh saeh
-別屋宕	bieh uk dong3
+後結煞	gheu2 kiaeh4 saeh4
+別屋宕	bieh4 uk4 dong3
 到處	tau3 chy3
 下轉	gho2 cioe2
 路上	lu3 zhiang3
@@ -3728,28 +3728,28 @@ use_preset_vocabulary: true
 街上	ka1 long3
 街裏	ka1 li2
 門口頭	meng1 kheu2 deu1
-桌上	ciok zhiang3
-桌上	ciok long3
-桌裏	ciok li2
+桌上	ciok4 zhiang3
+桌上	ciok4 long3
+桌裏	ciok4 li2
 心裏	sing1 li2
 望東	mong3 tung1
 望西	mong3 si1
 望南	mong3 ne1
-望北	mong3 pek
+望北	mong3 pek4
 望左	mong3 tsou2
 望右	mong3 yeu3
 車上	chio1 zhiang3
 車上	chio1 long3
 車裏	chio1 li2
 車外	chio1 nga3
-角頭	kok deu1
-角落斗裏	kok lok teu2 li2
+角頭	kok4 deu1
+角落斗裏	kok4 lok4 teu2 li2
 牀下	zhiong1 gho2
 樓下	leu1 gho2
 走上	tseu2 zhiang2
-走落	tseu2 lok
-射底	zhiak ti2
-走出	tseu2 chiuik
+走落	tseu2 lok4
+射底	zhiak4 ti2
+走出	tseu2 chiuik4
 反轉	fae2 cioe2
 倒退轉	tau2 thei3 cio2
 倒走轉	tau2 tseu2 cioe2
@@ -3757,33 +3757,33 @@ use_preset_vocabulary: true
 
 #X 指代
 
-別人	bieh ning1
-我個	ngou2 keh
-你個	ni2 keh
-渠個	gei1 keh
-渠個	geo1 keh
+別人	bieh4 ning1
+我個	ngou2 keh4
+你個	ni2 keh4
+渠個	gei1 keh4
+渠個	geo1 keh4
 我個	ngou2 kou3
 你個	ni2 kou3
 渠個	gei1 kou3
 渠個	geo1 kou3
 大家人	da3 ko1 ning1
-單獨自	tae1 duk zy3
-兩個	liang2 keh
-別仂	bieh lek
-居個	kei1 keh
-許個	hei2 keh
-各個	kok keh
-每個	mei2 keh
-個加個	keh ko1 keh
-居仂	kei1 lek
-許仂	hei2 lek
+單獨自	tae1 duk4 zy3
+兩個	liang2 keh4
+別仂	bieh4 lek4
+居個	kei1 keh4
+許個	hei2 keh4
+各個	kok4 keh4
+每個	mei2 keh4
+個加個	keh4 ko1 keh4
+居仂	kei1 lek4
+許仂	hei2 lek4
 居里	kei1 li2
-居屋宕	kei1 uk dong3
+居屋宕	kei1 uk4 dong3
 彀宕	keu3 dong3
 居柢	kei1 ti2
-旁都	bong1 taeh
-旁𡍲	bong1 taeh
-許屋宕	hei2 uk dong3
+旁都	bong1 taeh4
+旁𡍲	bong1 taeh4
+許屋宕	hei2 uk4 dong3
 犼宕	heu2 dong3
 旁面	bong1 mie3
 許柢	hei2 ti2
@@ -3794,211 +3794,211 @@ use_preset_vocabulary: true
 居下ㄦ	kei1 gho3 ng1
 居然介	kei1 neng1 ka3
 許下ㄦ	hei2 gho3 ng1
-何物樣	ga1 mek yang3
-何物樣	gha1 mek yang3
-裝物樣	tsong1 mek yang3
+何物樣	ga1 mek4 yang3
+何物樣	gha1 mek4 yang3
+裝物樣	tsong1 mek4 yang3
 許然	hei2 neng1
-幾仂	ki2 lek
-幾仂ㄦ	ki2 lek ng1
-幾仂大	ki2 lek dou3
-幾仂	ki2 lek
-幾個	ki2 keh
+幾仂	ki2 lek4
+幾仂ㄦ	ki2 lek4 ng1
+幾仂大	ki2 lek4 dou3
+幾仂	ki2 lek4
+幾個	ki2 keh4
 幾時	ki2 zy1
 幾然介	ki2 neng ka3
 幾許	ki2 hei2
 
 #Y 數量
 
-一個	ik keh
-一把	ik po2
-一條	ik diao1
-一條棒頭	ik diao1 bong2 deu1
-一條棒	ik diao1 bong2
-一把刀	ik po2 tau1
-一支	ik tsy1
-一支筆	ik tsy1 pik
-一坒磚	ik bi3 cioe1
-一把傘	ik po2 sae2
-一條手巾	ik diao1 shieu2 king1
-一槰	ik bung3
-一槰草	ik bung3 tshau2
-一匹	ik phik
-一匹馬	ik phik mo2
-一個	ik keh
-一個雞	ik keh ki1
-一頭	ik deu1
-一頭牛	ik deu1 ngieu1
-一頭	ik deu1
-一頭豬	ik deu1 tsy1
+一個	ik4 keh4
+一把	ik4 po2
+一條	ik4 diao1
+一條棒頭	ik4 diao1 bong2 deu1
+一條棒	ik4 diao1 bong2
+一把刀	ik4 po2 tau1
+一支	ik4 tsy1
+一支筆	ik4 tsy1 pik4
+一坒磚	ik4 bi3 cioe1
+一把傘	ik4 po2 sae2
+一條手巾	ik4 diao1 shieu2 king1
+一槰	ik4 bung3
+一槰草	ik4 bung3 tshau2
+一匹	ik4 phik4
+一匹馬	ik4 phik4 mo2
+一個	ik4 keh4
+一個雞	ik4 keh4 ki1
+一頭	ik4 deu1
+一頭牛	ik4 deu1 ngieu1
+一頭	ik4 deu1
+一頭豬	ik4 deu1 tsy1
 一條魚
 一頭魚
-一口	ik kheu2
-一口水	ik kheu2 shiu2
-一帖	ik thiaeh
-一帖藥	ik thiaeh yak
-一朵	ik tou2
-一朵花	ik tou2 huo1
-一廚	ik jiu1
-一廚飯	ik jiu1 vae3
-一條毛巾	ik diao1 mau1 king1
-一把車	ik po2 chio1
-一部汽車	ik bu2 khi3 chio1
-一部	ik bu2
-一隻	ik tsak
-一隻手	ik tsak shieu2
-一支手	ik tsy1 shieu2
-一張	ik ciang1
-一張桌	ik ciang1 ciok
-一牀	ik zhiong1
-一條	ik diao1
-一頂	ik tieng2
-一領	ik lieng2
-一領布帳	ik lieng2 pu3 ciang3
-一領席	ik lieng2 ziek
-一封	ik fung1
-一封信	ik fung1 sing3
-一首	ik shieu2
-一首歌	ik shieu2 kou1
-一個	ik keh
-一件	ik gie2
-一件上衣	ik gie2 zhiang3 i1
-一條褲	ik diao1 khu3
-一支煙	ik tsy1 iae1
-一盞燈	ik tsae2 teng1
-一盞	ik tsae2
-一枚	ik mei1
-一枚針	ik mei1 cing1
-一條頭髮	ik diao1 deu1 faeh
-一條線	ik diao1 sie3
-一條油條	ik diao1 yeu1 diao1
-一株	ik ciu1
-一株樹	ik ciu1 zhiu3
-一株白菜	ik ciu1 bak tshai3
-一粒珠	ik lik ciu1
-一粒紐珠	ik lik nieu2 ciu1
-一粒	ik lik
-一粒糖	ik lik dong1
-一粒米	ik lik mi2
-一粒石頭	ik lik zhiek deu1
-一粒石頭	ik lik zhiak deu1
-一粒墨	ik lik mek
-一粒肥皂	ik lik bi1 zau2
-一粒玻璃	ik lik phou1 li1
-一瓶酒	ik bieng1 tsieu2
-一瓶	ik bieng1
-一套	ik thau3
-一套衣裳	ik thau3 i1 zhiang1
-一串	ik chioe3
-一串葡萄	ik chioe3 bu1 dau1
-一段	ik doe3
-一段甘蔗	ik doe3 ke1 cio3
-一主	ik ciu2
-一主人家	ik ciu2 ning1 ko1
-一份	ik veng3
-一份人家	ik veng3 ning1 ko1
-一爿	ik bae1
-一爿門	ik bae1 meng1
-一爿橋	ik bae1 giau1
-一隻船	ik tsak zhioe1
-一㴬尿	ik dzia3 siu1
-一㴬	ik dzia3
-一架	ik ko3
-一架飛機	ik ko3 fi1 ki1
-一𡉑	ik da3
-一埭	ik dai3
-一𡉑房	ik da3 bong1
-一埭房	ik dai3 bong1
-一座	ik zou3
-一座屋宕	ik zou3 uk dong3
-一間	ik kae1
-一間屋	ik kae1 uk
+一口	ik4 kheu2
+一口水	ik4 kheu2 shiu2
+一帖	ik4 thiaeh4
+一帖藥	ik4 thiaeh4 yak4
+一朵	ik4 tou2
+一朵花	ik4 tou2 huo1
+一廚	ik4 jiu1
+一廚飯	ik4 jiu1 vae3
+一條毛巾	ik4 diao1 mau1 king1
+一把車	ik4 po2 chio1
+一部汽車	ik4 bu2 khi3 chio1
+一部	ik4 bu2
+一隻	ik4 tsak4
+一隻手	ik4 tsak4 shieu2
+一支手	ik4 tsy1 shieu2
+一張	ik4 ciang1
+一張桌	ik4 ciang1 ciok4
+一牀	ik4 zhiong1
+一條	ik4 diao1
+一頂	ik4 tieng2
+一領	ik4 lieng2
+一領布帳	ik4 lieng2 pu3 ciang3
+一領席	ik4 lieng2 ziek4
+一封	ik4 fung1
+一封信	ik4 fung1 sing3
+一首	ik4 shieu2
+一首歌	ik4 shieu2 kou1
+一個	ik4 keh4
+一件	ik4 gie2
+一件上衣	ik4 gie2 zhiang3 i1
+一條褲	ik4 diao1 khu3
+一支煙	ik4 tsy1 iae1
+一盞燈	ik4 tsae2 teng1
+一盞	ik4 tsae2
+一枚	ik4 mei1
+一枚針	ik4 mei1 cing1
+一條頭髮	ik4 diao1 deu1 faeh4
+一條線	ik4 diao1 sie3
+一條油條	ik4 diao1 yeu1 diao1
+一株	ik4 ciu1
+一株樹	ik4 ciu1 zhiu3
+一株白菜	ik4 ciu1 bak4 tshai3
+一粒珠	ik4 lik4 ciu1
+一粒紐珠	ik4 lik4 nieu2 ciu1
+一粒	ik4 lik4
+一粒糖	ik4 lik4 dong1
+一粒米	ik4 lik4 mi2
+一粒石頭	ik4 lik4 zhiek4 deu1
+一粒石頭	ik4 lik4 zhiak4 deu1
+一粒墨	ik4 lik4 mek4
+一粒肥皂	ik4 lik4 bi1 zau2
+一粒玻璃	ik4 lik4 phou1 li1
+一瓶酒	ik4 bieng1 tsieu2
+一瓶	ik4 bieng1
+一套	ik4 thau3
+一套衣裳	ik4 thau3 i1 zhiang1
+一串	ik4 chioe3
+一串葡萄	ik4 chioe3 bu1 dau1
+一段	ik4 doe3
+一段甘蔗	ik4 doe3 ke1 cio3
+一主	ik4 ciu2
+一主人家	ik4 ciu2 ning1 ko1
+一份	ik4 veng3
+一份人家	ik4 veng3 ning1 ko1
+一爿	ik4 bae1
+一爿門	ik4 bae1 meng1
+一爿橋	ik4 bae1 giau1
+一隻船	ik4 tsak4 zhioe1
+一㴬尿	ik4 dzia3 siu1
+一㴬	ik4 dzia3
+一架	ik4 ko3
+一架飛機	ik4 ko3 fi1 ki1
+一𡉑	ik4 da3
+一埭	ik4 dai3
+一𡉑房	ik4 da3 bong1
+一埭房	ik4 dai3 bong1
+一座	ik4 zou3
+一座屋宕	ik4 zou3 uk4 dong3
+一間	ik4 kae1
+一間屋	ik4 kae1 uk4
 兩退	liang2 thei3
 兩退房	liang2 thei3 bong1
-一座山	ik zou3 sae1
-一爿山	ik bae1 sae1
-一枚旗	ik mei1 gi1
-一枚鏡	ik mei1 kieng3
-一起	ik khi2
-一起事體	ik khi2 zy3 thi2
-一樣	ik yang3
-一樣物事	ik yang3 mek zy3
-一筆	ik pik
-一筆生意	ik pik sang1 i3
-一齣	ik chiuik
-一齣戲	ik chiuik hi3
-一個	ik keh
-一個客人	ik keh khak ning1
-一個番錢	ik keh fae1 zie1
-一雙鞋	ik siong1 gha1
-一對花瓶	ik tei3 huo1 bieng1
-一雙眼鏡	ik siong1 ngae2 kieng3
-一窠	ik khou1
-一窠蜂	ik khou1 fung1
-一莢	ik kiaeh
-一莢香蕉	ik kiaeh hiang1 tsiau1
-一散柑	ik sae3 ke1
-一柵柑	ik sae3 ke1
-一散橘	ik sae3 kiuik
-一散柑	ik sae3 ke1
-一重	ik jiung3
-一重書	ik jiung3 shy1
-一重紙	ik jiung3 tsy2
-一重碗	ik jiung3 uoe2
-一筒	ik dung1
-一筒碗	ik dung1 uoe2
-一鋪	ik phu3
-一鋪路	ik phu3 lu3
-一匝	ik tseh
-大一匝	dou3 ik tseh
-一尋	ik zing1
-一尋長	ik zing1 jiang1
-庹	thok
-一盲	ik mang1
-走一𡉑	tseu2 ik da3
-走一埭	tseu2 ik dai3
-一邊	ik piae1
-望一邊	mong3 ik piae1
-一回	ik wei1
-勸一回	khioe3 ik wei1
-一陣雨	ik jing3 yu2
-下一陣雨	gho3 ik jing3 yu2
-一廚	ik jiu1
-喫一廚	khiek ik jiu1
-一套	ik thau3
-打一套	tang2 ik thau3
-一下	ik gho3
-打一下	tang2 ik gho3
-一下ㄦ	ik gho3 ng1
-聽一下ㄦ	thieng1 ik gho3 ng1
-睏一寣	khueng3 ik huek
-一寣	ik huek
-兩個	liang2 keh
-兩三個	liang2 sae1 keh
-廿一	niae3 ik
+一座山	ik4 zou3 sae1
+一爿山	ik4 bae1 sae1
+一枚旗	ik4 mei1 gi1
+一枚鏡	ik4 mei1 kieng3
+一起	ik4 khi2
+一起事體	ik4 khi2 zy3 thi2
+一樣	ik4 yang3
+一樣物事	ik4 yang3 mek4 zy3
+一筆	ik4 pik4
+一筆生意	ik4 pik4 sang1 i3
+一齣	ik4 chiuik4
+一齣戲	ik4 chiuik4 hi3
+一個	ik4 keh4
+一個客人	ik4 keh4 khak4 ning1
+一個番錢	ik4 keh4 fae1 zie1
+一雙鞋	ik4 siong1 gha1
+一對花瓶	ik4 tei3 huo1 bieng1
+一雙眼鏡	ik4 siong1 ngae2 kieng3
+一窠	ik4 khou1
+一窠蜂	ik4 khou1 fung1
+一莢	ik4 kiaeh4
+一莢香蕉	ik4 kiaeh4 hiang1 tsiau1
+一散柑	ik4 sae3 ke1
+一柵柑	ik4 sae3 ke1
+一散橘	ik4 sae3 kiuik4
+一散柑	ik4 sae3 ke1
+一重	ik4 jiung3
+一重書	ik4 jiung3 shy1
+一重紙	ik4 jiung3 tsy2
+一重碗	ik4 jiung3 uoe2
+一筒	ik4 dung1
+一筒碗	ik4 dung1 uoe2
+一鋪	ik4 phu3
+一鋪路	ik4 phu3 lu3
+一匝	ik4 tseh4
+大一匝	dou3 ik4 tseh4
+一尋	ik4 zing1
+一尋長	ik4 zing1 jiang1
+庹	thok4
+一盲	ik4 mang1
+走一𡉑	tseu2 ik4 da3
+走一埭	tseu2 ik4 dai3
+一邊	ik4 piae1
+望一邊	mong3 ik4 piae1
+一回	ik4 wei1
+勸一回	khioe3 ik4 wei1
+一陣雨	ik4 jing3 yu2
+下一陣雨	gho3 ik4 jing3 yu2
+一廚	ik4 jiu1
+喫一廚	khiek4 ik4 jiu1
+一套	ik4 thau3
+打一套	tang2 ik4 thau3
+一下	ik4 gho3
+打一下	tang2 ik4 gho3
+一下ㄦ	ik4 gho3 ng1
+聽一下ㄦ	thieng1 ik4 gho3 ng1
+睏一寣	khueng3 ik4 huek4
+一寣	ik4 huek4
+兩個	liang2 keh4
+兩三個	liang2 sae1 keh4
+廿一	niae3 ik4
 廿兩	niae3 liang2
-一千零廿	ik tshiae1 lieng1 niae3
-個把兩個	keh po2 liang2 keh
-十廿個	zhik niae3 keh
-百許個	pak hei2 keh
-萬許個番錢	mae3 hei2 keh fae1 zie1
+一千零廿	ik4 tshiae1 lieng1 niae3
+個把兩個	keh4 po2 liang2 keh4
+十廿個	zhik4 niae3 keh4
+百許個	pak4 hei2 keh4
+萬許個番錢	mae3 hei2 keh4 fae1 zie1
 里許兩里路	li2 hei2 liang2 li2 lu3
 一兩畝
 一兩畝田
 一兩畝地
-好乎仂個	hau2 wu1 lek keh
-好幾個	hau2 ki2 keh
-幾許個	ki2 hei2 keh
-一仂ㄦ	ik lek ng1
-十幾擔	zhik ki2 tae3
-十許个	zhik hei2 keh
-一大半	ik dou3 poe3
+好乎仂個	hau2 wu1 lek4 keh4
+好幾個	hau2 ki2 keh4
+幾許個	ki2 hei2 keh4
+一仂ㄦ	ik4 lek4 ng1
+十幾擔	zhik4 ki2 tae3
+十許个	zhik4 hei2 keh4
+一大半	ik4 dou3 poe3
 成千	zhieng1 tshiae1
 上萬	zhiang2 mae3
-幾仂歲	ki2 lek siu3
-第一	di3 ik
-頭个	deu1 keh
+幾仂歲	ki2 lek4 siu3
+第一	di3 ik4
+頭个	deu1 keh4
 第二	di3 ni3
-第兩個	di3 liang2 keh
+第兩個	di3 liang2 keh4
 
 ###附加詞彙
 
@@ -4253,7 +4253,7 @@ use_preset_vocabulary: true
 眼睛黃熱	
 眼泡袋水	
 各挑教教	
-各挑	kok diao2
+各挑	kok4 diao2
 爛眼糟糟	
 光眼盯盯	
 烏焦巴弓	
@@ -9536,7 +9536,7 @@ use_preset_vocabulary: true
 藤綳紿落	
 紿落	
 一個月日	
-一年半載	ik niae1 poe3 tsai3
+一年半載	ik4 niae1 poe3 tsai3
 年載	
 茅蓬廠	
 關塞	
@@ -9585,7 +9585,7 @@ use_preset_vocabulary: true
 
 豛豛渠	
 豛豛相	
-猜度	tshai1 dok
+猜度	tshai1 dok4
 搙著	
 
 睉眼	
@@ -9596,13 +9596,13 @@ use_preset_vocabulary: true
 硌牢	
 硬硌硌	
 
-濩粥	gok ciuk
-濩粥	wok ciuk
+濩粥	gok4 ciuk4
+濩粥	wok4 ciuk4
 胎瘧	
 三陰瘧	
 下帽	
 下種	
-水下落	shiu2 gho3 lok
+水下落	shiu2 gho3 lok4
 下ㄦ	gho3 ng1
 噁心	u3 sing1
 仆倒	
@@ -9636,14 +9636,14 @@ use_preset_vocabulary: true
 酸斂起	soe1 lie2 khi2
 收斂	shieu1 lie3
 
-將一軍	tsiang1 ik kiuing1
+將一軍	tsiang1 ik4 kiuing1
 嗆起	
 
 養頭髮	
 燕山	iae1 sae1
 厴ㄦ	ie2 ng1
 
-嗚咽	u1 iaeh
+嗚咽	u1 iaeh4
 疵ㄦ	
 伹胥	
 無法處
@@ -9687,7 +9687,7 @@ use_preset_vocabulary: true
 狀師	
 
 弔膀子	tiao3 pong2 tsy2
-膀翼	pong2 yek
+膀翼	pong2 yek4
 斑蟊	
 貓狸	
 大貓	
@@ -9735,14 +9735,14 @@ use_preset_vocabulary: true
 大家娘	
 
 	
-刺網	tshiek mong2
+刺網	tshiek4 mong2
 竹簛	
-葉公	shieh kung1
+葉公	shieh4 kung1
 鋪開	phu1 khai1
 鋪蓋	phu1 ka3
 回賻	
 店鋪	tiae3 phu3
-十里一鋪	zhik li2 ik phu3
+十里一鋪	zhik4 li2 ik4 phu3
 磨刀	
 模子	
 模著裝牢	
@@ -9779,7 +9779,7 @@ use_preset_vocabulary: true
 伐木丁丁	
 𦩫頭擔	
 弗勝衣	
-千乘之國	tshiae1 zhieng3 tsy1 kuek
+千乘之國	tshiae1 zhieng3 tsy1 kuek4
 
 弸出來	
 
@@ -9805,7 +9805,7 @@ use_preset_vocabulary: true
 
 倥偬	
 虧空	khiu1 khung3
-空缺	khung3 khioeh
+空缺	khung3 khioeh4
 哄起	
 菜蕻	
 線縫	sie3 vung3

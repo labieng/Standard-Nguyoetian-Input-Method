@@ -31,11 +31,11 @@
 #	* opencc - 開放中文轉換
 #		 http://code.google.com/p/opencc/
 #
-# 版本號：26.11.22-auao
+# 版本號：26.12.07-auao
 
 ---
 name: zioephieng
-version:	"2026.11.22"
+version:	"2026.12.07"
 sort: by_weight
 #columns:    #
   #- code    # 編碼
@@ -67,7 +67,7 @@ import_tables:
 
 #附加字表
 
-·	kak
+·	kak4
 #'	siau2	0.001%
 #	ni2
 #♂	ne1
@@ -91,26 +91,26 @@ import_tables:
 們	la1{訓讀}
 
 #⓪	lieng1
-#①	ik
+#①	ik4
 #②	ni3
 #③	sae1
 #④	sy3
 #⑤	ngu2
-#⑥	luk
-#⑦	tshik
-#⑧	paeh
+#⑥	luk4
+#⑦	tshik4
+#⑧	paeh4
 #⑨	kieu2
-#⑩	zhik
-#⑪	zhik ik
-#⑫	zhik ni3
-#⑬	zhik sae1
-#⑭	zhik sy3
-#⑮	zhik ngu2
-#⑯	zhik luk
-#⑰	zhik tshik
-#⑱	zhik paeh
-#⑲	zhik kieu2
-#⑳	ni3 zhik
+#⑩	zhik4
+#⑪	zhik4 ik4
+#⑫	zhik4 ni3
+#⑬	zhik4 sae1
+#⑭	zhik4 sy3
+#⑮	zhik4 ngu2
+#⑯	zhik4 luk4
+#⑰	zhik4 tshik4
+#⑱	zhik4 paeh4
+#⑲	zhik4 kieu2
+#⑳	ni3 zhik4
 
 #à	a5
 #À	a5
@@ -203,8 +203,8 @@ M̌	m2
 拕	da1
 鎯	long1
 拖	thou1
-踏	deh
-曷	oeh
+踏	deh4
+曷	oeh4
 䙴	sie1
 佝	geu3
 熡	leu1
@@ -220,11 +220,11 @@ M̌	m2
 𳋗	zing1(餳糖}
 𧽵	tsiung1
 莘	sing1{莘莊}	0.1
-𫓌	teh
-擿	tiek
+𫓌	teh4
+擿	tiek4
 𧍒	toe1
 𠑞	za3
-躂	daeh
+躂	daeh4
 鱇	khong1
 㵾	tshieng3
 莞	kuoe2{東莞}
@@ -238,13 +238,13 @@ M̌	m2
 薨	huang1
 謰	lie2
 蹲	teng1
-𱮏	woeh
+𱮏	woeh4
 㸆	khau3
-渃	niak
-澾	daeh
+渃	niak4
+澾	daeh4
 燶	nung1
-壆	kok
-壆	ghok
+壆	kok4
+壆	ghok4
 𠢢	ieu2
 劏	thong1
 尛	mou2
@@ -264,11 +264,11 @@ M̌	m2
 㹂	khiae2
 佔	cie3{佔領}
 𧟣	ku2
-㽂	seh
+㽂	seh4
 𠠎	kuong2
-𡍩	tshak
+𡍩	tshak4
 沖	chiung1{沖洗}
-𧝏	liek
+𧝏	liek4
 灠	lae3
 攋	la3
 拸	dou2
@@ -280,13 +280,13 @@ M̌	m2
 𣶐	phao3
 㕐	sia3
 䢚	gang1
-涿	tuk
+涿	tuk4
 訬	tshiau3
 𢺈	loe1
 𦂋	tshy3
-𠹥	teh
+𠹥	teh4
 𥇔	ciang1
-𥆌	kok
+𥆌	kok4
 𥉐	khi1
 睜	tsang1
 餸	sung3
@@ -298,32 +298,32 @@ M̌	m2
 撟	giau3
 鋟	tshie1
 𢮱	tsung1
-㧉	kiaeh
-扢	kieh
-漷	kuok
-熝	luk
+㧉	kiaeh4
+扢	kieh4
+漷	kuok4
+熝	luk4
 𢏳	phang1
 㧸	hang1
 劗	tsie2
-篫	ciuk
+篫	ciuk4
 琍	li1
 嚟	li1
 係	yi3
-摑	guak
-䌟	pak
+摑	guak4
+䌟	pak4
 㨄	diao1
 抳	ni1
 抳	ni2
-𢾩	kheh
-搕	kheh
-𢫫	liuik
+𢾩	kheh4
+搕	kheh4
+𢫫	liuik4
 摣	tso1
 鍃	tshung1
 嬁	teng1
-趐	hioeh
+趐	hioeh4
 躭	te1
-蠂	shieh
-躃	biek
+蠂	shieh4
+躃	biek4
 俤	di3
 喯	pheng1
 瀽	kiae2
@@ -335,22 +335,22 @@ M̌	m2
 逤	sou3
 瓀	nioe1
 碐	lieng1
-蕟	faeh
-櫁	mik
+蕟	faeh4
+櫁	mik4
 醄	dau1
-蹳	boeh
-蹳	poeh
+蹳	boeh4
+蹳	poeh4
 簈	bieng1
 簈	pieng1
 穉	dzy1
 穉	di1
 円	yoe1
 覙	cing2
-擫	ieh
+擫	ieh4
 邍	ngioe1
 仱	ging1
 仱	kieng1
-菂	tiek
+菂	tiek4
 傫	liu2
 耈	keu2
 豩	huae1
@@ -359,16 +359,16 @@ M̌	m2
 崕	nga1
 蒶	veng1
 頳	chieng1
-髠	nguek
+髠	nguek4
 屳	sie1
 渀	peng1
 鮌	kueng2
 燑	dung1
 嘷	ghau1
-㶬	moeh
+㶬	moeh4
 𪸙	mei3
 堳	mi1
-矱	iok
+矱	iok4
 瀩	dei3
 閧	wung3
 峩	ngou1
@@ -380,14 +380,14 @@ M̌	m2
 韮	kieu2
 祱	siu3
 蔯	jing1
-鞟	khuok
+鞟	khuok4
 怑	boe3
 槬	huo3
 鋐	wang1
 縩	tshai3
 㗑	pa3
 𡃤	la3
-揦	laeh
+揦	laeh4
 攋	la2
 襰	la2
 挓	tso1
@@ -398,7 +398,7 @@ M̌	m2
 鬝	khae1
 槩	kai3
 溮	sy1
-轣	liek
+轣	liek4
 絖	khuong3
 絖	kuong3
 穾	iao3
@@ -406,10 +406,10 @@ M̌	m2
 礨	lei2
 蹸	ling3
 窽	khuoe2
-衉	khak
-畧	liak
+衉	khak4
+畧	liak4
 轝	yi3
-撧	zioeh
+撧	zioeh4
 矂	sau3
 榃	dong1
 宎	iao2
@@ -417,18 +417,18 @@ M̌	m2
 嵷	siung2
 罙	mi1
 棙	li3
-棙	liaeh
-椓	ciok
-坶	muk
-嘚	tek
-覤	khiek
+棙	liaeh4
+椓	ciok4
+坶	muk4
+嘚	tek4
+覤	khiek4
 璮	thae2
 嚆	hao1
 胬	nu2
-騞	huak
+騞	huak4
 囅	chie2
 簴	gei2
-鵙	kiuk
+鵙	kiuk4
 鋆	yuing1
 啛	tshei3
 喨	liang3
@@ -446,18 +446,18 @@ M̌	m2
 昡	yoe3
 炧	dou2
 燝	kieng2
-唽	siek
+唽	siek4
 糌	tse1
 柂	yi1
 柂	dou2
 柂	li1
 垞	dzo1
-垞	dzak
-𨮁	yoeh
+垞	dzak4
+𨮁	yoeh4
 抷	phi1
 薷	niu1
 痦	ngu3
-阢	nguek
+阢	nguek4
 錆	tshiang1
 犏	phie1
 苤	pi1
@@ -476,10 +476,10 @@ M̌	m2
 棰	ciu2
 棰	tou2
 粃	pi2
-鞸	bik
-鞸	pik
-僪	kioeh
-嶱	khoeh
+鞸	bik4
+鞸	pik4
+僪	kioeh4
+嶱	khoeh4
 嵡	ung1
 欉	zung1
 搡	song2
@@ -487,16 +487,16 @@ M̌	m2
 噝	sy1
 嗵	thung1
 烺	long2
-鶃	ngiek
+鶃	ngiek4
 醾	mi1
 夐	hieng3
 垧	hiang3
-隉	ngiaeh
-蘗	pak
+隉	ngiaeh4
+蘗	pak4
 騍	khou3
-瓎	laeh
+瓎	laeh4
 帡	bieng1
-恝	kaeh
+恝	kaeh4
 恝	ka3
 湦	sang1
 倸	tshai2
@@ -507,23 +507,23 @@ M̌	m2
 狶	hi2
 鱨	zhiang1
 爮	bao1
-鶒	chiek
+鶒	chiek4
 懞	mung1
 蒈	kha2
 箎	hu2
 茐	tshung1
 曌	ciau3
-鉥	zhiuik
-舺	kaeh
+鉥	zhiuik4
+舺	kaeh4
 趓	tou2
 蒍	yu2
-麯	khiuk
+麯	khiuk4
 薝	cie1
 壖	nioe1
 懭	khuong2
 懭	khuong3
 沍	wu3
-艓	diaeh
+艓	diaeh4
 惓	gioe3
 僴	kae2
 蚾	bi1
@@ -535,7 +535,7 @@ M̌	m2
 鏁	sou2
 䴋	wae1
 䴉	wae1
-鸊	piek
+鸊	piek4
 堿	ghae1
 惝	tshiang2
 惝	thong2
@@ -546,54 +546,54 @@ M̌	m2
 冏	kioeng2
 鶗	di1
 衚	wu1
-岊	ziaeh
-岊	tsiaeh
+岊	ziaeh4
+岊	tsiaeh4
 睃	tsiuing3
 皞	ghau2
 鋣	ya1
 匼	e2
-匼	eh
+匼	eh4
 梘	kiae2
 獴	mung1
-唼	tseh
-唼	tshieh
-唼	saeh
+唼	tseh4
+唼	tshieh4
+唼	saeh4
 佣	yung1
 愫	su3
-噼	phiek
+噼	phiek4
 崁	khe3
-岞	zok
+岞	zok4
 堎	lieng1
-郄	khiek
+郄	khiek4
 驏	zae2
 党	tong2{党項}
 潨	zung1
 潨	ciung1
 奩	lie1
 嗏	tsho1
-仫	mek
-蚋	nioeh
+仫	mek4
+蚋	nioeh4
 蚋	niu3
 緡	ming1
 婨	liuing1
 朘	tsioe1
 稛	khueng2
 暌	khuei1
-觫	suk
-葯	iak
+觫	suk4
+葯	iak4
 偢	tshieu1
 塬	ngioe1
 峁	mao2
-脺	tshioeh
+脺	tshioeh4
 脺	tshiu3
 捵	thiae2
 瘈	ki3
 跩	zhi3
-鍃	huek
-唿	huek
-肐	khik
-旯	lok
-旮	kok
+鍃	huek4
+唿	huek4
+肐	khik4
+旯	lok4
+旮	kok4
 俥	chio1
 礞	mung1
 哐	khiong1
@@ -603,7 +603,7 @@ M̌	m2
 敧	ki1
 秖	tsy1
 萷	siao1
-嵂	liuik
+嵂	liuik4
 夼	khuong3
 忺	hie1
 猧	ou1
@@ -614,30 +614,30 @@ M̌	m2
 咲	siau3
 珅	shing1
 磙	kueng2
-搐	chiuk
+搐	chiuk4
 齙	bao1
 鷳	ghae1
 醣	dong1
 岜	po1
 卮	tsy1
-絏	sieh
+絏	sieh4
 縲	liu1
-嵴	tsiek
+嵴	tsiek4
 柺	kua2
 柺	ga2
-簌	suk
+簌	suk4
 朐	hiu1
-鴃	kioeh
+鴃	kioeh4
 檑	lei1
 檑	lei3
-阨	ak
+阨	ak4
 嘢	ya1
 鋮	zhieng1
 腙	tsung1
-壢	liek
-𧛿	liek
+壢	liek4
+𧛿	liek4
 探	te1
-𣀻	zhiuk
+𣀻	zhiuk4
 𢷹	jie2
 𨒼	keng2
 㮓	keng3
@@ -648,19 +648,19 @@ M̌	m2
 梯	thai1	2%
 謎	mei3	5%
 倓	the2
-𤄥	theh
-魆	hiuik
+𤄥	theh4
+魆	hiuik4
 澥	ga2
 凹	ao1
 𲄨	gia1{身建}
-嘓	guak
+嘓	guak4
 𡚪	fae3
 憕	teng3
 䏧	tou2
 𥀱	kuong2
-狹	khaeh
+狹	khaeh4
 佳	ko1
-𥏘	giuik
+𥏘	giuik4
 㐻	nei3
 嘸	m1
 磨	ma1{實爲mha1；磨發磨發}
@@ -673,41 +673,41 @@ M̌	m2
 𡂿	eu1
 𡂿	gheu1
 唻	lai1
-呎	tshak
+呎	tshak4
 𨒃	boe3
 啋	tshai1
 芉	koe1
 𦶓	hung3
-𥡢	siuik
-𥡢	liuik
+𥡢	siuik4
+𥡢	liuik4
 𧍒	chioe2
 𢲔	pae3
 眗	kheu1
 𠑙	chiung3
-捥	iuik
+捥	iuik4
 𬏲	kong3
-籷	tsak
-𩞰	teh
+籷	tsak4
+𩞰	teh4
 熘	lieu1
-沾	tiaeh
-渫	diaeh
+沾	tiaeh4
+渫	diaeh4
 啫	cy1
-咑	tak
+咑	tak4
 洚	gung1
-礐	guk
-㗲	guak
+礐	guk4
+㗲	guak4
 吰	guang1
 庉	toeng2
-𧾁	zaeh
-𧾓	zaeh
-硌	kok
+𧾁	zaeh4
+𧾓	zaeh4
+硌	kok4
 𧙥	thung2
 壗	hei2{地名俗字}
 壗	zing3
 元	nie1	0.5%
 䵑	ning3
-䃙	luk
-闥	daeh
+䃙	luk4
+闥	daeh4
 𥭚	mong3
 櫋	pie2
 毘	bi1
@@ -723,7 +723,7 @@ M̌	m2
 紨	vu3
 䈬	bu1
 𥳖	bu2
-鎝	teh
+鎝	teh4
 煅	toe3
 矾	vae1
 慦	kieu3
@@ -739,8 +739,8 @@ M̌	m2
 挫	zou3
 扭	nieu1{實爲nhieu1，扭人皮肉}
 炄	nieu2
-閡	ghek
-閡	gek
+閡	ghek4
+閡	gek4
 閡	ghai2
 閡	gai2
 累	lei3{疲累}
@@ -754,41 +754,41 @@ M̌	m2
 𠜴	kou2
 𠜴	gou2
 咕	gu1
-觳	guk
-濩	gok
-硌	gok
-𤌍	kuok
+觳	guk4
+濩	gok4
+硌	gok4
+𤌍	kuok4
 趸	toeng2
 拐	kua2
 螠	a3
 擐	guae3	1000
-㷾	giak
-檫	tshaeh
+㷾	giak4
+檫	tshaeh4
 脷	li3
 蔴	mo1
 羗	kiang1
 埗	bu3
-栢	phak
+栢	phak4
 屻	ning3
-慤	khok
-乪	giek
+慤	khok4
+乪	giek4
 㘭	au1
-壆	pok
+壆	pok4
 輋	shio1
-𥲁	liaeh
+𥲁	liaeh4
 㮔	chiung3
 鿍	kong3
-塥	kak
+塥	kak4
 𩗯	uei1
-埉	kaeh
+埉	kaeh4
 𤶁	lau2
-鯻	laeh
+鯻	laeh4
 鯻	la3
 𩻣	zae2
 𩹆	zae2
 椪	phang3
 蟅	cio3
-蟅	ciek
+蟅	ciek4
 徿	lung3
 徸	chiung1
 𢖈	diao2
@@ -801,9 +801,9 @@ M̌	m2
 𥍳	nieu2
 𦩫	deng1
 慪	eu1
-嚓	tshaeh
+嚓	tshaeh4
 濽	tsae3
-踅	zioeh
+踅	zioeh4
 撔	wang2
 傤	zai3
 傤	tsai3
@@ -819,7 +819,7 @@ M̌	m2
 鏩	zie2
 䱿	tshae3
 喺	yi3
-閾	yuk
+閾	yuk4
 𣍐	vei3
 𠁞	vei3
 㬟	feng1
@@ -832,26 +832,26 @@ M̌	m2
 硍	kheng3
 疍	dae2
 嘣	pang1
-𢈈	kheh
+𢈈	kheh4
 攎	lou2
-峇	kheh
-鮁	baeh
-荸	bek
+峇	kheh4
+鮁	baeh4
+荸	bek4
 糨	giang3
 朏	khuek{屁股}	1000
 蔸	teu1
 餣	ie1
-趔	lieh
+趔	lieh4
 奶	na1{乳房，實爲nha1}	1000
 抮	cing2
 莓	miau3
-裇	siuik
+裇	siuik4
 #謬	mieu3
 繆	miau3{姓氏}	10
 䀹	shie2	10
-䀹	tsaeh	1000
-䀹	kaeh	1000
-䀹	shieh	1000
+䀹	tsaeh4	1000
+䀹	kaeh4	1000
+䀹	shieh4	1000
 獁	mo2
 坋	veng3
 坋	bong2
@@ -868,13 +868,13 @@ M̌	m2
 䃪	dae1
 掛	guo3
 抬	dai1	1000
-齕	wek
-䀹	ngaeh	1000
+齕	wek4
+䀹	ngaeh4	1000
 㖠	na1
-㦜	hiok
+㦜	hiok4
 㨃	tei2
 㬹	tsang1
-㾎	aeh
+㾎	aeh4
 䓝	mang3
 䱠	zae2
 䲅	kiu1
@@ -886,11 +886,11 @@ M̌	m2
 圞	loe1
 塱	long2
 塳	bung1
-𢹷	ngak	1000
+𢹷	ngak4	1000
 擙	au3
 栀	tsy1
-汎	vaeh
-烙	kok
+汎	vaeh4
+烙	kok4
 牮	tsiae3
 盯	tieng1
 箌	tau3
@@ -901,18 +901,18 @@ M̌	m2
 踭	tsang1
 蹚	thong1
 鮕	ku1
-鰳	lek
+鰳	lek4
 鳢	li2
 𠏾	dza3
 𠡒	tei2
 𢚘	ngie3	1000
-𢞕	huok
+𢞕	huok4
 𢴬	pae3
 𣓒	tshae3
 𣥼	tsy3
 𤠠	sa1
 𤢎	tong1
-𤦘	tshiak
+𤦘	tshiak4
 𤶃	diau3
 𨆢	lei3
 𨞑	ung3
@@ -924,26 +924,26 @@ M̌	m2
 㓟	phi1
 㖔	theng2
 㧕	lieu1
-㧙	bieh
+㧙	bieh4
 㧸	phang1
 㲽	ning2
 䀁	wei1
-䅴	sak
-䫦	kheh
+䅴	sak4
+䫦	kheh4
 䱕	mei1
 佝	heu1
 剾	geu1
 唄	ba3
 唸	niae3
 嗐	gha2
-嗝	goeh
+嗝	goeh4
 #嘴	tsy2
 噯	a3
-嚄	uak
+嚄	uak4
 娒	mei1{實爲mhei1}
-庹	thok
+庹	thok4
 弸	peng1
-彆	piaeh
+彆	piaeh4
 悗	meng2
 拚	fae1
 挻	chie1
@@ -955,10 +955,10 @@ M̌	m2
 搽	dzo1
 摲	zae3
 撟	giau1
-擢	dok
+擢	dok4
 敒	shing1
 暴	pau3{暴頭}	1%
-杚	kuek
+杚	kuek4
 棇	tshung1
 楤	tshung1
 槰	bung3
@@ -968,15 +968,15 @@ M̌	m2
 灡	lae1
 犼	heu2
 玍	nang1
-瘚	gioeh
-睫	shieh
+瘚	gioeh4
+睫	shieh4
 瞊	dong2
 礌	lei3
 稃	veu1
 筢	bo1
 箉	da2
-篾	miaeh
-絔	pak
+篾	miaeh4
+絔	pak4
 綻	diae3
 脯	bu1
 茼	tsheng1
@@ -985,17 +985,17 @@ M̌	m2
 薐	leng1
 蚼	keu2
 螫	shio3
-蠽	zaeh
+蠽	zaeh4
 衝	chiung3{相衝}	1000
 襴	lae1
 贐	zing3
 踞	kieu1
 踫	bae1
 鏆	guoe1
-鐯	jiak
+鐯	jiak4
 餳	zieng1
 鮳	khau3
-𢯰	liuik
+𢯰	liuik4
 𢳀	mo1
 𣵞	theng3
 𤳘	theng1
@@ -1003,9 +1003,9 @@ M̌	m2
 𥫷	khieu1
 𧬤	jiung3
 𧬤	ciung3
-𩂨	sak
+𩂨	sak4
 𩔝	khing3
-𩕭	kheh
+𩕭	kheh4
 
 隑	gai1
 㷉	iuing3
@@ -1024,15 +1024,15 @@ M̌	m2
 穇	tsheng1
 鎬	kau2
 䣼	liang3
-捾	uaeh
+捾	uaeh4
 洴	phang1
 墊	diae3{慣用音；實爲㼭}
 踏	daeh{慣用音；實爲蹋}
 檻	khae2
 㔶	ge2{虛掩；門㔶都}
 薺	zia2{薺菜}
-峽	gaeh
-滑	guaeh
+峽	gaeh4
+滑	guaeh4
 糊	gu1
 含	ge1
 䭑	gae2{餡糕，餡頭；又作䭑}
@@ -1054,22 +1054,22 @@ M̌	m2
 㢊	a2
 躷	a2
 蔭	ing1{樹蔭}
-咱	tseh
+咱	tseh4
 𬠻	lou1
 吋	tshoeng3
 噸	thoeng2
 㹴	kang1
 湧	yung2
 浬	li2
-𬌶	wek
+𬌶	wek4
 屙	ou1
-鬎	laeh
+鬎	laeh4
 糾	kieu1
 捱	nga1	1000
-卨	sieh
+卨	sieh4
 卵	leng2{禽魚蟲卵}
 嶄	tsae2
-跌	tiaeh
+跌	tiaeh4
 罱	niae3
 罱	ne2
 碾	nie2
@@ -1078,9 +1078,9 @@ M̌	m2
 舶	phak{舶來品}
 燥	sau3
 脫	theh{助詞，弱讀音}	1000
-釋	sak
-#轍	chieh
-涸	kok
+釋	sak4
+#轍	chieh4
+涸	kok4
 #誕	tae3
 伏	phuk{合伏睏}
 邏	lou1{巡邏}
@@ -1112,7 +1112,7 @@ M̌	m2
 檔	tong3	1000
 探	the3	1000
 若	nia2{般若}
-悳	tek
+悳	tek4
 杆	koe2
 套	thau3	1000
 紀	ki3{紀律}
@@ -1164,45 +1164,45 @@ M̌	m2
 褳	lie1
 㴬	dzia3
 梗	kuang2{一梗魚；量詞}
-𡍲	taeh
+𡍲	taeh4
 扗	lai2
-𧼱	biek
+𧼱	biek4
 揹	pei1{揹包}
 背	pei1{揹包}	1000
 女	no2	500
 皈	kiu1
-覈	gak
-𤏰	phiaeh
+覈	gak4
+𤏰	phiaeh4
 㨄	diao2
 塼	doe1
 揂	zieu1
-㷈	eh
+㷈	eh4
 莆	bu1
 昀	yuing1
 懟	tei3
 串	chioe3
 隘	a3
 矮	a2
-鉻	kok
+鉻	kok4
 咐	fu3
 孬	vau2
 佔	cie1
 鮃	bieng1
 婊	piau2
-鰙	niak
+鰙	niak4
 塝	bong1
 瑉	ming1
 廒	ngau1	1000
 掯	kheng2
-喏	nok
+喏	nok4
 鈽	pu3
 𢴳	thong1
 蠔	ghau1
-嗶	pik
+嗶	pik4
 埼	gi1
 瞈	ung2
 哎	nga3	1000
-㭾	gioeh
+㭾	gioeh4
 鰟	bong1
 鐾	bi3
 騸	shie3
@@ -1211,12 +1211,12 @@ M̌	m2
 舢	sae1
 焓	ghe1
 晗	ghe1
-嚦	liek
+嚦	liek4
 碸	fung1
-栃	lik
+栃	lik4
 槫	doe1
-嘞	lek
-傈	lik
+嘞	lek4
+傈	lik4
 琊	ya1
 坵	khieu1
 鎏	lieu1
@@ -1227,7 +1227,7 @@ M̌	m2
 瞧	ziau1
 癜	tiae3
 跺	tou2
-搠	sok
+搠	sok4
 囍	hi2
 倻	ya1
 碘	tiae2
@@ -1235,11 +1235,11 @@ M̌	m2
 呲	zy1
 㾔	li2
 稝	bang1
-黢	tshiuik
+黢	tshiuik4
 鮰	wei1
 堍	thu3
 綳	pang1
-撂	lok
+撂	lok4
 蠑	yoeng1
 螈	ngioe1	1000
 猞	shio3
@@ -1249,7 +1249,7 @@ M̌	m2
 脒	mi1
 蝽	chiuing1
 蚜	ho3
-嚙	ngieh	1000
+嚙	ngieh4	1000
 舭	pi2
 舾	si1
 舯	ciung1
@@ -1257,7 +1257,7 @@ M̌	m2
 姹	chio2
 戤	ga3
 窎	tiao3
-嘜	mak
+嘜	mak4
 籪	doe2
 籪	toe2
 岕	ka3
@@ -1270,19 +1270,19 @@ M̌	m2
 妕	ciung1
 艏	shieu3
 艉	mi2
-僳	siuk
+僳	siuk4
 钂	tong2
 鱘	zing1
 碉	tiau1
 埡	o2
 綧	ciuing2
-琺	faeh
+琺	faeh4
 罡	kong1
-玨	kok
+玨	kok4
 煊	sioe1
 吖	o1
 嗨	hai1
-鱈	sioeh
+鱈	sioeh4
 沲	dou2
 喲	io1	0.01
 蕰	ueng1
@@ -1292,20 +1292,20 @@ M̌	m2
 晾	liang3
 笤	diau1
 癒	yu2
-哧	tshak
+哧	tshak4
 偌	nio1
 鍬	tshiau1
 柿	zy2
 吆	iao1
-叻	liek
+叻	liek4
 冼	sieng2	0.1
 伕	fu1
 壗	tsing2
 嬤	mou2
-甪	lok
+甪	lok4
 圩	yu1
 厘	li2
-溚	teh
+溚	teh4
 疱	phao3
 嗓	song1
 疳	ke1
@@ -1333,14 +1333,14 @@ M̌	m2
 咒	cieu3
 囌	su1
 噙	ging1
-嘀	tiek
+嘀	tiek4
 圳	ciuing3
 咕	ku1
-袱	vuk
+袱	vuk4
 茲	tsy1
 碴	tso1
-媳	siek
-矽	ziek
+媳	siek4
+矽	ziek4
 腺	sie3
 鈣	ka3
 鈾	yeu3
@@ -1352,38 +1352,38 @@ M̌	m2
 埕	jieng1
 傣	tai2
 歹	tai2
-沢	dzak
-砸	tseh
+沢	dzak4
+砸	tseh4
 牤	mang1
 蟎	moe2
 熵	shiang1
-摔	siuik
+摔	siuik4
 褂	kuo3
-嚯	huok
+嚯	huok4
 艹	tshau2
-肏	tshaeh
+肏	tshaeh4
 碳	thae3
-噠	toeh
-韃	thaeh
-螅	siek
-蛐	khiuk
+噠	toeh4
+韃	thaeh4
+螅	siek4
+蛐	khiuk4
 佤	nguo2	1000
 摁	eng3
 氹	tong2
 氹	dong1
 噹	tong1
 啷	long1
-唷	yuk
+唷	yuk4
 珜	yang1
 垟	yang1
-鈺	ngiuk	1000
+鈺	ngiuk4	1000
 孿	lioe1
 朊	ngioe1	1000
 圈	khioe1{圆圈}
-獗	kioeh
-噘	kioeh
-孓	kioeh
-茉	moeh
+獗	kioeh4
+噘	kioeh4
+孓	kioeh4
+茉	moeh4
 哞	meu1
 菇	ku1
 抲	kho3
@@ -1398,17 +1398,17 @@ M̌	m2
 鑫	hing1
 氦	ghai3
 瀕	ping1
-帕	phak
+帕	phak4
 汝	neo2	1000
 渠	geo1	1000
 你	ni2	1000
 甦	su1
 畜	chiuk{畜牲}
 鼠	tshy2	500
-鼻	bik	1000
+鼻	bik4	1000
 蝻	ne2
-呃	ak
-值	jiek
+呃	ak4
+值	jiek4
 饈	sieu1
 揢	kho3
 掮	gie1
@@ -1424,18 +1424,18 @@ M̌	m2
 呡	ming1
 撿	kie2
 妗	ging1
-蚎	yoeh
+蚎	yoeh4
 蝦	hoe1{蝦仁，實爲hoe1}
 罕	hoe2
 鋎	woe1
 喳	tsa1
 鋬	phae3
-虼	kik
+虼	kik4
 姲	oe1
 𨀤	lei3
 畈	pae3
-𧮙	zok
-搽	thaeh
+𧮙	zok4
+搽	thaeh4
 鳧	bu1
 茈	zi1
 黍	tshy2
@@ -1450,32 +1450,32 @@ M̌	m2
 澸	te2
 澸	teng2
 嫲	mo2
-𠗉	gaeh
+𠗉	gaeh4
 嫤	ging3
-栿	buk
-氕	phiaeh
+栿	buk4
+氕	phiaeh4
 氘	tau1
 氚	chioe1
 哈	ha1
-嘿	hek
+嘿	hek4
 娼	chiang1
 沛	pha3
 貝	pa3
 害	gha3	1000
 卡	kha2
-嗍	siok
-嗦	sok
-#欬	khaeh
-咳	khaeh
+嗍	siok4
+嗦	sok4
+#欬	khaeh4
+咳	khaeh4
 #傘	soe2
 埂	kuang1
 喖	wu1
 很	geng2
 勥	giang3
 梳	sy1
-核	wek
+核	wek4
 埤	phi3
-#卡	zeh	0.01%
+#卡	zeh4	0.01%
 缸	kong1
 煺	thei1
 酞	tha3
@@ -1484,8 +1484,8 @@ M̌	m2
 狠	gheng2
 找	tsao2
 站	dzae3
-石	zhiak
-碩	zhiak
+石	zhiak4
+碩	zhiak4
 然	neng1
 #反	bae2
 #反	pae2
@@ -1498,17 +1498,17 @@ M̌	m2
 啦	la1
 嗎	ma1
 嘛	ma1
-#麼	mek
+#麼	mek4
 #吧	pa1
 啥	sa1
 啥	shio1
 咗	tsou1
-箇	keh
-箇	geh
-個	keh
-个	keh
+箇	keh4
+箇	geh4
+個	keh4
+个	keh4
 許頭	hei2 deu1
-許場	hei2 dak
+許場	hei2 dak4
 #垃圾
 這	cio3
 們	meng1
@@ -1516,7 +1516,7 @@ M̌	m2
 哪	no2
 〇	lieng1
 銜	gae1{叼銜；銜楊梅瓤}
-狹	gaeh
+狹	gaeh4
 合	geh{凝結；合霜冰，合鑊沓}
 陷	gae3{擠入，擁擠}
 頜	ge2{上頜；下頜；頜腮；嘴頜}
@@ -1538,34 +1538,34 @@ M̌	m2
 蒎	pha3
 莰	khe2
 苧	nieng1
-萜	thiaeh
+萜	thiaeh4
 芑	ki2
 萉	bi1
-苉	phik
-芴	vek
-茀	fek
+苉	phik4
+芴	vek4
+茀	fek4
 蒄	kheu3
-苊	ak
+苊	ak4
 芘	pi2
-䓛	khiuik
-苝	pek
+䓛	khiuik4
+苝	pek4
 茚	ing3
-𫫇	ok
+𫫇	ok4
 吲	ying2
 哚	tou2
-卟	puk
+卟	puk4
 啉	ling1
-䓬	ciok
+䓬	ciok4
 倈	la1
 卐	mae3
 卍	mae3
 光	kuang1{光火}
-統	thuk
+統	thuk4
 勐	mang2
 剷	tshae2
 吗	mo2
 咔	kha2
-咧	lieh
+咧	lieh4
 吱	tsy1
 嗪	zing1
 哌	pha3
@@ -1575,21 +1575,21 @@ M̌	m2
 啃	kheng2
 啸	siao3
 崙	liuing1
-喀	khak
+喀	khak4
 孢	pao1
-噶	koeh
+噶	koeh4
 礵	shiong1
 桉	oe1
 礁	tsiau1
-昰	diek
+昰	diek4
 泵	pang3
 喵	miau1
 甽	ciuing3
-碶	khik
+碶	khik4
 𡓦	thu3
 仨	sae1
 滘	kao3
-剎	tshaeh
+剎	tshaeh4
 何	hang1
 籼	sie1
 唔	ng3	1000
@@ -1598,19 +1598,19 @@ M̌	m2
 焐	ngu3	1000
 掽	phang3
 掽	bang3
-搨	thaeh
+搨	thaeh4
 僱	ku3
 砲	phao3
 燜	meng3
 擤	hang2
 艷	ye3
-嗰	kok
+嗰	kok4
 妳	ni2
-咯	kok
+咯	kok4
 傢	ko1
 俬	sang1
 𠲎	va1
-墶	taeh
+墶	taeh4
 樑	liang1
 砣	dou1
 裥	kae2
@@ -1618,62 +1618,62 @@ M̌	m2
 乒	phieng1
 乓	phang1
 犟	giang3
-囫	huek
+囫	huek4
 圇	liuing1
 伢	ngo1	1000
 炖	toeng3
 𠛪	tiao1
-蹗	luk
-肷	hiuik
-疙	kik
-瘩	teh
+蹗	luk4
+肷	hiuik4
+疙	kik4
+瘩	teh4
 嘌	phiau1
 呤	lieng1
 吡	pi2
-嘧	mik
+嘧	mik4
 啶	dieng3
 喃	ne1
 呋	fu1
 呋	vu1
 喹	khui1
-咯	lok
+咯	lok4
 伽	ga1
-噻	sek
+噻	sek4
 唑	zou2
 㐅	go2
 㽘	gong2
 㽘	ghong2
 #徛	gai2
 跔	geu1{物屈弗能伸}
-沒	uek
+沒	uek4
 蟑	ciang1
 螂	long1
 絎	ghong1
 䐥	ung3
 盦	eng3
-齾	ngaeh	1000
+齾	ngaeh4	1000
 撎	iaeh{招手}
 㹙	ang2
-#佮	keh
+#佮	keh4
 扴	kae3
 撬	giau2
 朣	dziong1
-挾	geh
-挾	giaeh
+挾	geh4
+挾	giaeh4
 #穿	chiuing1{此音見於溫州}	1%
 繰	tshiau1
 遷	tshie1
 鏨	ze2
 #㪌	sung2
-丵	zok
+丵	zok4
 䂻	dzang3
 長	dzang3{長落：剩下}	5%
-㪪	saeh
-㪪	zaeh
-楔	ziaeh
+㪪	saeh4
+㪪	zaeh4
+楔	ziaeh4
 #讖	tshae2
-䰡	chik
-䋇	tshiek
+䰡	chik4
+䋇	tshiek4
 貯	tsi3
 灒	zae3
 如	na1	1000
@@ -1683,36 +1683,36 @@ M̌	m2
 蛻	thoe1
 螁	thoeng1
 噋	thoeng1
-豛	tuk
-沰	tok
-咄	tek
+豛	tuk4
+沰	tok4
+咄	tek4
 降	gong1
 䶕	bo1
 #伏	beu3
-覆	phuk
-䤨	phak
+覆	phuk4
+䤨	phak4
 虻	bang1
 萬	bae3	10%
 #駛	sa2
 嗅	hiung3
 師	sy1
-蝮	phuk
+蝮	phuk4
 破	pha3	1000
 跛	pa2
 #可	khak{一般疑問句虛詞}	10
 可	kha3{可汗}	10
 解	gha2{地名，姓氏}
 膯	teng1
-撥	boeh
+撥	boeh4
 蕻	hung3
 #莓	meu3
 #斷	toe3
-都	taeh
+都	taeh4
 拉	la1
 㑚	na3
 外	nga3	1000
 上	long3	900
-是	zek
+是	zek4	0.1
 蝤	yeu1
 魷	yeu1
 打	to2
@@ -1732,22 +1732,22 @@ M̌	m2
 拖	da1	1000
 #拖	tha1
 拕	da2
-隔	gak
+隔	gak4
 鐗	kae2
 扦	tshiae1
 釺	tshiae1
 罩	tao3{用罩捕魚；《廣韻》都教切，俗作箌}
 㞞	ziung3
-甩	huaeh
+甩	huaeh4
 射	zhiak{跑，突然冒出，滑，突兀，脫口或脫手}
-蚻	zaeh
+蚻	zaeh4
 飈	piau1
 飆	piau1
 餂	liae2
 噇	dziong1
-闔	ghaeh
+闔	ghaeh4
 雩	heu3
-浡	bek
+浡	bek4
 摜	guae3	1000
 㠮	phung1
 䘼	ioe2
@@ -1760,7 +1760,7 @@ M̌	m2
 鋶	lieu1
 鏻	ling1
 鉮	shing1
-䏟	pik
+䏟	pik4
 䏲	thi1
 胂	shing1
 膦	ling1
@@ -1783,16 +1783,16 @@ M̌	m2
 巰	gieu1
 羰	thong1
 烴	thieng1
-炔	khioeh
+炔	khioeh4
 烷	woe1
-鉝	lik
+鉝	lik4
 鈇	fu1
 鉨	ni2
 鎶	kou1
 錀	liuing1
-鐽	daeh
-䥑	mak
-𨭆	hek
+鐽	daeh4
+䥑	mak4
+𨭆	hek4
 𨨏	pou1
 𨭎	hi2
 𨧀	du2
@@ -1800,17 +1800,17 @@ M̌	m2
 鑪	lu1
 鐒	lau1
 惹	nia2
-鍩	nok
+鍩	nok4
 鍆	meng1
 鐨	fi3
 鐦	khai1
-鉳	pek
+鉳	pek4
 錇	bei1
 碚	phei2
 呸	phei1
-鋦	giuk
+鋦	giuk4
 姖	gei1
-焗	giuk
+焗	giuk4
 佢	gei1
 鎇	mi1
 #酶	mei1
@@ -1818,23 +1818,23 @@ M̌	m2
 倷	na3
 萘	na3
 鎿	no1
-鏷	phuk
+鏷	phuk4
 釷	thu3
-錒	ak
+錒	ak4
 氡	tung1
 咚	tung1
-砈	ak
+砈	ak4
 砹	nga3	1000
 鎄	ai1
 鑀	ai3
-釙	puk
-砵	poeh
-铋	pik
+釙	puk4
+砵	poeh4
+铋	pik4
 鉈	thou1
-褟	thaeh
+褟	thaeh4
 牠	thou1
 汞	kung2
-鉑	bok
+鉑	bok4
 啵	pou1
 鋨	ngou2	1000
 錸	lai1
@@ -1847,8 +1847,8 @@ M̌	m2
 鉺	ni2
 鈥	hou2
 哋	di3
-怎	ciek
-釓	gaeh
+怎	ciek4
+釓	gaeh4
 啡	fi1
 咖	ka1
 咖	kha1
@@ -1857,46 +1857,46 @@ M̌	m2
 釹	ni2
 鐠	phu2
 埔	phu2
-噗	phuk
+噗	phuk4
 鈰	zy2
 鋇	pei3
-銫	sek
+銫	sek4
 氙	siae1
 搧	shie3
 碲	ti3
-摘	tiek
-啲	tiek
+摘	tiek4
+啲	tiek4
 銦	ing1
-鎘	kak
+鎘	kak4
 掱	bo1
-趴	phaeh
-啪	phak
+趴	phaeh4
+啪	phak4
 粑	bo1
 銠	lau2
 釕	liao2
-鍀	tek
-鉬	muk
+鍀	tek4
+鉬	muk4
 鈮	ni1
 跍	gu1
 崮	ku3
 #佝	geu1
 哽	gang2
 鋯	kau3
-着	ciak
-着	jiak
+着	ciak4
+着	jiak4
 螆	tshy3
 蚝	tshy3
-釔	ik
+釔	ik4
 銥	i1
 鍶	sy1
 銣	ni1
-氪	khek
+氪	khek4
 硒	si1
 砷	shing1
 锗	cio2
 鎵	ko1
 鋅	sing1
-鎳	niaeh
+鎳	niaeh4
 錳	mang2
 釩	vae1
 酚	feng1
@@ -1904,18 +1904,18 @@ M̌	m2
 鈦	tha3
 鈧	khong3
 氬	o3
-氯	luk
+氯	luk4
 硅	kui3
 鎂	mi2
-鈉	neh
+鈉	neh4
 氖	nai2
-氟	fek
+氟	fek4
 氮	dae2
-弗	vek	90%
+弗	vek4	90%
 硼	beng1
 朋	bang1
 鈹	bi1
-鈈	pek
+鈈	pek4
 鋰	li2	1000
 氫	khieng1
 酯	tsy1
@@ -1927,10 +1927,10 @@ M̌	m2
 腈	zieng1
 烯	hi1
 醚	mi1
-癟	piaeh
+癟	piaeh4
 煉	liae3
 炼	liae3
-擱	gok
+擱	gok4
 醛	tshioe1
 冇	meu2
 𧟰	fiau3 
@@ -6634,7 +6634,7 @@ M̌	m2
 瀾	lae1
 闌	lae1
 讕	lae1
-攔	laeh
+攔	laeh4
 𨷻	lae1
 籣	lae1
 䪍	lae1
@@ -17135,7 +17135,7 @@ M̌	m2
 器	khi3	1000
 季	kiu3	1000
 瞡	kiu3
-鼻	bek	1000
+鼻	bek4	1000
 #比	bi3
 枇	bi3
 𤹝	bi3
@@ -17149,7 +17149,7 @@ M̌	m2
 婎	hiu3
 睢	hiu3
 痹	pi3
-畀	pek
+畀	pek4
 庇	pi3
 𦸣	pi3
 䃾	pi3
@@ -21885,5420 +21885,5420 @@ M̌	m2
 裺	ie3
 䛳	ie3
 覎	ie3
-屋	uk
-𡲃	uk	1000
-𦤿	uk
-剭	uk
-𨜘	uk
-𪑱	uk
-䑁	uk
-獨	duk	1000
-黷	duk
-讟	duk
-髑	duk
-䫳	duk
-殰	duk
-讀	duk	1000
-櫝	duk
-牘	duk	1000
-儥	duk
-㾄	duk
-贕	duk
-碡	duk
-䢱	duk
-䮷	duk
-皾	duk
-𤟩	duk
-襡	duk
-韣	duk
-瓄	duk
-瀆	duk
-𨽍	duk
-豄	duk
-韇	duk
-嬻	duk
-犢	duk
-鸀	duk
-罜	duk
-㒔	duk
-匵	duk
-穀	kuk	1000
-糓	kuk
-轂	kuk
-榖	kuk
-瀔	kuk
-谷	kuk	1000
-瑴	kuk
-𪇗	kuk
-𣨍	kuk
-𪕸	kuk
-䜼	kuk
-𧣡	kuk
-䐨	kuk
-𤞞	kuk
-𥆌	kuk
-䀰	kuk
-唂	kuk
-縠	wuk
-槲	wuk
-斛	wuk	1000
-螜	wuk
-𧂔	wuk
-礐	wuk
-觳	wuk
-蔛	wuk
-𨢋	wuk
-𣹬	wuk
-䶜	wuk
-㽇	wuk
-䈸	wuk
-焀	wuk
-哭	khuk	1000
-䍍	khuk
-㲉	khuk
-𪍠	khuk
-䧊	khuk
-䵈	khuk
-㲄	khuk
-𣫓	khuk
-禿	thuk	1000
-𣬜	thuk
-䛢	thuk
-𢬳	thuk
-鵚	thuk
-豰	tuk
-啄	tuk	1000
-䐁	tuk	1000
-𡰪	tuk
-𧞐	tuk
-𢽚	tuk
-竺	tuk
-剢	tuk
-速	suk	1000
-遬	suk
-𧫷	suk
-蔌	suk
-餗	suk
-𩱖	suk
-𧐒	suk
-樕	suk
-𣫎	suk
-㑛	suk
-梀	suk
-𪋝	suk
-藗	suk
-殐	suk
-#嗽	suk
-𡖯	suk
-棴	suk
-涑	suk
-祿	luk	1000
-鹿	luk	1000
-漉	luk
-淥	luk
-觻	luk
-睩	luk
-䚄	luk
-龣	luk
-𨏔	luk
-轆	luk
-㼾	luk
-𦪇	luk
-琭	luk
-簏	luk
-箓	luk
-螰	luk
-䍡	luk
-麓	luk
-㯟	luk
-碌	luk	1000
-盝	luk
-𥂖	luk
-騼	luk
-磟	luk
-簶	luk
-𧌍	luk
-#谷	luk
-娽	luk
-𥉶	luk
-摝	luk
-𥛞	luk
-𦌟	luk
-𥂇	luk
-𤽺	luk
-廘	luk
-#角	luk
-𥪋	luk
-彔	luk
-濼	luk
-鏕	luk
-趢	luk
-䎑	luk
-𨌠	luk
-㪖	luk
-𩅄	luk
-蔍	luk
-鄜	luk
-嗀	huk
-豰	huk
-熇	huk
-𦞦	huk
-𧹲	huk
-㷤	huk
-嚛	huk
-族	zuk	1000
-#銼	zuk
-#鑿	zuk
-瘯	tshuk
-䃚	tshuk
-蔟	tshuk
-趗	tshuk
-梀	tshuk
-簇	tshuk
-鏃	tsuk	1000
-鎐	tsuk
-#暴	buk
-曝	buk	1000
-瀑	buk	1000
-䗱	buk
-㲫	buk
-樸	buk
-僕	buk	1000
-䑑	buk
-𥐁	buk
-菐	buk
-𡰿	buk
-穙	buk
-扑	phuk	1000
-醭	phuk
-濼	phuk
-墣	phuk
-𥣜	phuk
-𪔿	phuk
-攴	phuk
-撲	phuk	1000
-骲	phuk
-𪐙	phuk
-䴆	phuk
-卜	puk	1000
-濮	puk	100
-䧤	puk
-轐	puk
-𡡐	puk
-樸	puk
-獛	puk
-蹼	puk	1000
-纀	puk	100
-襆	puk
-𩯏	puk
-䪁	puk
-鳪	puk
-𪇰	puk
-木	muk	1000
-沐	muk	1000
-朷	muk
-毣	muk
-鶩	muk
-霂	muk
-𨍎	muk
-㡔	muk
-蓩	muk
-艒	muk
-鞪	muk
-楘	muk
-蚞	muk
-福	fuk	1000
-腹	fuk	1000
+屋	uk4
+𡲃	uk4	1000
+𦤿	uk4
+剭	uk4
+𨜘	uk4
+𪑱	uk4
+䑁	uk4
+獨	duk4	1000
+黷	duk4
+讟	duk4
+髑	duk4
+䫳	duk4
+殰	duk4
+讀	duk4	1000
+櫝	duk4
+牘	duk4	1000
+儥	duk4
+㾄	duk4
+贕	duk4
+碡	duk4
+䢱	duk4
+䮷	duk4
+皾	duk4
+𤟩	duk4
+襡	duk4
+韣	duk4
+瓄	duk4
+瀆	duk4
+𨽍	duk4
+豄	duk4
+韇	duk4
+嬻	duk4
+犢	duk4
+鸀	duk4
+罜	duk4
+㒔	duk4
+匵	duk4
+穀	kuk4	1000
+糓	kuk4
+轂	kuk4
+榖	kuk4
+瀔	kuk4
+谷	kuk4	1000
+瑴	kuk4
+𪇗	kuk4
+𣨍	kuk4
+𪕸	kuk4
+䜼	kuk4
+𧣡	kuk4
+䐨	kuk4
+𤞞	kuk4
+𥆌	kuk4
+䀰	kuk4
+唂	kuk4
+縠	wuk4
+槲	wuk4
+斛	wuk4	1000
+螜	wuk4
+𧂔	wuk4
+礐	wuk4
+觳	wuk4
+蔛	wuk4
+𨢋	wuk4
+𣹬	wuk4
+䶜	wuk4
+㽇	wuk4
+䈸	wuk4
+焀	wuk4
+哭	khuk4	1000
+䍍	khuk4
+㲉	khuk4
+𪍠	khuk4
+䧊	khuk4
+䵈	khuk4
+㲄	khuk4
+𣫓	khuk4
+禿	thuk4	1000
+𣬜	thuk4
+䛢	thuk4
+𢬳	thuk4
+鵚	thuk4
+豰	tuk4
+啄	tuk4	1000
+䐁	tuk4	1000
+𡰪	tuk4
+𧞐	tuk4
+𢽚	tuk4
+竺	tuk4
+剢	tuk4
+速	suk4	1000
+遬	suk4
+𧫷	suk4
+蔌	suk4
+餗	suk4
+𩱖	suk4
+𧐒	suk4
+樕	suk4
+𣫎	suk4
+㑛	suk4
+梀	suk4
+𪋝	suk4
+藗	suk4
+殐	suk4
+#嗽	suk4
+𡖯	suk4
+棴	suk4
+涑	suk4
+祿	luk4	1000
+鹿	luk4	1000
+漉	luk4
+淥	luk4
+觻	luk4
+睩	luk4
+䚄	luk4
+龣	luk4
+𨏔	luk4
+轆	luk4
+㼾	luk4
+𦪇	luk4
+琭	luk4
+簏	luk4
+箓	luk4
+螰	luk4
+䍡	luk4
+麓	luk4
+㯟	luk4
+碌	luk4	1000
+盝	luk4
+𥂖	luk4
+騼	luk4
+磟	luk4
+簶	luk4
+𧌍	luk4
+#谷	luk4
+娽	luk4
+𥉶	luk4
+摝	luk4
+𥛞	luk4
+𦌟	luk4
+𥂇	luk4
+𤽺	luk4
+廘	luk4
+#角	luk4
+𥪋	luk4
+彔	luk4
+濼	luk4
+鏕	luk4
+趢	luk4
+䎑	luk4
+𨌠	luk4
+㪖	luk4
+𩅄	luk4
+蔍	luk4
+鄜	luk4
+嗀	huk4
+豰	huk4
+熇	huk4
+𦞦	huk4
+𧹲	huk4
+㷤	huk4
+嚛	huk4
+族	zuk4	1000
+#銼	zuk4
+#鑿	zuk4
+瘯	tshuk4
+䃚	tshuk4
+蔟	tshuk4
+趗	tshuk4
+梀	tshuk4
+簇	tshuk4
+鏃	tsuk4	1000
+鎐	tsuk4
+#暴	buk4
+曝	buk4	1000
+瀑	buk4	1000
+䗱	buk4
+㲫	buk4
+樸	buk4
+僕	buk4	1000
+䑑	buk4
+𥐁	buk4
+菐	buk4
+𡰿	buk4
+穙	buk4
+扑	phuk4	1000
+醭	phuk4
+濼	phuk4
+墣	phuk4
+𥣜	phuk4
+𪔿	phuk4
+攴	phuk4
+撲	phuk4	1000
+骲	phuk4
+𪐙	phuk4
+䴆	phuk4
+卜	puk4	1000
+濮	puk4	100
+䧤	puk4
+轐	puk4
+𡡐	puk4
+樸	puk4
+獛	puk4
+蹼	puk4	1000
+纀	puk4	100
+襆	puk4
+𩯏	puk4
+䪁	puk4
+鳪	puk4
+𪇰	puk4
+木	muk4	1000
+沐	muk4	1000
+朷	muk4
+毣	muk4
+鶩	muk4
+霂	muk4
+𨍎	muk4
+㡔	muk4
+蓩	muk4
+艒	muk4
+鞪	muk4
+楘	muk4
+蚞	muk4
+福	fuk4	1000
+腹	fuk4	1000
 複	fuk{複雜，重複}	1000
-幅	fuk	1000
-輻	fuk	1000
-𠋩	fuk
-葍	fuk
-蝠	fuk	1000
-𥳇	fuk
-鍑	fuk
-鶝	fuk
-踾	fuk
-輹	fuk
-菐	fuk
-偪	fuk
-楅	fuk
-𦿁	fuk
+幅	fuk4	1000
+輻	fuk4	1000
+𠋩	fuk4
+葍	fuk4
+蝠	fuk4	1000
+𥳇	fuk4
+鍑	fuk4
+鶝	fuk4
+踾	fuk4
+輹	fuk4
+菐	fuk4
+偪	fuk4
+楅	fuk4
+𦿁	fuk4
 伏	vuk{埋伏，伏案}	1000
 復	vuk{復習，恢復}	1000
-虙	vuk
-服	vuk	1000
-𦨈	vuk
-茯	vuk
-馥	vuk
-鵩	vuk
-鞴	vuk
-蕧	vuk
-輹	vuk
-𨋩	vuk
-澓	vuk
-椱	vuk
-洑	vuk
-箙	vuk
-𩋟	vuk
-𨌥	vuk
-𤸑	vuk
-𪃃	vuk
-𩢰	vuk
-𥨍	vuk
-棴	vuk
-复	vuk	1000
-畐	vuk
-𩊙	vuk
-絥	vuk	1000
-𩎧	vuk
-菔	vuk
-匐	vuk	1000
-鰒	vuk
-𥪋	vuk
-栿	vuk
-縮	suk	1000
-莤	suk
-𩘹	suk
-𧽏	suk
-樎	suk
-謖	suk
-䎘	suk
-㩋	suk
-蹜	suk
-摍	suk
-𧐴	suk
-摵	suk
-謏	suk
-六	luk	1000
-陸	luk	1000
-戮	luk	1000
-剹	luk
-勠	luk
-稑	luk
-穋	luk
-鵱	luk
-蓼	luk
-𦾷	luk
-𩣱	luk
-鯥	luk
-𦸐	luk
-磟	luk
-𧌉	luk
-淕	luk
-䡜	luk
-坴	luk
-𡴆	luk
-踛	luk	1000
-僇	luk
-𥚊	luk
-逐	jiuk	1000
-軸	jiuk	1000
-碡	jiuk
-妯	jiuk
-舳	jiuk
-鱁	jiuk
-𧏿	jiuk
-筑	jiuk
-蓫	jiuk
-#柚	jiuk
-䮱	jiuk
-篴	jiuk
-菊	kiuk	1000
-鞠	kiuk	100
-蘜	kiuk
-𧃓	kiuk
-㥌	kiuk
-𡙳	kiuk
-掬	kiuk	100
-匊	kiuk
-𥷚	kiuk
-𥱩	kiuk
-鞫	kiuk
-𡫬	kiuk
-𥩁	kiuk
-㹼	kiuk
-𪈓	kiuk
-鵴	kiuk
-𨸰	kiuk
-㘲	kiuk
-㽤	kiuk
-䱡	kiuk
-椈	kiuk
-巈	kiuk
-𦥑	kiuk
-䳔	kiuk
-𩛺	kiuk
-諊	kiuk
-𩬜	kiuk
-踘	kiuk
-閰	kiuk
-𣐊	kiuk
-𧿻	kiuk
-泦	kiuk
-趜	kiuk
-麴	khiuk
-𥶶	khiuk
-𩍔	khiuk
-#鞠	khiuk
-𠤄	khiuk
-熟	zhiuk	1000
-孰	zhiuk	1000
-淑	zhiuk	1000
-塾	zhiuk	1000
-𨷙	zhiuk
-璹	zhiuk
-婌	zhiuk
-䃞	zhiuk
-俶	chiuk
-柷	chiuk
-琡	chiuk
-𣥹	chiuk
-埱	chiuk
-育	yuk	1000
-毓	yuk
-鬻	yuk
-#粥	yuk
-𩱱	yuk
-䋭	yuk
-𧷗	yuk
-儥	yuk
-棛	yuk
-錥	yuk
-煜	yuk
-焴	yuk
-昱	yuk
-蒮	yuk
-淯	yuk
-蜟	yuk
-𢌻	yuk
-堉	yuk
-喅	yuk
-𤳕	yuk
-𥉑	yuk
-逳	yuk
-𦱀	yuk
-蘛	yuk
-驧	giuk
-𩣽	giuk
-趜	giuk
-䱡	giuk
-鵴	giuk
-𪁁	giuk
-#鞠	giuk
-毱	giuk
-䗇	giuk
-踘	giuk
-䜯	giuk
-𠤄	giuk
-鼀	tshiuk
-蹴	tshiuk
-殧	tshiuk
-肉	niuk	1000
-衄	niuk
-鮞	niuk
-粥	ciuk	1000
-喌	ciuk
-祝	ciuk	1000
-柷	ciuk
-琡	ciuk
-叔	shiuk	1000
-儵	shiuk
-倏	shiuk
-#透	shiuk
-虪	shiuk
-跾	shiuk
-鮛	shiuk
-掓	shiuk
-𢞣	shiuk
-翛	shiuk
-尗	shiuk
-菽	shiuk
-㶖	shiuk
-蓄	hiuk	1000
-稸	hiuk
+虙	vuk4
+服	vuk4	1000
+𦨈	vuk4
+茯	vuk4
+馥	vuk4
+鵩	vuk4
+鞴	vuk4
+蕧	vuk4
+輹	vuk4
+𨋩	vuk4
+澓	vuk4
+椱	vuk4
+洑	vuk4
+箙	vuk4
+𩋟	vuk4
+𨌥	vuk4
+𤸑	vuk4
+𪃃	vuk4
+𩢰	vuk4
+𥨍	vuk4
+棴	vuk4
+复	vuk4	1000
+畐	vuk4
+𩊙	vuk4
+絥	vuk4	1000
+𩎧	vuk4
+菔	vuk4
+匐	vuk4	1000
+鰒	vuk4
+𥪋	vuk4
+栿	vuk4
+縮	suk4	1000
+莤	suk4
+𩘹	suk4
+𧽏	suk4
+樎	suk4
+謖	suk4
+䎘	suk4
+㩋	suk4
+蹜	suk4
+摍	suk4
+𧐴	suk4
+摵	suk4
+謏	suk4
+六	luk4	1000
+陸	luk4	1000
+戮	luk4	1000
+剹	luk4
+勠	luk4
+稑	luk4
+穋	luk4
+鵱	luk4
+蓼	luk4
+𦾷	luk4
+𩣱	luk4
+鯥	luk4
+𦸐	luk4
+磟	luk4
+𧌉	luk4
+淕	luk4
+䡜	luk4
+坴	luk4
+𡴆	luk4
+踛	luk4	1000
+僇	luk4
+𥚊	luk4
+逐	jiuk4	1000
+軸	jiuk4	1000
+碡	jiuk4
+妯	jiuk4
+舳	jiuk4
+鱁	jiuk4
+𧏿	jiuk4
+筑	jiuk4
+蓫	jiuk4
+#柚	jiuk4
+䮱	jiuk4
+篴	jiuk4
+菊	kiuk4	1000
+鞠	kiuk4	100
+蘜	kiuk4
+𧃓	kiuk4
+㥌	kiuk4
+𡙳	kiuk4
+掬	kiuk4	100
+匊	kiuk4
+𥷚	kiuk4
+𥱩	kiuk4
+鞫	kiuk4
+𡫬	kiuk4
+𥩁	kiuk4
+㹼	kiuk4
+𪈓	kiuk4
+鵴	kiuk4
+𨸰	kiuk4
+㘲	kiuk4
+㽤	kiuk4
+䱡	kiuk4
+椈	kiuk4
+巈	kiuk4
+𦥑	kiuk4
+䳔	kiuk4
+𩛺	kiuk4
+諊	kiuk4
+𩬜	kiuk4
+踘	kiuk4
+閰	kiuk4
+𣐊	kiuk4
+𧿻	kiuk4
+泦	kiuk4
+趜	kiuk4
+麴	khiuk4
+𥶶	khiuk4
+𩍔	khiuk4
+#鞠	khiuk4
+𠤄	khiuk4
+熟	zhiuk4	1000
+孰	zhiuk4	1000
+淑	zhiuk4	1000
+塾	zhiuk4	1000
+𨷙	zhiuk4
+璹	zhiuk4
+婌	zhiuk4
+䃞	zhiuk4
+俶	chiuk4
+柷	chiuk4
+琡	chiuk4
+𣥹	chiuk4
+埱	chiuk4
+育	yuk4	1000
+毓	yuk4
+鬻	yuk4
+#粥	yuk4
+𩱱	yuk4
+䋭	yuk4
+𧷗	yuk4
+儥	yuk4
+棛	yuk4
+錥	yuk4
+煜	yuk4
+焴	yuk4
+昱	yuk4
+蒮	yuk4
+淯	yuk4
+蜟	yuk4
+𢌻	yuk4
+堉	yuk4
+喅	yuk4
+𤳕	yuk4
+𥉑	yuk4
+逳	yuk4
+𦱀	yuk4
+蘛	yuk4
+驧	giuk4
+𩣽	giuk4
+趜	giuk4
+䱡	giuk4
+鵴	giuk4
+𪁁	giuk4
+#鞠	giuk4
+毱	giuk4
+䗇	giuk4
+踘	giuk4
+䜯	giuk4
+𠤄	giuk4
+鼀	tshiuk4
+蹴	tshiuk4
+殧	tshiuk4
+肉	niuk4	1000
+衄	niuk4
+鮞	niuk4
+粥	ciuk4	1000
+喌	ciuk4
+祝	ciuk4	1000
+柷	ciuk4
+琡	ciuk4
+叔	shiuk4	1000
+儵	shiuk4
+倏	shiuk4
+#透	shiuk4
+虪	shiuk4
+跾	shiuk4
+鮛	shiuk4
+掓	shiuk4
+𢞣	shiuk4
+翛	shiuk4
+尗	shiuk4
+菽	shiuk4
+㶖	shiuk4
+蓄	hiuk4	1000
+稸	hiuk4
 畜	hiuk{畜牧}	1000
-𤲸	hiuk
-㜅	hiuk
-鄐	hiuk
-荲	hiuk
-蓫	hiuk
-慉	hiuk
-𥈆	hiuk
-竹	ciuk	1000
-竺	ciuk	1000
-筑	ciuk	1000
-築	ciuk
-𥴁	ciuk
-茿	ciuk
-蹙	tsiuk
-踧	tsiuk
-𧑙	tsiuk	1000
-𠴫	tsiuk
-㗤	tsiuk
-噈	tsiuk
-摵	tsiuk
-槭	tsiuk
-殧	tsiuk
-𣤶	tsiuk
-𥷼	tsiuk
-縬	tsiuk
-𣢰	tsiuk
-𦟠	tsiuk
-顣	tsiuk
-䙘	tsiuk
-蹴	tsiuk
-珿	tshuk
-#矗	tshuk
-𪘏	tshuk
-𨴖	tshuk
-𧯩	tshuk
-䎌	tshuk
-朒	niuk
-恧	niuk
-𦗂	niuk
-忸	niuk
-衄	niuk
-䖡	niuk
-䂇	niuk
-沑	niuk
-縬	tsuk
-𡎺	tsuk
-蝮	fuk	1000
-覆	fuk	1000
-蕧	fuk
-𩯅	fuk
-#副	fuk
-㙏	fuk
-𥨍	fuk
-䔰	fuk
-郁	iuk	1000
-戫	iuk
-彧	iuk	100
-燠	iuk
-栯	iuk
-噢	iuk
-墺	iuk
-䐿	iuk	500
-薁	iuk
-#澳	iuk
-隩	iuk
-䉛	iuk
-𣢜	iuk
-𨞓	iuk
-𪑝	iuk
-稶	iuk
-懊	iuk
-㰲	iuk
-𠸹	iuk
-𨪎	iuk
-肅	siuk	1000
-宿	siuk	1000
-蓿	siuk
-夙	siuk
-𠉦	siuk
-𠈇	siuk
-玊	siuk
-鷫	siuk
-𪂸	siuk
-蟰	siuk
-驌	siuk
-䎘	siuk
-𩘹	siuk
-鱐	siuk
-䃤	siuk
-𤥔	siuk
-潚	siuk
-橚	siuk
-㩋	siuk
-䑿	siuk
-㑉	siuk
-璛	siuk
-㪩	siuk
-目	muk	1000
-睦	muk	1000
-穆	muk	1000
-苜	muk
-𦱒	muk
-牧	muk	1000
-㙁	muk
-#繆	muk
-萺	muk
-㣎	muk
-㾇	muk
-囿	yuk
-哊	yuk
-#蓄	chiuk
-稸	chiuk
-滀	chiuk
-苖	chiuk
-荲	chiuk
-蓫	chiuk
-敊	chiuk
-傗	chiuk
-鄐	chiuk
-矗	chiuk	300
-砡	ngiuk	1000
-𣤶	ziuk
-沃	uk	1000
-鋈	uk
-#鱟	uk
-䑁	uk
-䁷	uk
-觷	uk
-䮸	uk
-毒	duk	1000
-𡹆	duk
-𦺇	duk
-蝳	duk
-瑇	duk
-纛	duk
-𢃶	duk
-碡	duk
-篤	tuk	1000
-竺	tuk
-督	tuk	1000
-𧝴	tuk
-𧛔	tuk
-𧞶	tuk
-錖	tuk
-𤬂	tuk
-𥓍	tuk
-裻	tuk
-𡰪	tuk	500
-酷	khuk	1000
-焅	khuk
-𥞴	khuk
-嚳	khuk
-硞	khuk
-𡷥	khuk
-鵠	wuk	1000
-㿥	wuk
-翯	wuk
-隺	wuk
-𤌍	wuk
-頶	wuk
-𨴬	wuk
-#礐	wuk
-僕	buk	1000
-䑑	buk
-鏷	buk
-䗱	buk
-轐	buk
-䴆	buk
-洬	suk
-裻	suk
-梏	kuk
-牿	kuk
-䧼	kuk
-䅵	kuk
-#告	kuk
-郜	kuk
-祰	kuk
-䧊	kuk
-䶜	kuk
-#瑁	muk
-𣔺	muk
-媢	muk
-艒	muk
-萺	muk
-熇	huk
-臛	huk
-嚛	huk
-歊	huk
-褥	nuk	1000
-傉	nuk
-耨	nuk
-搙	nuk
-傶	tsuk
-𣪲	tsuk
-錊	tsuk
-襮	puk
-犦	puk
-𪇰	puk
-濼	luk
-𤛹	nguk	1000
-燭	ciuk	1000
+𤲸	hiuk4
+㜅	hiuk4
+鄐	hiuk4
+荲	hiuk4
+蓫	hiuk4
+慉	hiuk4
+𥈆	hiuk4
+竹	ciuk4	1000
+竺	ciuk4	1000
+筑	ciuk4	1000
+築	ciuk4
+𥴁	ciuk4
+茿	ciuk4
+蹙	tsiuk4
+踧	tsiuk4
+𧑙	tsiuk4	1000
+𠴫	tsiuk4
+㗤	tsiuk4
+噈	tsiuk4
+摵	tsiuk4
+槭	tsiuk4
+殧	tsiuk4
+𣤶	tsiuk4
+𥷼	tsiuk4
+縬	tsiuk4
+𣢰	tsiuk4
+𦟠	tsiuk4
+顣	tsiuk4
+䙘	tsiuk4
+蹴	tsiuk4
+珿	tshuk4
+#矗	tshuk4
+𪘏	tshuk4
+𨴖	tshuk4
+𧯩	tshuk4
+䎌	tshuk4
+朒	niuk4
+恧	niuk4
+𦗂	niuk4
+忸	niuk4
+衄	niuk4
+䖡	niuk4
+䂇	niuk4
+沑	niuk4
+縬	tsuk4
+𡎺	tsuk4
+蝮	fuk4	1000
+覆	fuk4	1000
+蕧	fuk4
+𩯅	fuk4
+#副	fuk4
+㙏	fuk4
+𥨍	fuk4
+䔰	fuk4
+郁	iuk4	1000
+戫	iuk4
+彧	iuk4	100
+燠	iuk4
+栯	iuk4
+噢	iuk4
+墺	iuk4
+䐿	iuk4	500
+薁	iuk4
+#澳	iuk4
+隩	iuk4
+䉛	iuk4
+𣢜	iuk4
+𨞓	iuk4
+𪑝	iuk4
+稶	iuk4
+懊	iuk4
+㰲	iuk4
+𠸹	iuk4
+𨪎	iuk4
+肅	siuk4	1000
+宿	siuk4	1000
+蓿	siuk4
+夙	siuk4
+𠉦	siuk4
+𠈇	siuk4
+玊	siuk4
+鷫	siuk4
+𪂸	siuk4
+蟰	siuk4
+驌	siuk4
+䎘	siuk4
+𩘹	siuk4
+鱐	siuk4
+䃤	siuk4
+𤥔	siuk4
+潚	siuk4
+橚	siuk4
+㩋	siuk4
+䑿	siuk4
+㑉	siuk4
+璛	siuk4
+㪩	siuk4
+目	muk4	1000
+睦	muk4	1000
+穆	muk4	1000
+苜	muk4
+𦱒	muk4
+牧	muk4	1000
+㙁	muk4
+#繆	muk4
+萺	muk4
+㣎	muk4
+㾇	muk4
+囿	yuk4
+哊	yuk4
+#蓄	chiuk4
+稸	chiuk4
+滀	chiuk4
+苖	chiuk4
+荲	chiuk4
+蓫	chiuk4
+敊	chiuk4
+傗	chiuk4
+鄐	chiuk4
+矗	chiuk4	300
+砡	ngiuk4	1000
+𣤶	ziuk4
+沃	uk4	1000
+鋈	uk4
+#鱟	uk4
+䑁	uk4
+䁷	uk4
+觷	uk4
+䮸	uk4
+毒	duk4	1000
+𡹆	duk4
+𦺇	duk4
+蝳	duk4
+瑇	duk4
+纛	duk4
+𢃶	duk4
+碡	duk4
+篤	tuk4	1000
+竺	tuk4
+督	tuk4	1000
+𧝴	tuk4
+𧛔	tuk4
+𧞶	tuk4
+錖	tuk4
+𤬂	tuk4
+𥓍	tuk4
+裻	tuk4
+𡰪	tuk4	500
+酷	khuk4	1000
+焅	khuk4
+𥞴	khuk4
+嚳	khuk4
+硞	khuk4
+𡷥	khuk4
+鵠	wuk4	1000
+㿥	wuk4
+翯	wuk4
+隺	wuk4
+𤌍	wuk4
+頶	wuk4
+𨴬	wuk4
+#礐	wuk4
+僕	buk4	1000
+䑑	buk4
+鏷	buk4
+䗱	buk4
+轐	buk4
+䴆	buk4
+洬	suk4
+裻	suk4
+梏	kuk4
+牿	kuk4
+䧼	kuk4
+䅵	kuk4
+#告	kuk4
+郜	kuk4
+祰	kuk4
+䧊	kuk4
+䶜	kuk4
+#瑁	muk4
+𣔺	muk4
+媢	muk4
+艒	muk4
+萺	muk4
+熇	huk4
+臛	huk4
+嚛	huk4
+歊	huk4
+褥	nuk4	1000
+傉	nuk4
+耨	nuk4
+搙	nuk4
+傶	tsuk4
+𣪲	tsuk4
+錊	tsuk4
+襮	puk4
+犦	puk4
+𪇰	puk4
+濼	luk4
+𤛹	nguk4	1000
+燭	ciuk4	1000
 屬	ciuk{屬文}	100
-属	ciuk	100
-矚	ciuk
-䌵	ciuk
-囑	ciuk
-鸀	ciuk
-䟉	ciuk
-㰲	ciuk
-噣	ciuk
-蠾	ciuk
-韣	ciuk
-蠋	ciuk
-玉	ngiuk	1000
-獄	ngiuk	1000
-鳿	ngiuk	1000
-頊	ngiuk	1000
-旭	hiuk	1000
-頊	hiuk
-勖	hiuk
-𩔴	hiuk
-𩪉	hiuk
-輂	kiuk
-絭	kiuk
-鋦	kiuk
-挶	kiuk
-𦥑	kiuk
-梮	kiuk
-䡞	kiuk
-㮂	kiuk
-䋰	kiuk
-拲	kiuk
-𦅽	kiuk
-𧤑	kiuk
-局	giuk	1000
-跼	giuk
-駶	giuk
-侷	giuk	1000
-䎤	giuk
-蜀	zhiuk	1000
-韣	zhiuk
-蠾	zhiuk
-㯮	zhiuk
-䙱	zhiuk
-襩	zhiuk
-㒔	zhiuk
-襡	zhiuk
+属	ciuk4	100
+矚	ciuk4
+䌵	ciuk4
+囑	ciuk4
+鸀	ciuk4
+䟉	ciuk4
+㰲	ciuk4
+噣	ciuk4
+蠾	ciuk4
+韣	ciuk4
+蠋	ciuk4
+玉	ngiuk4	1000
+獄	ngiuk4	1000
+鳿	ngiuk4	1000
+頊	ngiuk4	1000
+旭	hiuk4	1000
+頊	hiuk4
+勖	hiuk4
+𩔴	hiuk4
+𩪉	hiuk4
+輂	kiuk4
+絭	kiuk4
+鋦	kiuk4
+挶	kiuk4
+𦥑	kiuk4
+梮	kiuk4
+䡞	kiuk4
+㮂	kiuk4
+䋰	kiuk4
+拲	kiuk4
+𦅽	kiuk4
+𧤑	kiuk4
+局	giuk4	1000
+跼	giuk4
+駶	giuk4
+侷	giuk4	1000
+䎤	giuk4
+蜀	zhiuk4	1000
+韣	zhiuk4
+蠾	zhiuk4
+㯮	zhiuk4
+䙱	zhiuk4
+襩	zhiuk4
+㒔	zhiuk4
+襡	zhiuk4
 屬	zhiuk{歸屬}	1000
-属	zhiuk	1000
-㻿	zhiuk
-鐲	zhiuk	1000
-觸	chiuk	1000
-觕	chiuk
-歜	chiuk
-臅	chiuk
-辱	niuk	1000
-蓐	niuk
-褥	niuk	1000
-鄏	niuk
-縟	niuk
-溽	niuk
-㦺	niuk
-媷	niuk
-嗕	niuk
-𪑾	niuk
-𩱨	niuk
-束	shiuk	1000
-㑛	shiuk
-欲	yuk	1000
-浴	yuk	1000
-鵒	yuk
-𩀑	yuk
-鋊	yuk
-輍	yuk
-慾	yuk
-𤞞	yuk
-#谷	yuk
-躅	jiuk
-䠱	jiuk
-蠋	jiuk
-錄	luk	1000
-淥	luk
-䚄	luk
-綠	luk	1000
-醁	luk
-騄	luk
-娽	luk
-菉	luk
-逯	luk
-䱚	luk
-籙	luk
-碌	luk	1000
-䟿	luk
-𧨹	luk
-趢	luk
-㫽	luk
-㪖	luk
-曲	khiuk	1000
-䱡	khiuk
-䒼	khiuk
-匤	khiuk
-瘃	ciuk
-𤷚	ciuk
-孎	ciuk
-斸	ciuk
-钃	ciuk
-欘	ciuk
-𢒔	ciuk
-足	tsiuk	1000
-哫	tsiuk
-贖	zhiuk
-𩌮	zhiuk
-䴬	zhiuk
-幞	vuk
-襆	vuk
-促	tshiuk	1000
-誎	tshiuk
-趗	tshiuk
-𤗁	tshiuk
-𦠁	tshiuk
-㹱	tshiuk
-續	ziuk	1000
-俗	ziuk	1000
-藚	ziuk
-𩌮	ziuk
-粟	siuk	1000
-𥻆	siuk
-憟	siuk
-涑	siuk
-𣯼	siuk
-玊	siuk
-㔄	siuk
-䪁	fuk
-梀	chiuk
-亍	chiuk
-𥹵	chiuk
-𧼙	chiuk
-𢒔	chiuk
-㙇	chiuk
-豖	chiuk
-覺	kok	1000
-斠	kok
-角	kok	1000
-桷	kok
+属	zhiuk4	1000
+㻿	zhiuk4
+鐲	zhiuk4	1000
+觸	chiuk4	1000
+觕	chiuk4
+歜	chiuk4
+臅	chiuk4
+辱	niuk4	1000
+蓐	niuk4
+褥	niuk4	1000
+鄏	niuk4
+縟	niuk4
+溽	niuk4
+㦺	niuk4
+媷	niuk4
+嗕	niuk4
+𪑾	niuk4
+𩱨	niuk4
+束	shiuk4	1000
+㑛	shiuk4
+欲	yuk4	1000
+浴	yuk4	1000
+鵒	yuk4
+𩀑	yuk4
+鋊	yuk4
+輍	yuk4
+慾	yuk4
+𤞞	yuk4
+#谷	yuk4
+躅	jiuk4
+䠱	jiuk4
+蠋	jiuk4
+錄	luk4	1000
+淥	luk4
+䚄	luk4
+綠	luk4	1000
+醁	luk4
+騄	luk4
+娽	luk4
+菉	luk4
+逯	luk4
+䱚	luk4
+籙	luk4
+碌	luk4	1000
+䟿	luk4
+𧨹	luk4
+趢	luk4
+㫽	luk4
+㪖	luk4
+曲	khiuk4	1000
+䱡	khiuk4
+䒼	khiuk4
+匤	khiuk4
+瘃	ciuk4
+𤷚	ciuk4
+孎	ciuk4
+斸	ciuk4
+钃	ciuk4
+欘	ciuk4
+𢒔	ciuk4
+足	tsiuk4	1000
+哫	tsiuk4
+贖	zhiuk4
+𩌮	zhiuk4
+䴬	zhiuk4
+幞	vuk4
+襆	vuk4
+促	tshiuk4	1000
+誎	tshiuk4
+趗	tshiuk4
+𤗁	tshiuk4
+𦠁	tshiuk4
+㹱	tshiuk4
+續	ziuk4	1000
+俗	ziuk4	1000
+藚	ziuk4
+𩌮	ziuk4
+粟	siuk4	1000
+𥻆	siuk4
+憟	siuk4
+涑	siuk4
+𣯼	siuk4
+玊	siuk4
+㔄	siuk4
+䪁	fuk4
+梀	chiuk4
+亍	chiuk4
+𥹵	chiuk4
+𧼙	chiuk4
+𢒔	chiuk4
+㙇	chiuk4
+豖	chiuk4
+覺	kok4	1000
+斠	kok4
+角	kok4	1000
+桷	kok4
 較	kok{車輢上曲銅也。罕用}	1%
-䡈	kok
-珏	kok
-瑴	kok
-䮸	kok
-䚫	kok
-榷	kok	200
-捔	kok
-搉	kok
-䁷	kok
-梏	kok	200
-傕	kok
-䮤	kok
-龣	kok
-嶽	ngok	1000
-岳	ngok	1000
+䡈	kok4
+珏	kok4
+瑴	kok4
+䮸	kok4
+䚫	kok4
+榷	kok4	200
+捔	kok4
+搉	kok4
+䁷	kok4
+梏	kok4	200
+傕	kok4
+䮤	kok4
+龣	kok4
+嶽	ngok4	1000
+岳	ngok4	1000
 樂	ngok{音樂，樂器}	1000
-鸑	ngok	1000
-𩓥	ngok	1000
-觷	ngok	1000
-捳	ngok	1000
-㹊	ngok	1000
-浞	ziok	1000
-丵	ziok
-鋜	ziok
-灂	ziok
-鷟	ziok
-捔	ziok
-澩	ziok
-篧	ziok
-汋	ziok
-齺	ziok
-𤉐	ziok
-簎	ziok
-捉	ciok	1000
-穛	ciok
-𥼚	ciok
-穱	ciok
-斮	ciok
-篧	ciok
-𧂒	ciok
-朔	siok	1000
-欶	siok
-#嗽	siok
-矟	siok
-槊	siok
-蒴	siok
-#數	siok
-箾	siok
-𦂗	siok
-㮶	siok
-揱	siok
-𦋞	siok
-斲	ciok
-涿	ciok
-諑	ciok
-㧻	ciok
-琢	ciok
-孎	ciok
-卓	ciok	1000
-桌	ciok	1000
-𥢔	ciok
-啄	ciok	1000
-斀	ciok
-啅	ciok
-噣	ciok
-𢁁	ciok
-䐁	ciok
-倬	ciok
-晫	ciok
-𢽚	ciok
-菿	ciok
-剝	pok	1000
-駮	pok
-駁	pok	1000
-𩐟	pok
-𦢊	pok
-嚗	pok
-𥭖	pok
-肑	pok
-𪇰	pok
-髉	pok
-㿺	pok
-䑈	pok
-趵	pok	1000
-邈	mok
-#藐	mok
-㦝	mok
-眊	mok
-皃	mok
-毣	mok
-瞀	mok
-𢷕	mok
-瞐	mok
-雹	bok	1000
-𩅟	bok
-𢷏	bok
-#跑	bok
-𩣡	bok
-䮀	bok
-骲	bok
-鰒	bok
-䈏	bok
-瓝	bok
-瓟	bok
-㼎	bok
-謈	bok
-犦	bok
-豰	bok
-窇	bok
-𥭓	bok
-𦢊	bok
-懪	bok
-㩧	bok
-璞	phok	1000
-㩧	phok
-樸	phok
-朴	phok	1000
-㹒	phok
-攴	phok
-墣	phok
-圤	phok
-颮	phok
-鞄	phok
-謈	phok
-𤆝	phok
-𥛟	phok
-㺪	phok
-𧴤	phok
-㱿	khok
-毃	khok
-愨	khok
-搉	khok
-確	khok	1000
-碻	khok
-𤿩	khok
-㲉	khok
-觳	khok
-燩	khok
-嶨	khok
-礐	khok
-塙	khok
-𣤇	khok
-硞	khok
-𠕓	khok
-埆	khok
-𡇱	khok
-濁	jiok	1000
-擢	jiok	1000
-濯	jiok	1000
-鵫	jiok
-嬥	jiok
-𧃔	jiok
-鐲	jiok
-欘	jiok
-㺟	jiok
-鸀	jiok
-蠗	jiok
-鸐	jiok
-𩑂	jiok
-𢢗	jiok
-𩆸	jiok
-㪬	jiok
-渥	ok	300
-握	ok	1000
-偓	ok
-箹	ok
-幄	ok
-楃	ok
-喔	ok	1000
-鷽	ok
-#葯	ok	
-腛	ok
-𪑱	ok
-齷	ok
-媉	ok
-𦯏	ok
-龏	ok
-𠿟	ok
-䮸	ok
-搦	niok	1000
-#掉	niok
-䚥	niok
-𧢺	niok
-搙	niok
-𧣺	niok
-逴	chiok
-趠	chiok
-晫	chiok
-踔	chiok
-㪬	chiok
-犖	lok
-䃕	lok
-𡁆	lok
-學	ghok	1000
-确	ghok
-嶨	ghok
-𥀣	ghok
-鷽	ghok
-澩	ghok
-觷	ghok
-㿥	ghok
-翯	ghok
-㕰	hok
-豞	hok
-𩌊	hok
-翯	hok
-嗀	hok
-𦰾	hok
-謞	hok
-瀥	hok
-䤕	hok
-滈	hok
-娖	chiok
-䃗	chiok
-𪘏	chiok
-娕	chiok
-擉	chiok
-齱	chiok
-𥭓	chiok
-齪	chiok
+鸑	ngok4	1000
+𩓥	ngok4	1000
+觷	ngok4	1000
+捳	ngok4	1000
+㹊	ngok4	1000
+浞	ziok4	1000
+丵	ziok4
+鋜	ziok4
+灂	ziok4
+鷟	ziok4
+捔	ziok4
+澩	ziok4
+篧	ziok4
+汋	ziok4
+齺	ziok4
+𤉐	ziok4
+簎	ziok4
+捉	ciok4	1000
+穛	ciok4
+𥼚	ciok4
+穱	ciok4
+斮	ciok4
+篧	ciok4
+𧂒	ciok4
+朔	siok4	1000
+欶	siok4
+#嗽	siok4
+矟	siok4
+槊	siok4
+蒴	siok4
+#數	siok4
+箾	siok4
+𦂗	siok4
+㮶	siok4
+揱	siok4
+𦋞	siok4
+斲	ciok4
+涿	ciok4
+諑	ciok4
+㧻	ciok4
+琢	ciok4
+孎	ciok4
+卓	ciok4	1000
+桌	ciok4	1000
+𥢔	ciok4
+啄	ciok4	1000
+斀	ciok4
+啅	ciok4
+噣	ciok4
+𢁁	ciok4
+䐁	ciok4
+倬	ciok4
+晫	ciok4
+𢽚	ciok4
+菿	ciok4
+剝	pok4	1000
+駮	pok4
+駁	pok4	1000
+𩐟	pok4
+𦢊	pok4
+嚗	pok4
+𥭖	pok4
+肑	pok4
+𪇰	pok4
+髉	pok4
+㿺	pok4
+䑈	pok4
+趵	pok4	1000
+邈	mok4
+#藐	mok4
+㦝	mok4
+眊	mok4
+皃	mok4
+毣	mok4
+瞀	mok4
+𢷕	mok4
+瞐	mok4
+雹	bok4	1000
+𩅟	bok4
+𢷏	bok4
+#跑	bok4
+𩣡	bok4
+䮀	bok4
+骲	bok4
+鰒	bok4
+䈏	bok4
+瓝	bok4
+瓟	bok4
+㼎	bok4
+謈	bok4
+犦	bok4
+豰	bok4
+窇	bok4
+𥭓	bok4
+𦢊	bok4
+懪	bok4
+㩧	bok4
+璞	phok4	1000
+㩧	phok4
+樸	phok4
+朴	phok4	1000
+㹒	phok4
+攴	phok4
+墣	phok4
+圤	phok4
+颮	phok4
+鞄	phok4
+謈	phok4
+𤆝	phok4
+𥛟	phok4
+㺪	phok4
+𧴤	phok4
+㱿	khok4
+毃	khok4
+愨	khok4
+搉	khok4
+確	khok4	1000
+碻	khok4
+𤿩	khok4
+㲉	khok4
+觳	khok4
+燩	khok4
+嶨	khok4
+礐	khok4
+塙	khok4
+𣤇	khok4
+硞	khok4
+𠕓	khok4
+埆	khok4
+𡇱	khok4
+濁	jiok4	1000
+擢	jiok4	1000
+濯	jiok4	1000
+鵫	jiok4
+嬥	jiok4
+𧃔	jiok4
+鐲	jiok4
+欘	jiok4
+㺟	jiok4
+鸀	jiok4
+蠗	jiok4
+鸐	jiok4
+𩑂	jiok4
+𢢗	jiok4
+𩆸	jiok4
+㪬	jiok4
+渥	ok4	300
+握	ok4	1000
+偓	ok4
+箹	ok4
+幄	ok4
+楃	ok4
+喔	ok4	1000
+鷽	ok4
+#葯	ok4	
+腛	ok4
+𪑱	ok4
+齷	ok4
+媉	ok4
+𦯏	ok4
+龏	ok4
+𠿟	ok4
+䮸	ok4
+搦	niok4	1000
+#掉	niok4
+䚥	niok4
+𧢺	niok4
+搙	niok4
+𧣺	niok4
+逴	chiok4
+趠	chiok4
+晫	chiok4
+踔	chiok4
+㪬	chiok4
+犖	lok4
+䃕	lok4
+𡁆	lok4
+學	ghok4	1000
+确	ghok4
+嶨	ghok4
+𥀣	ghok4
+鷽	ghok4
+澩	ghok4
+觷	ghok4
+㿥	ghok4
+翯	ghok4
+㕰	hok4
+豞	hok4
+𩌊	hok4
+翯	hok4
+嗀	hok4
+𦰾	hok4
+謞	hok4
+瀥	hok4
+䤕	hok4
+滈	hok4
+娖	chiok4
+䃗	chiok4
+𪘏	chiok4
+娕	chiok4
+擉	chiok4
+齱	chiok4
+𥭓	chiok4
+齪	chiok4
 質	cik{質量、質地；質，體也。}	1000
-晊	cik
-郅	cik
-桎	cik
-櫍	cik
-蛭	cik	300
-騭	cik
-劕	cik
-銍	cik
-䑇	cik
-鑕	cik
-𡂒	cik
-懫	cik
-礩	cik
-#侄	cik
-日	nik	1000
-馹	nik
-衵	nik
-㠴	nik
-臸	nik
-實	zhik	1000
-秩	jik	1000
-紩	jik
-帙	jik
-袠	jik
-柣	jik
-翐	jik
-姪	jik	1000
-妷	jik
-豑	jik
-𣗻	jik
-䟈	jik
-𢧤	jik
-悉	sik	1000
-厀	sik
-膝	sik	1000
-蟋	sik	1000
-𧀬	sik
-𦸝	sik
-䊝	sik
-僁	sik
-窸	sik
-一	ik	1000
-弌	ik
-壹	ik	1000
-七	tshik	1000
-漆	tshik	1000
-柒	tshik
-䣛	tshik
-𪄭	tshik
-桼	tshik
-𣛺	tshik
-𦸓	tshik
-㯃	tshik
-匹	phik	1000
-鷝	phik
-𠯔	phik
-䏘	phik	1000
-吉	kik	1000
-趌	kik
-狤	kik
-拮	kik
-䟌	kik
-郆	kik
-洁	kik
-𤿠	kik
-暱	nik
-昵	nik	1000
-衵	nik
-䵒	nik
-䵑	nik	1000
-䘌	nik
-㥾	nik
-逸	yik	1000
-佚	yik	1000
-佾	yik
-溢	yik	1000
-軼	yik
-鎰	yik
-泆	yik
-齸	yik
-劮	yik
-欥	yik
-䭿	yik
-䳀	yik
-詰	khik
-蛣	khik
-𩢴	khik
-趌	khik
-欯	hik
-欪	hik
-咭	hik
-恄	hik
-㣟	hik
-抶	chik
-咥	chik
-眣	chik
-跮	chik
-栗	lik	1000
-㮚	lik
-𣡷	lik
-慄	lik	1000
-溧	lik
-䬆	lik
-𠞉	lik
-鷅	lik
-凓	lik
-篥	lik
-麜	lik
-𨍫	lik
-瑮	lik
-𦃊	lik
-塛	lik
-搮	lik
-䔁	lik
-㗚	lik
-㟳	lik
-窒	cik	1000
-挃	cik
-庢	cik
-銍	cik
-秷	cik
-𦤻	cik
-㲳	cik
-㗧	cik
-𪗻	cik
-𨖹	cik
-螲	cik
-𥎹	cik
-疾	zik	1000
-𤕺	zik
-嫉	zik	1000
-蒺	zik
-㑵	zik
-𧎿	zik
-揤	zik
-愱	zik
-槉	zik
-𠹋	zik
-𧪠	zik
-㓼	chik
-𠞩	chik
-𪘧	chik
-䜉	chik
-失	shik	1000
-室	shik	1000
-𩋡	shik
-堲	tsik
-𡁶	tsik
-唧	tsik	1000
-㲺	tsik
-𢪍	tsik
-𧉍	tsik
-蝍	tsik	1000
-楖	tsik
-蜜	mik	1000
-𧖅	mik
-謐	mik
-䤉	mik
-榓	mik
-𥁑	mik
-宓	mik	300
-淧	mik
-𥋱	mik
-必	pik	1000
-畢	pik	1000
-篳	pik
-蓽	pik
-韠	pik
-㻫	pik
-䟆	pik
-蹕	pik
-滭	pik
-㪤	pik
-鷝	pik
-觱	pik
-珌	pik
-㓖	pik
-熚	pik
-𡠚	pik
-彃	pik
-㮿	pik
-縪	pik
-鮅	pik
-饆	pik
-鏎	pik
-𠦒	pik
-𡻞	pik
-𥀕	pik
-𥛘	pik
-罼	pik
-姞	gik
-佶	gik
-鮚	gik
-趌	gik
-狤	gik
-邲	bik
-#比	bik
-柲	bik
-馝	bik
-苾	bik
-䩛	bik
-佖	bik
-鮩	bik
-駜	bik
-#坒	bik
-飶	bik
-綼	bik
-鮅	bik
-怭	bik
-#泌	bik
-𨠔	bik
-䖩	bik
-吡	bik
-𣢠	bik
-咇	bik
-妼	bik
-䫻	yuik
-𡿯	yuik
-汩	yuik
-蒁	yuik
-㧒	yuik
-率	siuik	1000
-#帥	siuik
-蟀	siuik	1000
-𧍓	siuik
-䢦	siuik
-𠞩	siuik
-𧜠	siuik
-咰	siuik
-𠌭	siuik
-𧗿	siuik
-叱	chik	1000
-𪗨	zik
-密	mik	1000
-𡶇	mik
-蔤	mik
-宓	mik
-滵	mik
-沕	mik
-樒	mik
-㫘	mik
-𪅮	mik
-𥉴	mik
-弼	bik	1000
-𢐀	bik
-㢸	bik
-𠡂	bik
-䄶	bik
-𢘍	bik
-駜	bik
-胇	bik
-邲	bik
-佖	bik
-乙	ik	1000
-鳦	ik
-亄	ik
-耴	ngik	1000
-聉	ngik	1000
-㔎	ngik	1000
-𡿪	ngik	1000
-圪	ngik	1000
-𦨇	ngik	1000
-𠡝	ngik	1000
-筆	pik	1000
-潷	pik	1000
-鉍	pik
-柲	pik
-#泌	pik
-𢴩	pik	1000
-咇	pik
-㻶	pik
-𨅗	pik
-茁	ciuik
-肸	hik
-獝	hiuik
-術	zhiuik	1000
-述	zhiuik	1000
-秫	zhiuik
-朮	zhiuik
-沭	zhiuik
-噊	zhiuik
-袕	zhiuik
-潏	zhiuik
-鱊	zhiuik
-驈	zhiuik
-𧑐	zhiuik
-橘	kiuik	1000
-𦺖	kiuik
-繘	kiuik
-𧾣	kiuik
-𧽻	kiuik
-䤎	kiuik
-𦙮	kiuik
-𣎛	kiuik
-崒	ziuik
-踤	ziuik
-誶	ziuik
-捽	ziuik
-聿	yuik	1000
-鴪	yuik
-燏	yuik
-遹	yuik
-鷸	yuik
-驈	yuik
-繘	yuik
-𩙅	yuik
-潏	yuik
-矞	yuik
-霱	yuik
-𧑐	yuik
-䢖	yuik
-芛	yuik
-欥	yuik
-鱊	yuik
-噊	yuik
-䋖	yuik
-銉	yuik
-𦒔	yuik
-𥎐	yuik
-#卒	tsiuik
-𣨛	tsiuik
-䱣	tsiuik
-㰵	tsiuik	1000
-啐	tsiuik	1000
-卹	siuik
-恤	siuik	1000
-戌	siuik	1000
-訹	siuik
-珬	siuik
-𧪞	siuik
-䳳	siuik
-賉	siuik
-𣸃	siuik
-㖅	siuik
-𧊥	siuik
-銊	siuik
-欰	siuik
-𥚋	siuik
-𨜿	siuik
-律	liuik	1000
-寽	liuik
-繂	liuik
-膟	liuik
-䔞	liuik
-葎	liuik
-𥭐	liuik
-𠷈	liuik
-黜	chiuik	1000
-怵	chiuik	1000
-𧺶	chiuik
-炪	chiuik
-䟣	chiuik
-㤕	chiuik
-𤝞	chiuik
-欪	chiuik
-㤕	ciuik
-窋	ciuik
-絀	ciuik
-䂐	ciuik
-㑁	ciuik
-逫	ciuik
-𡢑	ciuik
-泏	ciuik
-朮	jiuik
-𦬸	jiuik
-炢	jiuik
+晊	cik4
+郅	cik4
+桎	cik4
+櫍	cik4
+蛭	cik4	300
+騭	cik4
+劕	cik4
+銍	cik4
+䑇	cik4
+鑕	cik4
+𡂒	cik4
+懫	cik4
+礩	cik4
+#侄	cik4
+日	nik4	1000
+馹	nik4
+衵	nik4
+㠴	nik4
+臸	nik4
+實	zhik4	1000
+秩	jik4	1000
+紩	jik4
+帙	jik4
+袠	jik4
+柣	jik4
+翐	jik4
+姪	jik4	1000
+妷	jik4
+豑	jik4
+𣗻	jik4
+䟈	jik4
+𢧤	jik4
+悉	sik4	1000
+厀	sik4
+膝	sik4	1000
+蟋	sik4	1000
+𧀬	sik4
+𦸝	sik4
+䊝	sik4
+僁	sik4
+窸	sik4
+一	ik4	1000
+弌	ik4
+壹	ik4	1000
+七	tshik4	1000
+漆	tshik4	1000
+柒	tshik4
+䣛	tshik4
+𪄭	tshik4
+桼	tshik4
+𣛺	tshik4
+𦸓	tshik4
+㯃	tshik4
+匹	phik4	1000
+鷝	phik4
+𠯔	phik4
+䏘	phik4	1000
+吉	kik4	1000
+趌	kik4
+狤	kik4
+拮	kik4
+䟌	kik4
+郆	kik4
+洁	kik4
+𤿠	kik4
+暱	nik4
+昵	nik4	1000
+衵	nik4
+䵒	nik4
+䵑	nik4	1000
+䘌	nik4
+㥾	nik4
+逸	yik4	1000
+佚	yik4	1000
+佾	yik4
+溢	yik4	1000
+軼	yik4
+鎰	yik4
+泆	yik4
+齸	yik4
+劮	yik4
+欥	yik4
+䭿	yik4
+䳀	yik4
+詰	khik4
+蛣	khik4
+𩢴	khik4
+趌	khik4
+欯	hik4
+欪	hik4
+咭	hik4
+恄	hik4
+㣟	hik4
+抶	chik4
+咥	chik4
+眣	chik4
+跮	chik4
+栗	lik4	1000
+㮚	lik4
+𣡷	lik4
+慄	lik4	1000
+溧	lik4
+䬆	lik4
+𠞉	lik4
+鷅	lik4
+凓	lik4
+篥	lik4
+麜	lik4
+𨍫	lik4
+瑮	lik4
+𦃊	lik4
+塛	lik4
+搮	lik4
+䔁	lik4
+㗚	lik4
+㟳	lik4
+窒	cik4	1000
+挃	cik4
+庢	cik4
+銍	cik4
+秷	cik4
+𦤻	cik4
+㲳	cik4
+㗧	cik4
+𪗻	cik4
+𨖹	cik4
+螲	cik4
+𥎹	cik4
+疾	zik4	1000
+𤕺	zik4
+嫉	zik4	1000
+蒺	zik4
+㑵	zik4
+𧎿	zik4
+揤	zik4
+愱	zik4
+槉	zik4
+𠹋	zik4
+𧪠	zik4
+㓼	chik4
+𠞩	chik4
+𪘧	chik4
+䜉	chik4
+失	shik4	1000
+室	shik4	1000
+𩋡	shik4
+堲	tsik4
+𡁶	tsik4
+唧	tsik4	1000
+㲺	tsik4
+𢪍	tsik4
+𧉍	tsik4
+蝍	tsik4	1000
+楖	tsik4
+蜜	mik4	1000
+𧖅	mik4
+謐	mik4
+䤉	mik4
+榓	mik4
+𥁑	mik4
+宓	mik4	300
+淧	mik4
+𥋱	mik4
+必	pik4	1000
+畢	pik4	1000
+篳	pik4
+蓽	pik4
+韠	pik4
+㻫	pik4
+䟆	pik4
+蹕	pik4
+滭	pik4
+㪤	pik4
+鷝	pik4
+觱	pik4
+珌	pik4
+㓖	pik4
+熚	pik4
+𡠚	pik4
+彃	pik4
+㮿	pik4
+縪	pik4
+鮅	pik4
+饆	pik4
+鏎	pik4
+𠦒	pik4
+𡻞	pik4
+𥀕	pik4
+𥛘	pik4
+罼	pik4
+姞	gik4
+佶	gik4
+鮚	gik4
+趌	gik4
+狤	gik4
+邲	bik4
+#比	bik4
+柲	bik4
+馝	bik4
+苾	bik4
+䩛	bik4
+佖	bik4
+鮩	bik4
+駜	bik4
+#坒	bik4
+飶	bik4
+綼	bik4
+鮅	bik4
+怭	bik4
+#泌	bik4
+𨠔	bik4
+䖩	bik4
+吡	bik4
+𣢠	bik4
+咇	bik4
+妼	bik4
+䫻	yuik4
+𡿯	yuik4
+汩	yuik4
+蒁	yuik4
+㧒	yuik4
+率	siuik4	1000
+#帥	siuik4
+蟀	siuik4	1000
+𧍓	siuik4
+䢦	siuik4
+𠞩	siuik4
+𧜠	siuik4
+咰	siuik4
+𠌭	siuik4
+𧗿	siuik4
+叱	chik4	1000
+𪗨	zik4
+密	mik4	1000
+𡶇	mik4
+蔤	mik4
+宓	mik4
+滵	mik4
+沕	mik4
+樒	mik4
+㫘	mik4
+𪅮	mik4
+𥉴	mik4
+弼	bik4	1000
+𢐀	bik4
+㢸	bik4
+𠡂	bik4
+䄶	bik4
+𢘍	bik4
+駜	bik4
+胇	bik4
+邲	bik4
+佖	bik4
+乙	ik4	1000
+鳦	ik4
+亄	ik4
+耴	ngik4	1000
+聉	ngik4	1000
+㔎	ngik4	1000
+𡿪	ngik4	1000
+圪	ngik4	1000
+𦨇	ngik4	1000
+𠡝	ngik4	1000
+筆	pik4	1000
+潷	pik4	1000
+鉍	pik4
+柲	pik4
+#泌	pik4
+𢴩	pik4	1000
+咇	pik4
+㻶	pik4
+𨅗	pik4
+茁	ciuik4
+肸	hik4
+獝	hiuik4
+術	zhiuik4	1000
+述	zhiuik4	1000
+秫	zhiuik4
+朮	zhiuik4
+沭	zhiuik4
+噊	zhiuik4
+袕	zhiuik4
+潏	zhiuik4
+鱊	zhiuik4
+驈	zhiuik4
+𧑐	zhiuik4
+橘	kiuik4	1000
+𦺖	kiuik4
+繘	kiuik4
+𧾣	kiuik4
+𧽻	kiuik4
+䤎	kiuik4
+𦙮	kiuik4
+𣎛	kiuik4
+崒	ziuik4
+踤	ziuik4
+誶	ziuik4
+捽	ziuik4
+聿	yuik4	1000
+鴪	yuik4
+燏	yuik4
+遹	yuik4
+鷸	yuik4
+驈	yuik4
+繘	yuik4
+𩙅	yuik4
+潏	yuik4
+矞	yuik4
+霱	yuik4
+𧑐	yuik4
+䢖	yuik4
+芛	yuik4
+欥	yuik4
+鱊	yuik4
+噊	yuik4
+䋖	yuik4
+銉	yuik4
+𦒔	yuik4
+𥎐	yuik4
+#卒	tsiuik4
+𣨛	tsiuik4
+䱣	tsiuik4
+㰵	tsiuik4	1000
+啐	tsiuik4	1000
+卹	siuik4
+恤	siuik4	1000
+戌	siuik4	1000
+訹	siuik4
+珬	siuik4
+𧪞	siuik4
+䳳	siuik4
+賉	siuik4
+𣸃	siuik4
+㖅	siuik4
+𧊥	siuik4
+銊	siuik4
+欰	siuik4
+𥚋	siuik4
+𨜿	siuik4
+律	liuik4	1000
+寽	liuik4
+繂	liuik4
+膟	liuik4
+䔞	liuik4
+葎	liuik4
+𥭐	liuik4
+𠷈	liuik4
+黜	chiuik4	1000
+怵	chiuik4	1000
+𧺶	chiuik4
+炪	chiuik4
+䟣	chiuik4
+㤕	chiuik4
+𤝞	chiuik4
+欪	chiuik4
+㤕	ciuik4
+窋	ciuik4
+絀	ciuik4
+䂐	ciuik4
+㑁	ciuik4
+逫	ciuik4
+𡢑	ciuik4
+泏	ciuik4
+朮	jiuik4
+𦬸	jiuik4
+炢	jiuik4
 出	chiuik{凡物自出則入聲。}	1000
-焌	tshiuik
-𠭴	tsiuik
-𠮌	tsiuik
-䎀	hiuik
-怴	hiuik
-䬂	hiuik
-𥄵	hiuik
-櫛	tsek
-楖	tsek
-瀄	tsek
-㘉	tsek
-𥠈	tsek
-擳	tsek
-瑟	sek	1000
-飋	sek
-蟋	sek
-蝨	sek	1000
-璱	sek
-𦆄	sek
-𪗨	zek
+焌	tshiuik4
+𠭴	tsiuik4
+𠮌	tsiuik4
+䎀	hiuik4
+怴	hiuik4
+䬂	hiuik4
+𥄵	hiuik4
+櫛	tsek4
+楖	tsek4
+瀄	tsek4
+㘉	tsek4
+𥠈	tsek4
+擳	tsek4
+瑟	sek4	1000
+飋	sek4
+蟋	sek4
+蝨	sek4	1000
+璱	sek4
+𦆄	sek4
+𪗨	zek4
 物	mek{何物中讀m̄}	900
-勿	mek	400
-𣃦	mek
-芴	mek
-岉	mek
-伆	mek
-𨑥	mek
-昒	mek
-沕	mek
-弗	fek	900
-紱	fek
-黻	fek
-綍	fek
-紼	fek
-芾	fek
-巿	fek
-韍	fek
-不	fek	50%
-𨚓	fek
-翇	fek
-柫	fek
-𡗻	fek
-髴	fek
-冹	fek
-帗	fek
-𩖼	fek
-笰	fek
-𤊸	fek
-甶	fek
-鬱	iuik	1000
-欝	iuik
-灪	iuik
-爩	iuik
-𩚴	iuik
-黦	iuik
-𥘄	iuik
-菀	iuik
+勿	mek4	400
+𣃦	mek4
+芴	mek4
+岉	mek4
+伆	mek4
+𨑥	mek4
+昒	mek4
+沕	mek4
+弗	fek4	900
+紱	fek4
+黻	fek4
+綍	fek4
+紼	fek4
+芾	fek4
+巿	fek4
+韍	fek4
+不	fek4	50%
+𨚓	fek4
+翇	fek4
+柫	fek4
+𡗻	fek4
+髴	fek4
+冹	fek4
+帗	fek4
+𩖼	fek4
+笰	fek4
+𤊸	fek4
+甶	fek4
+鬱	iuik4	1000
+欝	iuik4
+灪	iuik4
+爩	iuik4
+𩚴	iuik4
+黦	iuik4
+𥘄	iuik4
+菀	iuik4
 尉	iuik{尉遲，尉犁}	200
 熨	iuik{熨帖}	1000
 蔚	iuik{蔚縣；姓氏}	1000
-𩰪	iuik
-𠀔	kiuik
-孒	kiuik
-𦁐	kiuik
-#厥	kiuik
-#屈	kiuik
-鶌	kiuik
-趉	kiuik
-𧱝	kiuik
-𠜾	kiuik
-䠇	kiuik
-屈	khiuik	1000
-詘	khiuik
-𧌑	khiuik
-倔	giuik	1000
-䠇	giuik
-崛	giuik	1000
-𡲬	giuik
-䘿	giuik
-𡲗	giuik
-堀	giuik
-𧱝	giuik
-#掘	giuik
-佛	vek	300
-怫	vek
-坲	vek
-𡶒	vek
-咈	vek
-䞞	vek
-刜	vek
-𣀣	vek
-炥	vek
-䬍	hiuik
-𩘐	hiuik
-欻	hiuik
-𠦪	hiuik
-㗵	hiuik
-烼	hiuik
-䬑	yuik
-𢯮	yuik
-觱	yuik
-㧒	yuik
-䁌	yuik
-𢔥	yuik
-拂	fek	300
-𢂀	fek
-嶏	fek
-茀	fek
-祓	fek
-艴	fek
-刜	fek
-乀	fek
-䭮	fek
-髴	fek
-彿	fek	300
-𧿳	fek
-崛	ngiuik	1000
-迄	hik
-仡	hik
-釳	hik
-肸	hik
-忔	hik
-䒗	hik
-䛥	hik
-莔	hik
-汔	hik
-訖	kik
-吃	kik
-扢	kik
-#暨	kik	0.001%
-䰴	kik
-疙	ngik	10
-屹	ngik	1000
-圪	ngik	1000
-𧆫	ngik	1000
-仡	ngik	1000
-䞘	gik
-𢇓	gik
-乞	khik	1000
-䒗	khik
+𩰪	iuik4
+𠀔	kiuik4
+孒	kiuik4
+𦁐	kiuik4
+#厥	kiuik4
+#屈	kiuik4
+鶌	kiuik4
+趉	kiuik4
+𧱝	kiuik4
+𠜾	kiuik4
+䠇	kiuik4
+屈	khiuik4	1000
+詘	khiuik4
+𧌑	khiuik4
+倔	giuik4	1000
+䠇	giuik4
+崛	giuik4	1000
+𡲬	giuik4
+䘿	giuik4
+𡲗	giuik4
+堀	giuik4
+𧱝	giuik4
+#掘	giuik4
+佛	vek4	300
+怫	vek4
+坲	vek4
+𡶒	vek4
+咈	vek4
+䞞	vek4
+刜	vek4
+𣀣	vek4
+炥	vek4
+䬍	hiuik4
+𩘐	hiuik4
+欻	hiuik4
+𠦪	hiuik4
+㗵	hiuik4
+烼	hiuik4
+䬑	yuik4
+𢯮	yuik4
+觱	yuik4
+㧒	yuik4
+䁌	yuik4
+𢔥	yuik4
+拂	fek4	300
+𢂀	fek4
+嶏	fek4
+茀	fek4
+祓	fek4
+艴	fek4
+刜	fek4
+乀	fek4
+䭮	fek4
+髴	fek4
+彿	fek4	300
+𧿳	fek4
+崛	ngiuik4	1000
+迄	hik4
+仡	hik4
+釳	hik4
+肸	hik4
+忔	hik4
+䒗	hik4
+䛥	hik4
+莔	hik4
+汔	hik4
+訖	kik4
+吃	kik4
+扢	kik4
+#暨	kik4	0.001%
+䰴	kik4
+疙	ngik4	10
+屹	ngik4	1000
+圪	ngik4	1000
+𧆫	ngik4	1000
+仡	ngik4	1000
+䞘	gik4
+𢇓	gik4
+乞	khik4	1000
+䒗	khik4
 契	khik{契丹}
-月	ngioeh	2000
-刖	ngioeh	1000
-跀	ngioeh	1000
-𧿁	ngioeh	1000
-軏	ngioeh	1000
-抈	ngioeh	1000
-扤	ngioeh	1000
-枂	ngioeh	1000
-鈅	ngioeh	1000
-玥	ngioeh	1000
-𦘹	ngioeh	1000
-伐	vaeh	1000
-筏	vaeh	1000
-栰	vaeh
-罰	vaeh	1000
-閥	vaeh	1000
-垡	vaeh
-橃	vaeh
-䑔	vaeh
-瞂	vaeh
-#拔	vaeh
-茷	vaeh
-藅	vaeh
-坺	vaeh
-䣹	vaeh
-越	yoeh	1000
-𨒋	yoeh
-粵	yoeh	1000
-戉	yoeh
-鉞	yoeh
-䋐	yoeh
-樾	yoeh
-蚏	yoeh
-曰	yoeh
-𥩡	yoeh
-𡛟	yoeh
-璏	yoeh
-熭	yoeh
-𣐋	yoeh
-𧊎	yoeh
-泧	yoeh
-厥	kioeh	1000
-氒	kioeh
-蹶	kioeh	1000
-𨇮	kioeh
-𧽸	kioeh
-𧼞	kioeh
-瘚	kioeh
-劂	kioeh
-蕨	kioeh
-蟨	kioeh
-蟩	kioeh
-橜	kioeh
-𥕲	kioeh
-𠢤	kioeh
-欮	kioeh
-撅	kioeh	1000
-鱖	kioeh	1000
-孒	kioeh
-𠄌	kioeh
-𡡕	ioeh
-𩚴	ioeh
-#噦	ioeh
-黦	ioeh
-𧤼	gioeh
-鷢	gioeh
-橜	gioeh
-撅	gioeh
-蹶	gioeh
-掘	gioeh	1000
-赶	gioeh
-憠	gioeh
-𨬐	gioeh
-䞷	gioeh
-𣖬	gioeh
-𩪜	gioeh
-亅	gioeh
-闕	khioeh
-㵐	khioeh
-𦁐	khioeh
-髮	faeh	1000
-𩠖	faeh
-𩑛	faeh
-發	faeh	1000
-颰	faeh
-冹	faeh
-韤	maeh
-韈	maeh
-襪	maeh	1000
-𥄎	maeh
-㒝	maeh
-䬂	hioeh
-䟠	hioeh
-泧	hioeh
-狘	hioeh
-䎀	hioeh
-㞽	hioeh
-謁	ieh
-閼	ieh
-暍	ieh
-𢉥	ieh
-黦	ieh
-歇	hieh
-蠍	hieh
-猲	hieh
-𤢔	hieh
-𦪬	hieh
-訐	kieh
-𧼨	kieh
-羯	kieh	1000
-#揭	kieh
-𢶆	kieh
-鍻	kieh
-𢷒	gieh
-竭	gieh	1000
-碣	gieh
-楬	gieh
-㤄	faeh
-钀	ngieh	1000
-沒	mek	1000
-歿	mek	300
-𤣻	mek
-𩑦	mek
-𠬛	mek
-莈	mek
-𣅝	thoek
-骨	kuek	1000
-縎	kuek
-鶻	kuek	100
-#滑	kuek
-䮩	kuek
-啒	kuek
-淈	kuek
-#汨	kuek
-愲	kuek
-蓇	kuek
-尳	kuek
-㾶	kuek
-榾	kuek
-䓛	kuek
-扢	kuek
-㒴	kuek
-勃	bek	1000
-渤	bek	200
-𩣡	bek
-𩱚	bek
-餑	bek
-𡋯	bek
-馞	bek
-#悖	bek
-䄶	bek
-郣	bek
-浡	bek
-𣭷	bek
-𢠜	bek
-㪍	bek
-誖	bek
-㶿	bek
-桲	bek
-孛	bek	1000
-艴	bek
-挬	bek
-脖	bek	1000
-𦸦	bek
-鵓	bek
-咄	toek
-柮	toek
-𩢎	toek
-𩨳	toek
-#突	thoek
-梲	thoek
-𠫓	thoek
-𡿮	thoek
-㥆	thoek
-䠈	thoek
-突	doek	1000
-揬	doek
-腯	doek
-鼵	doek
-葖	doek
-鶟	doek
-堗	doek
-𦩤	doek
-鈯	doek
-𦔅	doek
-𣔻	doek
-凸	doek
-𡿮	doek
-鍎	doek
-𩑦	uek
-膃	uek
-殟	uek	1000
-嗢	uek
-䯉	uek
-榲	uek
-搵	uek
-淴	uek
-馧	uek
-忽	huek	1000
-昒	huek
-㾁	huek
-匫	huek
-寣	huek	1000
-笏	huek
-䩐	huek
-㫚	huek
-𨑥	huek
-啒	huek
-𣓗	huek
-㦌	huek
-𦁕	huek
-𢑢	huek
-惚	huek
-䬍	huek
-𤶘	huek
-兀	nguek	1000
-扤	nguek	1000
-杌	nguek	1000
-屼	nguek	1000
-矹	nguek	1000
-䦍	nguek	1000
-鼿	nguek	1000
-𦨉	nguek	1000
-䑢	nguek	1000
-𠨜	nguek	1000
-㽾	nguek	1000
-𤴰	nguek	1000
-軏	nguek	1000
-𧈭	nguek	1000
-刖	nguek	1000
-𦬂	nguek	1000
-䪬	phek
-昢	phek
-哱	phek
-㛘	phek
-馞	phek
-𠀽	lek
-硉	lek
-𨁸	lek
-𥓎	lek
-㪐	lek
-窟	khuek	1000
-顝	khuek
-泏	khuek
-𩑔	khuek
-矻	khuek
-堀	khuek
-𧷎	khuek
-㧾	khuek
-圣	khuek
-㩿	khuek
-𡑣	khuek
-䯇	khuek
-𡼿	khuek
-𥌄	khuek
-胐	khuek	1000
-訥	noek	1000
-㕯	noek
-肭	noek
-抐	noek
-𣧍	noek
-窣	soek	1000
-𪌯	soek
-𪍛	soek
-㲞	soek
-𪖶	soek
-𪅄	soek
-#屑	soek
-猝	tshoek	1000
-#卒	tshoek
-𣨛	tshoek
-𢪃	tshoek
-𥾛	tshoek
-捽	zoek
-椊	zoek
-𪘧	zoek
-䚝	zoek
-崒	zoek
-𩩠	zoek
-麧	ghek
-𥝖	ghek
-齕	ghek
-紇	ghek
-淈	ghek
-搰	wek
-扢	wek
-𣝗	wek
-𦗣	wek
-𦖼	wek
-𢪏	wek
-鶻	wek	300
-尳	wek
-㨡	wek
-𡰅	wek
-#滑	wek
-卒	tsoek	1000
-倅	tsoek
-稡	tsoek
-曷	ghoeh
-褐	ghoeh	200
-毼	ghoeh
-鶡	ghoeh
-蝎	ghoeh
-餲	ghoeh
-䫘	ghoeh
-𩩲	ghoeh
-骱	ghoeh
-㮫	ghoeh
-鞨	ghoeh
-䫘	hoeh
-𠿒	hoeh
-喝	hoeh	1000
-猲	hoeh
-𦤦	hoeh
-㿣	hoeh
-暍	hoeh
-𩡔	hoeh
-怛	taeh
-𢛁	taeh
-妲	taeh
-呾	taeh
-炟	taeh
-䵣	taeh
-狚	taeh
-笪	taeh
-𦬹	taeh
-靼	taeh
-闥	thaeh
-㒓	thaeh
-撻	thaeh	1000
-躂	thaeh
-澾	thaeh
-獺	thaeh	1000
-䲚	thaeh
-𣥂	thaeh
-羍	thaeh
-𦍒	thaeh
-#達	thaeh
-#汏	thaeh
-噧	thaeh
-遏	oeh
-齃	oeh
-頞	oeh
-堨	oeh
-閼	oeh
-胺	oeh
-餲	oeh	1000
-#靄	oeh
-咹	oeh
-𠥜	oeh
-𢉥	oeh
-剌	laeh	1000
-揧	laeh
-辢	laeh
-䓶	laeh
-瘌	laeh	1000
-攋	laeh
-糲	laeh
-癩	laeh
-𢉨	laeh
-轢	laeh
-𢃴	laeh
-䶛	laeh
-㻝	laeh
-𥈙	laeh
-楋	laeh
-蝲	laeh
-渴	khoeh	1000
-㵣	khoeh
-𤸎	khoeh
-䳚	khoeh
-嵑	khoeh
-#磕	khoeh
-䯋	khoeh
-䅥	khoeh
-達	daeh	1000
-薘	daeh
-嶻	zaeh
-囋	zaeh
-囐	zaeh
-㩵	zaeh
-嶭	ngoeh	1000
-䡾	ngoeh	1000
-屵	ngoeh	1000
-枿	ngoeh	1000
-𣡌	ngoeh	1000
-櫱	ngoeh	1000
-𣎴	ngoeh	1000
-𠱥	ngoeh	1000
-㩵	ngoeh	1000
-𠲗	ngoeh	1000
-歺	ngoeh	1000
-頇	ngoeh	1000
-齾	ngoeh	1000
-葛	koeh	1000
-䈓	koeh
-獦	koeh
-割	koeh	1000
-𩢛	koeh
-匃	koeh
-輵	koeh
-𨞛	koeh
-𥢸	koeh
-㵧	koeh
-躠	saeh
-薩	saeh	1000
-摋	saeh
-𥻦	saeh
-𠱡	saeh
-攃	saeh
-䉈	saeh
-𦼧	saeh
-𨐖	saeh
-攃	tshaeh
-䌨	tshaeh
-礤	tshaeh
-捺	naeh	1000
-𤷈	naeh
-䖧	naeh
-䔾	yeh
-末	moeh	1000
-昩	moeh
-𩑷	moeh
-䀛	moeh
-䴲	moeh
-𨣱	moeh
-䬴	moeh
-秣	moeh
-𥬎	moeh
-靺	moeh
-韎	moeh
-𥄕	moeh
-粖	moeh
-𩱷	moeh
-𥽘	moeh
-䱅	moeh
-眜	moeh
-抹	moeh	1000
-妺	moeh
-𠇱	moeh
-𢗿	moeh
-𡊉	moeh
-瀎	moeh
-𩿣	moeh
-沫	moeh
-𦫕	moeh
-袜	moeh
-枂	nguoeh	1000
-柮	zoeh
-撥	poeh	1000
-癶	poeh
-袚	poeh
-茇	poeh
-鉢	poeh
-盋	poeh
-䳊	poeh
-鱍	poeh
-䢌	poeh
-𩯌	poeh
-襏	poeh
-帗	poeh
-㤄	poeh
-𦪑	poeh
-驋	poeh
-#筏	poeh
-䰖	tsoeh
-拶	tsoeh
-㳨	tsoeh
-𠛱	tsoeh
-𨀨	tsoeh
-㵶	tsoeh
-括	kuoeh	1000
-#活	kuoeh
-𣽅	kuoeh
-髺	kuoeh
-檜	kuoeh
-栝	kuoeh
-聒	kuoeh
-䒷	kuoeh
-𦸈	kuoeh
-鴰	kuoeh
-萿	kuoeh
-适	kuoeh
-銛	kuoeh
-佸	kuoeh
-頢	kuoeh
-#劊	kuoeh
-葀	kuoeh
-䯏	kuoeh
-懖	kuoeh
-𦗾	kuoeh
-筈	kuoeh
-闊	khuoeh	1000
-蛞	khuoeh
-筈	khuoeh
-适	khuoeh
-䟯	khuoeh
-𤫵	khuoeh
-活	woeh	1000
-𣽅	woeh
-䄆	woeh
-#越	woeh
-鬠	woeh
-佸	woeh
-秳	woeh
-姡	woeh
-奪	doeh	1000
-𡙜	doeh
-敓	doeh
-脫	doeh
-挩	doeh
-莌	doeh
-痥	doeh
-鮵	doeh
-豁	huoeh	1000
-𧯆	huoeh
-奯	huoeh	900
-濊	huoeh
-𤃴	huoeh
-泧	huoeh
-𣁳	huoeh
-眓	huoeh	900
-斡	uoeh
-焥	uoeh
-䩊	uoeh
-捾	uoeh	1000
-𣁳	uoeh
-嬒	uoeh
-䁊	uoeh
-睕	uoeh
-𥄗	uoeh
-繓	tsoeh	1000
-#撮	tsoeh
-攥	tsoeh
-鏺	phoeh
-𢯸	phoeh
-𨂩	phoeh
-㧊	phoeh
-䣪	phoeh
-𨡩	phoeh
-𣸍	phoeh
-𥄱	phoeh
-鱍	phoeh
-𧘟	phoeh
-𦫔	phoeh
-䍨	phoeh
-𠷑	phoeh
-侻	thoeh
-挩	thoeh
-脫	thoeh	1000
-莌	thoeh
-梲	thoeh
-捋	loeh
-𠜖	loeh
-蛶	loeh
-㸹	loeh
-㭩	loeh
-掇	toeh	1000
-剟	toeh
-鵽	toeh
-腏	toeh
-祋	toeh
-咄	toeh	1000
-裰	toeh
-敠	toeh
-撮	tshoeh
-襊	tshoeh
-跋	boeh
-䟛	boeh
-𧺡	boeh
-𧺺	boeh
-魃	boeh
-𢇷	boeh
-軷	boeh
-䣮	boeh
-馛	boeh
-炦	boeh
-颰	boeh
-癹	boeh
-妭	boeh
-犮	boeh
-䚨	boeh
-#拔	boeh
-胈	boeh
-鈸	boeh
-䳊	boeh
-䮂	boeh
-菝	boeh
-坺	boeh
-𩃶	boeh
-茇	boeh
-䯋	boeh
-黠	ghaeh
-𩪲	ghaeh
-䕸	ghaeh
-䦖	ghaeh
-札	tsaeh
-𣧖	tsaeh
-蚻	tsaeh
-紮	tsaeh	1000
-𩿤	tsaeh
-扎	tsaeh	1000
-拔	baeh	1000
-菝	baeh
-𥎱	baeh
-𤫶	khaeh
-擖	khaeh
-劼	khaeh
-鬜	khaeh
-𩮁	khaeh
-㓞	khaeh
-㓤	khaeh
-硈	khaeh
-𦸉	khaeh
-䂒	khaeh
-咭	khaeh
-𢼣	khaeh
-滑	waeh	1000
-猾	waeh	900
-䱻	waeh
-磆	waeh
-螖	waeh
-䴳	waeh
-𧽌	waeh
-鶻	waeh
-八	paeh	1000
-𩡩	paeh
-朳	paeh
-捌	paeh
-扒	paeh	1000
-㺴	paeh
-䤢	paeh
-哵	paeh
-玐	paeh
-釟	paeh
-窡	tsaeh
-𠿡	tsaeh
-娺	tsaeh
-鵽	tsaeh
-聉	tsaeh
-婠	uaeh
-𣁳	uaeh
-嗢	uaeh
-䯉	uaeh
-穵	uaeh
-嗗	uaeh
-豽	naeh
-貀	naeh
-㕯	naeh
-肭	naeh
-䶪	tshaeh
-䕓	tshaeh
-察	tshaeh	1000
-詧	tshaeh
-𣘤	tshaeh
-𥉻	tshaeh
-𩴳	tshaeh
-劀	kuaeh
-𠟽	kuaeh
-鱊	kuaeh
-戛	kaeh
-扴	kaeh
-圿	kaeh
-稭	kaeh
-鴶	kaeh
-#楔	kaeh
-秸	kaeh
-骱	kaeh
-鞂	kaeh
-砎	kaeh
-忦	kaeh
-嘎	kaeh
-𠜵	kaeh
-𪃈	kaeh
-袺	kaeh
-㮖	kaeh
-磍	kaeh
-#頡	kaeh
-軋	aeh
-圠	aeh
-揠	aeh
-嫼	aeh
-䝟	aeh
-猰	aeh
-穵	aeh
-𥈔	aeh
-䰲	aeh
-窫	aeh
-殺	saeh
-煞	saeh
-鎩	saeh
-𣻑	saeh
-帴	saeh
-蔱	saeh
-榝	saeh
-㑻	maeh
-䀣	maeh
-齂	maeh
-䯦	maeh
-𪒜	maeh
-睰	maeh
-礣	maeh
-傄	huaeh
-䀨	huaeh
-痆	naeh
-𤷈	naeh
-𧞍	naeh
-𦤙	nguaeh	1000
-聉	nguaeh	1000
-𦘍	nguaeh	1000
-䯇	khuaeh
-汃	phaeh
-𪗔	phaeh
-𥐙	phaeh
-𨋐	phaeh
-#茁	tsaeh
-鎋	ghaeh
-舝	ghaeh
+月	ngioeh4	2000
+刖	ngioeh4	1000
+跀	ngioeh4	1000
+𧿁	ngioeh4	1000
+軏	ngioeh4	1000
+抈	ngioeh4	1000
+扤	ngioeh4	1000
+枂	ngioeh4	1000
+鈅	ngioeh4	1000
+玥	ngioeh4	1000
+𦘹	ngioeh4	1000
+伐	vaeh4	1000
+筏	vaeh4	1000
+栰	vaeh4
+罰	vaeh4	1000
+閥	vaeh4	1000
+垡	vaeh4
+橃	vaeh4
+䑔	vaeh4
+瞂	vaeh4
+#拔	vaeh4
+茷	vaeh4
+藅	vaeh4
+坺	vaeh4
+䣹	vaeh4
+越	yoeh4	1000
+𨒋	yoeh4
+粵	yoeh4	1000
+戉	yoeh4
+鉞	yoeh4
+䋐	yoeh4
+樾	yoeh4
+蚏	yoeh4
+曰	yoeh4
+𥩡	yoeh4
+𡛟	yoeh4
+璏	yoeh4
+熭	yoeh4
+𣐋	yoeh4
+𧊎	yoeh4
+泧	yoeh4
+厥	kioeh4	1000
+氒	kioeh4
+蹶	kioeh4	1000
+𨇮	kioeh4
+𧽸	kioeh4
+𧼞	kioeh4
+瘚	kioeh4
+劂	kioeh4
+蕨	kioeh4
+蟨	kioeh4
+蟩	kioeh4
+橜	kioeh4
+𥕲	kioeh4
+𠢤	kioeh4
+欮	kioeh4
+撅	kioeh4	1000
+鱖	kioeh4	1000
+孒	kioeh4
+𠄌	kioeh4
+𡡕	ioeh4
+𩚴	ioeh4
+#噦	ioeh4
+黦	ioeh4
+𧤼	gioeh4
+鷢	gioeh4
+橜	gioeh4
+撅	gioeh4
+蹶	gioeh4
+掘	gioeh4	1000
+赶	gioeh4
+憠	gioeh4
+𨬐	gioeh4
+䞷	gioeh4
+𣖬	gioeh4
+𩪜	gioeh4
+亅	gioeh4
+闕	khioeh4
+㵐	khioeh4
+𦁐	khioeh4
+髮	faeh4	1000
+𩠖	faeh4
+𩑛	faeh4
+發	faeh4	1000
+颰	faeh4
+冹	faeh4
+韤	maeh4
+韈	maeh4
+襪	maeh4	1000
+𥄎	maeh4
+㒝	maeh4
+䬂	hioeh4
+䟠	hioeh4
+泧	hioeh4
+狘	hioeh4
+䎀	hioeh4
+㞽	hioeh4
+謁	ieh4
+閼	ieh4
+暍	ieh4
+𢉥	ieh4
+黦	ieh4
+歇	hieh4
+蠍	hieh4
+猲	hieh4
+𤢔	hieh4
+𦪬	hieh4
+訐	kieh4
+𧼨	kieh4
+羯	kieh4	1000
+#揭	kieh4
+𢶆	kieh4
+鍻	kieh4
+𢷒	gieh4
+竭	gieh4	1000
+碣	gieh4
+楬	gieh4
+㤄	faeh4
+钀	ngieh4	1000
+沒	mek4	1000
+歿	mek4	300
+𤣻	mek4
+𩑦	mek4
+𠬛	mek4
+莈	mek4
+𣅝	thoek4
+骨	kuek4	1000
+縎	kuek4
+鶻	kuek4	100
+#滑	kuek4
+䮩	kuek4
+啒	kuek4
+淈	kuek4
+#汨	kuek4
+愲	kuek4
+蓇	kuek4
+尳	kuek4
+㾶	kuek4
+榾	kuek4
+䓛	kuek4
+扢	kuek4
+㒴	kuek4
+勃	bek4	1000
+渤	bek4	200
+𩣡	bek4
+𩱚	bek4
+餑	bek4
+𡋯	bek4
+馞	bek4
+#悖	bek4
+䄶	bek4
+郣	bek4
+浡	bek4
+𣭷	bek4
+𢠜	bek4
+㪍	bek4
+誖	bek4
+㶿	bek4
+桲	bek4
+孛	bek4	1000
+艴	bek4
+挬	bek4
+脖	bek4	1000
+𦸦	bek4
+鵓	bek4
+咄	toek4
+柮	toek4
+𩢎	toek4
+𩨳	toek4
+#突	thoek4
+梲	thoek4
+𠫓	thoek4
+𡿮	thoek4
+㥆	thoek4
+䠈	thoek4
+突	doek4	1000
+揬	doek4
+腯	doek4
+鼵	doek4
+葖	doek4
+鶟	doek4
+堗	doek4
+𦩤	doek4
+鈯	doek4
+𦔅	doek4
+𣔻	doek4
+凸	doek4
+𡿮	doek4
+鍎	doek4
+𩑦	uek4
+膃	uek4
+殟	uek4	1000
+嗢	uek4
+䯉	uek4
+榲	uek4
+搵	uek4
+淴	uek4
+馧	uek4
+忽	huek4	1000
+昒	huek4
+㾁	huek4
+匫	huek4
+寣	huek4	1000
+笏	huek4
+䩐	huek4
+㫚	huek4
+𨑥	huek4
+啒	huek4
+𣓗	huek4
+㦌	huek4
+𦁕	huek4
+𢑢	huek4
+惚	huek4
+䬍	huek4
+𤶘	huek4
+兀	nguek4	1000
+扤	nguek4	1000
+杌	nguek4	1000
+屼	nguek4	1000
+矹	nguek4	1000
+䦍	nguek4	1000
+鼿	nguek4	1000
+𦨉	nguek4	1000
+䑢	nguek4	1000
+𠨜	nguek4	1000
+㽾	nguek4	1000
+𤴰	nguek4	1000
+軏	nguek4	1000
+𧈭	nguek4	1000
+刖	nguek4	1000
+𦬂	nguek4	1000
+䪬	phek4
+昢	phek4
+哱	phek4
+㛘	phek4
+馞	phek4
+𠀽	lek4
+硉	lek4
+𨁸	lek4
+𥓎	lek4
+㪐	lek4
+窟	khuek4	1000
+顝	khuek4
+泏	khuek4
+𩑔	khuek4
+矻	khuek4
+堀	khuek4
+𧷎	khuek4
+㧾	khuek4
+圣	khuek4
+㩿	khuek4
+𡑣	khuek4
+䯇	khuek4
+𡼿	khuek4
+𥌄	khuek4
+胐	khuek4	1000
+訥	noek4	1000
+㕯	noek4
+肭	noek4
+抐	noek4
+𣧍	noek4
+窣	soek4	1000
+𪌯	soek4
+𪍛	soek4
+㲞	soek4
+𪖶	soek4
+𪅄	soek4
+#屑	soek4
+猝	tshoek4	1000
+#卒	tshoek4
+𣨛	tshoek4
+𢪃	tshoek4
+𥾛	tshoek4
+捽	zoek4
+椊	zoek4
+𪘧	zoek4
+䚝	zoek4
+崒	zoek4
+𩩠	zoek4
+麧	ghek4
+𥝖	ghek4
+齕	ghek4
+紇	ghek4
+淈	ghek4
+搰	wek4
+扢	wek4
+𣝗	wek4
+𦗣	wek4
+𦖼	wek4
+𢪏	wek4
+鶻	wek4	300
+尳	wek4
+㨡	wek4
+𡰅	wek4
+#滑	wek4
+卒	tsoek4	1000
+倅	tsoek4
+稡	tsoek4
+曷	ghoeh4
+褐	ghoeh4	200
+毼	ghoeh4
+鶡	ghoeh4
+蝎	ghoeh4
+餲	ghoeh4
+䫘	ghoeh4
+𩩲	ghoeh4
+骱	ghoeh4
+㮫	ghoeh4
+鞨	ghoeh4
+䫘	hoeh4
+𠿒	hoeh4
+喝	hoeh4	1000
+猲	hoeh4
+𦤦	hoeh4
+㿣	hoeh4
+暍	hoeh4
+𩡔	hoeh4
+怛	taeh4
+𢛁	taeh4
+妲	taeh4
+呾	taeh4
+炟	taeh4
+䵣	taeh4
+狚	taeh4
+笪	taeh4
+𦬹	taeh4
+靼	taeh4
+闥	thaeh4
+㒓	thaeh4
+撻	thaeh4	1000
+躂	thaeh4
+澾	thaeh4
+獺	thaeh4	1000
+䲚	thaeh4
+𣥂	thaeh4
+羍	thaeh4
+𦍒	thaeh4
+#達	thaeh4
+#汏	thaeh4
+噧	thaeh4
+遏	oeh4
+齃	oeh4
+頞	oeh4
+堨	oeh4
+閼	oeh4
+胺	oeh4
+餲	oeh4	1000
+#靄	oeh4
+咹	oeh4
+𠥜	oeh4
+𢉥	oeh4
+剌	laeh4	1000
+揧	laeh4
+辢	laeh4
+䓶	laeh4
+瘌	laeh4	1000
+攋	laeh4
+糲	laeh4
+癩	laeh4
+𢉨	laeh4
+轢	laeh4
+𢃴	laeh4
+䶛	laeh4
+㻝	laeh4
+𥈙	laeh4
+楋	laeh4
+蝲	laeh4
+渴	khoeh4	1000
+㵣	khoeh4
+𤸎	khoeh4
+䳚	khoeh4
+嵑	khoeh4
+#磕	khoeh4
+䯋	khoeh4
+䅥	khoeh4
+達	daeh4	1000
+薘	daeh4
+嶻	zaeh4
+囋	zaeh4
+囐	zaeh4
+㩵	zaeh4
+嶭	ngoeh4	1000
+䡾	ngoeh4	1000
+屵	ngoeh4	1000
+枿	ngoeh4	1000
+𣡌	ngoeh4	1000
+櫱	ngoeh4	1000
+𣎴	ngoeh4	1000
+𠱥	ngoeh4	1000
+㩵	ngoeh4	1000
+𠲗	ngoeh4	1000
+歺	ngoeh4	1000
+頇	ngoeh4	1000
+齾	ngoeh4	1000
+葛	koeh4	1000
+䈓	koeh4
+獦	koeh4
+割	koeh4	1000
+𩢛	koeh4
+匃	koeh4
+輵	koeh4
+𨞛	koeh4
+𥢸	koeh4
+㵧	koeh4
+躠	saeh4
+薩	saeh4	1000
+摋	saeh4
+𥻦	saeh4
+𠱡	saeh4
+攃	saeh4
+䉈	saeh4
+𦼧	saeh4
+𨐖	saeh4
+攃	tshaeh4
+䌨	tshaeh4
+礤	tshaeh4
+捺	naeh4	1000
+𤷈	naeh4
+䖧	naeh4
+䔾	yeh4
+末	moeh4	1000
+昩	moeh4
+𩑷	moeh4
+䀛	moeh4
+䴲	moeh4
+𨣱	moeh4
+䬴	moeh4
+秣	moeh4
+𥬎	moeh4
+靺	moeh4
+韎	moeh4
+𥄕	moeh4
+粖	moeh4
+𩱷	moeh4
+𥽘	moeh4
+䱅	moeh4
+眜	moeh4
+抹	moeh4	1000
+妺	moeh4
+𠇱	moeh4
+𢗿	moeh4
+𡊉	moeh4
+瀎	moeh4
+𩿣	moeh4
+沫	moeh4
+𦫕	moeh4
+袜	moeh4
+枂	nguoeh4	1000
+柮	zoeh4
+撥	poeh4	1000
+癶	poeh4
+袚	poeh4
+茇	poeh4
+鉢	poeh4
+盋	poeh4
+䳊	poeh4
+鱍	poeh4
+䢌	poeh4
+𩯌	poeh4
+襏	poeh4
+帗	poeh4
+㤄	poeh4
+𦪑	poeh4
+驋	poeh4
+#筏	poeh4
+䰖	tsoeh4
+拶	tsoeh4
+㳨	tsoeh4
+𠛱	tsoeh4
+𨀨	tsoeh4
+㵶	tsoeh4
+括	kuoeh4	1000
+#活	kuoeh4
+𣽅	kuoeh4
+髺	kuoeh4
+檜	kuoeh4
+栝	kuoeh4
+聒	kuoeh4
+䒷	kuoeh4
+𦸈	kuoeh4
+鴰	kuoeh4
+萿	kuoeh4
+适	kuoeh4
+銛	kuoeh4
+佸	kuoeh4
+頢	kuoeh4
+#劊	kuoeh4
+葀	kuoeh4
+䯏	kuoeh4
+懖	kuoeh4
+𦗾	kuoeh4
+筈	kuoeh4
+闊	khuoeh4	1000
+蛞	khuoeh4
+筈	khuoeh4
+适	khuoeh4
+䟯	khuoeh4
+𤫵	khuoeh4
+活	woeh4	1000
+𣽅	woeh4
+䄆	woeh4
+#越	woeh4
+鬠	woeh4
+佸	woeh4
+秳	woeh4
+姡	woeh4
+奪	doeh4	1000
+𡙜	doeh4
+敓	doeh4
+脫	doeh4
+挩	doeh4
+莌	doeh4
+痥	doeh4
+鮵	doeh4
+豁	huoeh4	1000
+𧯆	huoeh4
+奯	huoeh4	900
+濊	huoeh4
+𤃴	huoeh4
+泧	huoeh4
+𣁳	huoeh4
+眓	huoeh4	900
+斡	uoeh4
+焥	uoeh4
+䩊	uoeh4
+捾	uoeh4	1000
+𣁳	uoeh4
+嬒	uoeh4
+䁊	uoeh4
+睕	uoeh4
+𥄗	uoeh4
+繓	tsoeh4	1000
+#撮	tsoeh4
+攥	tsoeh4
+鏺	phoeh4
+𢯸	phoeh4
+𨂩	phoeh4
+㧊	phoeh4
+䣪	phoeh4
+𨡩	phoeh4
+𣸍	phoeh4
+𥄱	phoeh4
+鱍	phoeh4
+𧘟	phoeh4
+𦫔	phoeh4
+䍨	phoeh4
+𠷑	phoeh4
+侻	thoeh4
+挩	thoeh4
+脫	thoeh4	1000
+莌	thoeh4
+梲	thoeh4
+捋	loeh4
+𠜖	loeh4
+蛶	loeh4
+㸹	loeh4
+㭩	loeh4
+掇	toeh4	1000
+剟	toeh4
+鵽	toeh4
+腏	toeh4
+祋	toeh4
+咄	toeh4	1000
+裰	toeh4
+敠	toeh4
+撮	tshoeh4
+襊	tshoeh4
+跋	boeh4
+䟛	boeh4
+𧺡	boeh4
+𧺺	boeh4
+魃	boeh4
+𢇷	boeh4
+軷	boeh4
+䣮	boeh4
+馛	boeh4
+炦	boeh4
+颰	boeh4
+癹	boeh4
+妭	boeh4
+犮	boeh4
+䚨	boeh4
+#拔	boeh4
+胈	boeh4
+鈸	boeh4
+䳊	boeh4
+䮂	boeh4
+菝	boeh4
+坺	boeh4
+𩃶	boeh4
+茇	boeh4
+䯋	boeh4
+黠	ghaeh4
+𩪲	ghaeh4
+䕸	ghaeh4
+䦖	ghaeh4
+札	tsaeh4
+𣧖	tsaeh4
+蚻	tsaeh4
+紮	tsaeh4	1000
+𩿤	tsaeh4
+扎	tsaeh4	1000
+拔	baeh4	1000
+菝	baeh4
+𥎱	baeh4
+𤫶	khaeh4
+擖	khaeh4
+劼	khaeh4
+鬜	khaeh4
+𩮁	khaeh4
+㓞	khaeh4
+㓤	khaeh4
+硈	khaeh4
+𦸉	khaeh4
+䂒	khaeh4
+咭	khaeh4
+𢼣	khaeh4
+滑	waeh4	1000
+猾	waeh4	900
+䱻	waeh4
+磆	waeh4
+螖	waeh4
+䴳	waeh4
+𧽌	waeh4
+鶻	waeh4
+八	paeh4	1000
+𩡩	paeh4
+朳	paeh4
+捌	paeh4
+扒	paeh4	1000
+㺴	paeh4
+䤢	paeh4
+哵	paeh4
+玐	paeh4
+釟	paeh4
+窡	tsaeh4
+𠿡	tsaeh4
+娺	tsaeh4
+鵽	tsaeh4
+聉	tsaeh4
+婠	uaeh4
+𣁳	uaeh4
+嗢	uaeh4
+䯉	uaeh4
+穵	uaeh4
+嗗	uaeh4
+豽	naeh4
+貀	naeh4
+㕯	naeh4
+肭	naeh4
+䶪	tshaeh4
+䕓	tshaeh4
+察	tshaeh4	1000
+詧	tshaeh4
+𣘤	tshaeh4
+𥉻	tshaeh4
+𩴳	tshaeh4
+劀	kuaeh4
+𠟽	kuaeh4
+鱊	kuaeh4
+戛	kaeh4
+扴	kaeh4
+圿	kaeh4
+稭	kaeh4
+鴶	kaeh4
+#楔	kaeh4
+秸	kaeh4
+骱	kaeh4
+鞂	kaeh4
+砎	kaeh4
+忦	kaeh4
+嘎	kaeh4
+𠜵	kaeh4
+𪃈	kaeh4
+袺	kaeh4
+㮖	kaeh4
+磍	kaeh4
+#頡	kaeh4
+軋	aeh4
+圠	aeh4
+揠	aeh4
+嫼	aeh4
+䝟	aeh4
+猰	aeh4
+穵	aeh4
+𥈔	aeh4
+䰲	aeh4
+窫	aeh4
+殺	saeh4
+煞	saeh4
+鎩	saeh4
+𣻑	saeh4
+帴	saeh4
+蔱	saeh4
+榝	saeh4
+㑻	maeh4
+䀣	maeh4
+齂	maeh4
+䯦	maeh4
+𪒜	maeh4
+睰	maeh4
+礣	maeh4
+傄	huaeh4
+䀨	huaeh4
+痆	naeh4
+𤷈	naeh4
+𧞍	naeh4
+𦤙	nguaeh4	1000
+聉	nguaeh4	1000
+𦘍	nguaeh4	1000
+䯇	khuaeh4
+汃	phaeh4
+𪗔	phaeh4
+𥐙	phaeh4
+𨋐	phaeh4
+#茁	tsaeh4
+鎋	ghaeh4
+舝	ghaeh4
 轄	ghaeh{直轄}	1000
-𪗾	ghaeh
-鶷	ghaeh
-砎	ghaeh
-𧕱	ghaeh
-𤪍	ghaeh
-𦵯	ghaeh
-𧷎	ghaeh
-縖	ghaeh
-𩝛	ghaeh
-𥰶	ghaeh
-𠢆	ghaeh
-𢮟	ghaeh
-𪆰	aeh
-䦪	aeh
-𡇼	aeh
-呾	aeh
-劜	aeh
-齾	ngaeh	1000
-聐	ngaeh	1000
-𩮝	ngaeh	1000
-𡿖	ngaeh	1000
-刹	tshaeh	600
-䓭	tshaeh
-𥴭	khaeh
-楬	khaeh
-磍	khaeh
-趏	khaeh
-瞎	haeh
-𪗾	haeh
-𩮂	haeh
-㔠	haeh
-#獺	tshaeh
-刮	kuaeh	1000
-鴰	kuaeh
-劀	kuaeh
-䄆	kuaeh
-趏	kuaeh
-頢	waeh
-𤁪	waeh
-𦧠	waeh
-敌	waeh
-#舌	waeh
-姡	waeh
-咶	waeh
-䫄	tshaeh
-𤁫	tshaeh
-鵽	tsaeh
-窡	tsaeh
-錣	tsaeh
-刷	saeh	1000
-刖	nguaeh	1000
-䎳	nguaeh	1000
-㱚	nguaeh	1000
-䚴	nguaeh	1000
-䵵	tshaeh
-㔍	tshaeh
-礣	maeh
-帓	maeh
-#帕	maeh
-㩢	maeh
-妠	naeh
-𤬷	naeh
-袦	naeh
-捌	paeh
-㭭	paeh
-𪈟	kaeh
-擖	kaeh
-𩮁	kaeh
-猰	kaeh
-𨰉	zaeh
-耫	zaeh
-㳐	zaeh
-哳	tsaeh
-𢧖	tsaeh
-𧶇	tsaeh
-眣	tsaeh
-𩭿	nieh
-屑	siaeh	1000
-楔	siaeh	1000
-揳	siaeh
-𨆳	siaeh
-榍	siaeh
-糏	siaeh
-僁	siaeh
-偰	siaeh
-㴽	siaeh
-𦵱	siaeh
-𦞚	siaeh
-㨝	siaeh
+𪗾	ghaeh4
+鶷	ghaeh4
+砎	ghaeh4
+𧕱	ghaeh4
+𤪍	ghaeh4
+𦵯	ghaeh4
+𧷎	ghaeh4
+縖	ghaeh4
+𩝛	ghaeh4
+𥰶	ghaeh4
+𠢆	ghaeh4
+𢮟	ghaeh4
+𪆰	aeh4
+䦪	aeh4
+𡇼	aeh4
+呾	aeh4
+劜	aeh4
+齾	ngaeh4	1000
+聐	ngaeh4	1000
+𩮝	ngaeh4	1000
+𡿖	ngaeh4	1000
+刹	tshaeh4	600
+䓭	tshaeh4
+𥴭	khaeh4
+楬	khaeh4
+磍	khaeh4
+趏	khaeh4
+瞎	haeh4
+𪗾	haeh4
+𩮂	haeh4
+㔠	haeh4
+#獺	tshaeh4
+刮	kuaeh4	1000
+鴰	kuaeh4
+劀	kuaeh4
+䄆	kuaeh4
+趏	kuaeh4
+頢	waeh4
+𤁪	waeh4
+𦧠	waeh4
+敌	waeh4
+#舌	waeh4
+姡	waeh4
+咶	waeh4
+䫄	tshaeh4
+𤁫	tshaeh4
+鵽	tsaeh4
+窡	tsaeh4
+錣	tsaeh4
+刷	saeh4	1000
+刖	nguaeh4	1000
+䎳	nguaeh4	1000
+㱚	nguaeh4	1000
+䚴	nguaeh4	1000
+䵵	tshaeh4
+㔍	tshaeh4
+礣	maeh4
+帓	maeh4
+#帕	maeh4
+㩢	maeh4
+妠	naeh4
+𤬷	naeh4
+袦	naeh4
+捌	paeh4
+㭭	paeh4
+𪈟	kaeh4
+擖	kaeh4
+𩮁	kaeh4
+猰	kaeh4
+𨰉	zaeh4
+耫	zaeh4
+㳐	zaeh4
+哳	tsaeh4
+𢧖	tsaeh4
+𧶇	tsaeh4
+眣	tsaeh4
+𩭿	nieh4
+屑	siaeh4	1000
+楔	siaeh4	1000
+揳	siaeh4
+𨆳	siaeh4
+榍	siaeh4
+糏	siaeh4
+僁	siaeh4
+偰	siaeh4
+㴽	siaeh4
+𦵱	siaeh4
+𦞚	siaeh4
+㨝	siaeh4
 切	tshiaeh{割也刻也}	1000
-㗫	tshiaeh
-𪙌	tshiaeh
-竊	tshiaeh
-柣	tshiaeh
-沏	tshiaeh	800
-䟙	tshiaeh
-詧	tshiaeh
-結	kiaeh	1000
-絜	kiaeh
-潔	kiaeh	1000
-䥛	kiaeh	400
-鍥	kiaeh	400
-桔	kiaeh
-𣚃	kiaeh
-𧾯	kiaeh
-𪃈	kiaeh
-袺	kiaeh
-拮	kiaeh
-狤	kiaeh
-魝	kiaeh
-𡔢	kiaeh
-𧍩	kiaeh
-節	tsiaeh	1000
-𢎛	tsiaeh
-癤	tsiaeh	300
-蝍	tsiaeh
-楶	tsiaeh
-㵶	tsiaeh
-㸅	tsiaeh
-𡴺	tsiaeh
-䰏	tsiaeh
-䲙	tsiaeh
-幯	tsiaeh
-𠬝	tsiaeh
-𧞛	tsiaeh
-血	hioeh	1000
-𥅧	hioeh
-䆷	hioeh
-䆝	hioeh
-䦑	hioeh
-泬	hioeh
-疦	hioeh
-瞲	hioeh
-#決	hioeh
-䛎	hioeh
-䒸	hioeh
-坹	hioeh
-闋	khioeh
-湀	khioeh
-缺	khioeh
-𨴒	khioeh
-玦	kioeh
-潏	kioeh
-䀗	kioeh
-譎	kioeh
-訣	kioeh	1000
-𧤾	kioeh
-觼	kioeh
-鐍	kioeh
-駃	kioeh
-𦯊	kioeh
-芵	kioeh
-赽	kioeh
-鴂	kioeh
-鈌	kioeh
-𣬎	kioeh
-決	kioeh	1000
-觖	kioeh
-騤	kioeh
-㭈	kioeh
-疦	kioeh
-蚗	kioeh
-趹	kioeh
-憰	kioeh
-𧝃	kioeh
-䏐	kioeh
-抉	kioeh
-穴	yoeh	1000
-坹	yoeh
-䋉	yoeh
-袕	yoeh
-抉	ioeh
-䆕	ioeh
-妜	ioeh
-焆	ioeh
-𥈾	ioeh
-䆢	ioeh
-姪	diaeh
-眣	diaeh
-昳	diaeh
-胅	diaeh
-凸	diaeh
-垤	diaeh
-耋	diaeh
-迭	diaeh	1000
-跌	diaeh	1000
-絰	diaeh
-驖	diaeh
-嵽	diaeh
-#軼	diaeh
-䭿	diaeh
-𨳺	diaeh
-瓞	diaeh
-咥	diaeh	1000
-墆	diaeh
-戜	diaeh
-苵	diaeh
-镻	diaeh
-䳀	diaeh
-荎	diaeh
-𪗻	diaeh
-𢲼	diaeh
-恎	diaeh
-詄	diaeh
-摕	diaeh
-𪀒	diaeh
-𠽧	diaeh
-𡼄	diaeh
-泆	diaeh
-𥑇	diaeh
-趃	diaeh
-㦅	diaeh
-鐵	thiaeh	1000
-銕	thiaeh
-僣	thiaeh
-餮	thiaeh
-飻	thiaeh
-蛈	thiaeh
-𢶋	thiaeh
-驖	thiaeh
-纈	yaeh
-䦖	yaeh
-擷	yaeh	700
-𢴲	yaeh
-頡	yaeh
-頁	yaeh	1000
-齕	yaeh
-紇	yaeh
-襭	yaeh
-絜	yaeh
-𥊯	yaeh
-𧀺	yaeh
-𪕯	yaeh
-翓	yaeh
-䐼	yaeh
-㹂	yaeh
-奊	yaeh
-籺	yaeh
-𨵪	yaeh
-𥢹	yaeh
-覈	yaeh
-涅	niaeh	1000
-捏	niaeh	1000
-𦯖	niaeh
-㘿	niaeh
-圼	niaeh
-篞	niaeh
-苶	niaeh
-𥔄	niaeh
-𤶚	niaeh
-㖏	niaeh
-𦛠	niaeh
-菍	niaeh
-截	ziaeh	1000
-䟌	ziaeh
-𡴺	ziaeh
-嶻	ziaeh
-蠞	ziaeh
-䕙	ziaeh
-𩟙	ziaeh
-齧	ngiaeh	1000
-#霓	ngiaeh	1000
-蜺	ngiaeh	1000
-嵲	ngiaeh	1000
-槷	ngiaeh	1000
-臬	ngiaeh	1000
-嶭	ngiaeh	1000
-臲	ngiaeh	1000
-陧	ngiaeh	1000
-䘽	ngiaeh	1000
-𡴎	ngiaeh	1000
-闑	ngiaeh	1000
-𡿖	ngiaeh	1000
-蔑	miaeh	1000
-懱	miaeh
-𧂝	miaeh
-㩢	miaeh
-蠛	miaeh
-篾	miaeh	1000
-幭	miaeh
-鱴	miaeh
-𥾝	miaeh
-衊	miaeh
-䩏	miaeh
-㒝	miaeh
-𥉓	miaeh
-𤊾	miaeh
-覕	miaeh
-𪇴	miaeh
-𥣫	miaeh
-鴓	miaeh
-瀎	miaeh
-𥸴	miaeh
-𥌨	miaeh
-粖	miaeh
-𩱷	miaeh
-㢼	piaeh
-䋢	piaeh
-#閉	piaeh
-𩋇	piaeh
-𡘴	piaeh
-䌘	piaeh
-㭭	piaeh
-䘷	piaeh
-㔡	piaeh
-噎	iaeh	1000
-䊦	iaeh
-㝣	iaeh
-蠮	iaeh
-𤝱	iaeh
+㗫	tshiaeh4
+𪙌	tshiaeh4
+竊	tshiaeh4
+柣	tshiaeh4
+沏	tshiaeh4	800
+䟙	tshiaeh4
+詧	tshiaeh4
+結	kiaeh4	1000
+絜	kiaeh4
+潔	kiaeh4	1000
+䥛	kiaeh4	400
+鍥	kiaeh4	400
+桔	kiaeh4
+𣚃	kiaeh4
+𧾯	kiaeh4
+𪃈	kiaeh4
+袺	kiaeh4
+拮	kiaeh4
+狤	kiaeh4
+魝	kiaeh4
+𡔢	kiaeh4
+𧍩	kiaeh4
+節	tsiaeh4	1000
+𢎛	tsiaeh4
+癤	tsiaeh4	300
+蝍	tsiaeh4
+楶	tsiaeh4
+㵶	tsiaeh4
+㸅	tsiaeh4
+𡴺	tsiaeh4
+䰏	tsiaeh4
+䲙	tsiaeh4
+幯	tsiaeh4
+𠬝	tsiaeh4
+𧞛	tsiaeh4
+血	hioeh4	1000
+𥅧	hioeh4
+䆷	hioeh4
+䆝	hioeh4
+䦑	hioeh4
+泬	hioeh4
+疦	hioeh4
+瞲	hioeh4
+#決	hioeh4
+䛎	hioeh4
+䒸	hioeh4
+坹	hioeh4
+闋	khioeh4
+湀	khioeh4
+缺	khioeh4
+𨴒	khioeh4
+玦	kioeh4
+潏	kioeh4
+䀗	kioeh4
+譎	kioeh4
+訣	kioeh4	1000
+𧤾	kioeh4
+觼	kioeh4
+鐍	kioeh4
+駃	kioeh4
+𦯊	kioeh4
+芵	kioeh4
+赽	kioeh4
+鴂	kioeh4
+鈌	kioeh4
+𣬎	kioeh4
+決	kioeh4	1000
+觖	kioeh4
+騤	kioeh4
+㭈	kioeh4
+疦	kioeh4
+蚗	kioeh4
+趹	kioeh4
+憰	kioeh4
+𧝃	kioeh4
+䏐	kioeh4
+抉	kioeh4
+穴	yoeh4	1000
+坹	yoeh4
+䋉	yoeh4
+袕	yoeh4
+抉	ioeh4
+䆕	ioeh4
+妜	ioeh4
+焆	ioeh4
+𥈾	ioeh4
+䆢	ioeh4
+姪	diaeh4
+眣	diaeh4
+昳	diaeh4
+胅	diaeh4
+凸	diaeh4
+垤	diaeh4
+耋	diaeh4
+迭	diaeh4	1000
+跌	diaeh4	1000
+絰	diaeh4
+驖	diaeh4
+嵽	diaeh4
+#軼	diaeh4
+䭿	diaeh4
+𨳺	diaeh4
+瓞	diaeh4
+咥	diaeh4	1000
+墆	diaeh4
+戜	diaeh4
+苵	diaeh4
+镻	diaeh4
+䳀	diaeh4
+荎	diaeh4
+𪗻	diaeh4
+𢲼	diaeh4
+恎	diaeh4
+詄	diaeh4
+摕	diaeh4
+𪀒	diaeh4
+𠽧	diaeh4
+𡼄	diaeh4
+泆	diaeh4
+𥑇	diaeh4
+趃	diaeh4
+㦅	diaeh4
+鐵	thiaeh4	1000
+銕	thiaeh4
+僣	thiaeh4
+餮	thiaeh4
+飻	thiaeh4
+蛈	thiaeh4
+𢶋	thiaeh4
+驖	thiaeh4
+纈	yaeh4
+䦖	yaeh4
+擷	yaeh4	700
+𢴲	yaeh4
+頡	yaeh4
+頁	yaeh4	1000
+齕	yaeh4
+紇	yaeh4
+襭	yaeh4
+絜	yaeh4
+𥊯	yaeh4
+𧀺	yaeh4
+𪕯	yaeh4
+翓	yaeh4
+䐼	yaeh4
+㹂	yaeh4
+奊	yaeh4
+籺	yaeh4
+𨵪	yaeh4
+𥢹	yaeh4
+覈	yaeh4
+涅	niaeh4	1000
+捏	niaeh4	1000
+𦯖	niaeh4
+㘿	niaeh4
+圼	niaeh4
+篞	niaeh4
+苶	niaeh4
+𥔄	niaeh4
+𤶚	niaeh4
+㖏	niaeh4
+𦛠	niaeh4
+菍	niaeh4
+截	ziaeh4	1000
+䟌	ziaeh4
+𡴺	ziaeh4
+嶻	ziaeh4
+蠞	ziaeh4
+䕙	ziaeh4
+𩟙	ziaeh4
+齧	ngiaeh4	1000
+#霓	ngiaeh4	1000
+蜺	ngiaeh4	1000
+嵲	ngiaeh4	1000
+槷	ngiaeh4	1000
+臬	ngiaeh4	1000
+嶭	ngiaeh4	1000
+臲	ngiaeh4	1000
+陧	ngiaeh4	1000
+䘽	ngiaeh4	1000
+𡴎	ngiaeh4	1000
+闑	ngiaeh4	1000
+𡿖	ngiaeh4	1000
+蔑	miaeh4	1000
+懱	miaeh4
+𧂝	miaeh4
+㩢	miaeh4
+蠛	miaeh4
+篾	miaeh4	1000
+幭	miaeh4
+鱴	miaeh4
+𥾝	miaeh4
+衊	miaeh4
+䩏	miaeh4
+㒝	miaeh4
+𥉓	miaeh4
+𤊾	miaeh4
+覕	miaeh4
+𪇴	miaeh4
+𥣫	miaeh4
+鴓	miaeh4
+瀎	miaeh4
+𥸴	miaeh4
+𥌨	miaeh4
+粖	miaeh4
+𩱷	miaeh4
+㢼	piaeh4
+䋢	piaeh4
+#閉	piaeh4
+𩋇	piaeh4
+𡘴	piaeh4
+䌘	piaeh4
+㭭	piaeh4
+䘷	piaeh4
+㔡	piaeh4
+噎	iaeh4	1000
+䊦	iaeh4
+㝣	iaeh4
+蠮	iaeh4
+𤝱	iaeh4
 咽	iaeh{哽咽}	800
-猰	khiaeh
-䫔	khiaeh
-挈	khiaeh
-㼤	khiaeh
-𡔢	khiaeh
+猰	khiaeh4
+䫔	khiaeh4
+挈	khiaeh4
+㼤	khiaeh4
+𡔢	khiaeh4
 契	khiaeh{契闊}
-栔	khiaeh
-鍥	khiaeh
-蛪	khiaeh
-㚛	hiaeh
-䩤	hiaeh
-擷	hiaeh
-𢴲	hiaeh
-褉	hiaeh
-䙽	hiaeh
-撆	phiaeh
-丿	phiaeh
-𢠳	phiaeh
-瞥	phiaeh	1000
-䭱	phiaeh
-䋢	phiaeh
-嫳	phiaeh
-䫾	phiaeh
-鐅	phiaeh
-暼	phiaeh
-蹩	biaeh
-𢱧	biaeh
-𩓝	biaeh
-癟	biaeh	1%
-䭱	biaeh
-咇	biaeh
-苾	biaeh
-馝	biaeh
-䏟	biaeh
-飶	biaeh
-蛂	biaeh
-柲	biaeh
-𢛎	biaeh
-襒	biaeh
-#窒	tiaeh
-𥉺	tiaeh
-#蛭	tiaeh
-㗧	tiaeh
-咥	tiaeh	1000
-𨴗	tiaeh
-𡇓	tiaeh
-𥸸	liaeh
-戾	liaeh	1000
-捩	liaeh	1000
-綟	liaeh
-唳	liaeh
-盭	liaeh
-夨	liaeh
-薛	sieh	1000
-𨫔	sieh
-紲	sieh
-緤	sieh
-褻	sieh
-辥	sieh
-泄	sieh	1000
-渫	sieh
-禼	sieh
-𥝁	sieh
-媟	sieh
-齛	sieh
-䊝	sieh
-𣽒	sieh
-暬	sieh
-絬	sieh
-㡜	sieh
-疶	sieh
-㔎	sieh
-列	lieh	1000
-𠛱	lieh
-迾	lieh
-蛚	lieh
-鮤	lieh
-烈	lieh	1000
-洌	lieh
-冽	lieh	1000
-裂	lieh	1000
-茢	lieh
-颲	lieh
-鴷	lieh
-栵	lieh
-㤠	lieh
-挒	lieh
-𩢾	lieh
-𡊻	lieh
-𡿪	lieh
-姴	lieh
-䅀	lieh
-哲	cieh	1000
-悊	cieh
-喆	cieh
-嚞	cieh
-蜇	cieh
-傑	gieh	1000
-桀	gieh	700
-竭	gieh	1000
-碣	gieh
-楬	gieh
-榤	gieh
-揭	gieh	1000
-#渴	gieh
-嵥	gieh
-滐	gieh
-櫭	gieh
-偈	gieh
-杰	gieh	1000
-搩	gieh
-熱	nieh
-苶	nieh
-晢	cieh
-晣	cieh
-浙	cieh	1000
+栔	khiaeh4
+鍥	khiaeh4
+蛪	khiaeh4
+㚛	hiaeh4
+䩤	hiaeh4
+擷	hiaeh4
+𢴲	hiaeh4
+褉	hiaeh4
+䙽	hiaeh4
+撆	phiaeh4
+丿	phiaeh4
+𢠳	phiaeh4
+瞥	phiaeh4	1000
+䭱	phiaeh4
+䋢	phiaeh4
+嫳	phiaeh4
+䫾	phiaeh4
+鐅	phiaeh4
+暼	phiaeh4
+蹩	biaeh4
+𢱧	biaeh4
+𩓝	biaeh4
+癟	biaeh4	1%
+䭱	biaeh4
+咇	biaeh4
+苾	biaeh4
+馝	biaeh4
+䏟	biaeh4
+飶	biaeh4
+蛂	biaeh4
+柲	biaeh4
+𢛎	biaeh4
+襒	biaeh4
+#窒	tiaeh4
+𥉺	tiaeh4
+#蛭	tiaeh4
+㗧	tiaeh4
+咥	tiaeh4	1000
+𨴗	tiaeh4
+𡇓	tiaeh4
+𥸸	liaeh4
+戾	liaeh4	1000
+捩	liaeh4	1000
+綟	liaeh4
+唳	liaeh4
+盭	liaeh4
+夨	liaeh4
+薛	sieh4	1000
+𨫔	sieh4
+紲	sieh4
+緤	sieh4
+褻	sieh4
+辥	sieh4
+泄	sieh4	1000
+渫	sieh4
+禼	sieh4
+𥝁	sieh4
+媟	sieh4
+齛	sieh4
+䊝	sieh4
+𣽒	sieh4
+暬	sieh4
+絬	sieh4
+㡜	sieh4
+疶	sieh4
+㔎	sieh4
+列	lieh4	1000
+𠛱	lieh4
+迾	lieh4
+蛚	lieh4
+鮤	lieh4
+烈	lieh4	1000
+洌	lieh4
+冽	lieh4	1000
+裂	lieh4	1000
+茢	lieh4
+颲	lieh4
+鴷	lieh4
+栵	lieh4
+㤠	lieh4
+挒	lieh4
+𩢾	lieh4
+𡊻	lieh4
+𡿪	lieh4
+姴	lieh4
+䅀	lieh4
+哲	cieh4	1000
+悊	cieh4
+喆	cieh4
+嚞	cieh4
+蜇	cieh4
+傑	gieh4	1000
+桀	gieh4	700
+竭	gieh4	1000
+碣	gieh4
+楬	gieh4
+榤	gieh4
+揭	gieh4	1000
+#渴	gieh4
+嵥	gieh4
+滐	gieh4
+櫭	gieh4
+偈	gieh4
+杰	gieh4	1000
+搩	gieh4
+熱	nieh4
+苶	nieh4
+晢	cieh4
+晣	cieh4
+浙	cieh4	1000
 折	cieh{折扣，摺疊}	1000
-#靼	cieh
-𩍕	cieh
-䩢	cieh
-䏳	cieh
-䀸	cieh
-舌	zhieh	1000
-揲	zhieh
-蛥	zhieh
-鞨	zhieh
+#靼	cieh4
+𩍕	cieh4
+䩢	cieh4
+䏳	cieh4
+䀸	cieh4
+舌	zhieh4	1000
+揲	zhieh4
+蛥	zhieh4
+鞨	zhieh4
 折	zhieh{折本}	1000
-孼	ngieh	1000
-糱	ngieh	1000
-讞	ngieh	1000
-𤅊	ngieh	1000
-蠥	ngieh	1000
-㜸	ngieh	1000
-闑	ngieh	1000
-𡴎	ngieh	1000
-钀	ngieh	1000
-櫱	ngieh	1000
-䶬	ngieh	1000
-䡾	ngieh	1000
-滅	mieh	1000
-搣	mieh	1000
-朅	khieh
-#揭	khieh
-藒	khieh
-愒	khieh
-𡐤	khieh
-鷩	pieh
-鼈	pieh
-虌	pieh
-鄨	pieh
-𡐞	pieh
-憋	pieh	1000
-䳤	pieh
-絕	zioeh	1000
-蕝	tsioeh
-㔢	tsioeh
-𨼎	tsioeh
-雪	sioeh	1000
-䨮	sioeh
-㡜	sioeh
-㨹	sioeh
-𤿫	chioeh
-悅	yoeh	1000
-#說	yoeh	2%
-閱	yoeh	1000
-#蛻	yoeh
-娧	yoeh
-𧀲	yoeh
-䓲	yoeh
-缺	khioeh	1000
-蒛	khioeh
-噦	ioeh	1000
-爇	nioeh
-焫	nioeh
-蜹	nioeh
-㨎	nioeh
-㕯	nioeh
+孼	ngieh4	1000
+糱	ngieh4	1000
+讞	ngieh4	1000
+𤅊	ngieh4	1000
+蠥	ngieh4	1000
+㜸	ngieh4	1000
+闑	ngieh4	1000
+𡴎	ngieh4	1000
+钀	ngieh4	1000
+櫱	ngieh4	1000
+䶬	ngieh4	1000
+䡾	ngieh4	1000
+滅	mieh4	1000
+搣	mieh4	1000
+朅	khieh4
+#揭	khieh4
+藒	khieh4
+愒	khieh4
+𡐤	khieh4
+鷩	pieh4
+鼈	pieh4
+虌	pieh4
+鄨	pieh4
+𡐞	pieh4
+憋	pieh4	1000
+䳤	pieh4
+絕	zioeh4	1000
+蕝	tsioeh4
+㔢	tsioeh4
+𨼎	tsioeh4
+雪	sioeh4	1000
+䨮	sioeh4
+㡜	sioeh4
+㨹	sioeh4
+𤿫	chioeh4
+悅	yoeh4	1000
+#說	yoeh4	2%
+閱	yoeh4	1000
+#蛻	yoeh4
+娧	yoeh4
+𧀲	yoeh4
+䓲	yoeh4
+缺	khioeh4	1000
+蒛	khioeh4
+噦	ioeh4	1000
+爇	nioeh4
+焫	nioeh4
+蜹	nioeh4
+㨎	nioeh4
+㕯	nioeh4
 說	shioeh{小說}	1000
-拙	cioeh	1000
-炪	cioeh
-䂐	cioeh
-梲	cioeh
-蝃	cioeh
-#準	cioeh
-䫎	cioeh
-𠭴	cioeh
-䪼	cioeh
-𨡸	cioeh
-䖦	cioeh
-歠	chioeh
-啜	chioeh	1000
-輟	cioeh	1000
-畷	cioeh
-惙	cioeh
-餟	cioeh
-罬	cioeh
-剟	cioeh
-醊	cioeh
-#啜	cioeh
-䟾	cioeh
-#綴	cioeh
-掇	cioeh	1000
-腏	cioeh
-𩋁	cioeh
-叕	cioeh
-𧖀	cioeh
-劣	lioeh	1000
-𢚃	lioeh
-埒	lioeh
-䟹	lioeh
-鋝	lioeh
-脟	lioeh
-㸹	lioeh
-蛶	lioeh
-㲕	lioeh
-浖	lioeh
-哷	lioeh
-㭩	lioeh
-𦓤	lioeh
-瞥	phieh
-潎	phieh
-#憋	phieh
-#癟	phieh
-別	bieh	1000
-𡷘	bieh
-轍	jieh	1000
-徹	jieh	1000
-撤	jieh	1000
-澈	jieh	1000
-㯙	jieh
-䇷	pieh
-𧧸	pieh
-莂	pieh
-#扒	pieh
-別	pieh	300
-㕞	soeh
-刷	soeh
-𠴪	soeh
-𠻜	soeh
-孑	kieh
-訐	kieh
-𨥂	kieh
-趌	kieh
-䅥	kieh
-揭	kieh
-設	shieh	1000
-蔎	shieh
-吶	nioeh	1000
-𥄎	hioeh
-𩖶	hioeh
-𣧡	hioeh
-烕	hioeh
-𦐋	hioeh
-吷	hioeh
-妜	ioeh
-𧱝	kioeh
-𧣸	kioeh
-䞵	kioeh
-罬	kioeh
-#茁	tsoeh
-䵵	tsoeh
-膬	tshioeh
-絟	tshioeh
-𥕹	tshioeh
-敠	tshioeh
-𧕾	tsieh
-䘁	tsieh
-𪇲	tsieh
-尐	tsieh
-𢪍	tsieh
-𣧖	tsieh
-䰏	tsieh
-𠯙	tsieh
-榝	saeh
-焆	ieh
-𠱝	ieh
-屮	chieh
-撤	chieh	1000
-硩	chieh
-徹	chieh	1000
-䚢	chieh
-聅	chieh
-䒆	chieh
-娎	hieh
-焎	hieh
-#啜	zhioeh
-㔍	tshoeh
-㿱	zioeh
-𧋍	zioeh
-#掣	chieh
-瘛	chieh
-抴	yeh
-𨵊	zaeh
-藥	yak	1000
-躍	yak	1000
-礿	yak
-禴	yak
-蘥	yak
-鑰	yak	1000
-𩱲	yak
-瀹	yak
-𤅢	yak
-𤄶	yak
-爚	yak
-櫟	yak
-龠	yak
-䋤	yak
-𠩃	yak
-敫	yak
-籥	yak
-𢅹	yak
-𥌺	yak
-𧕋	yak
-纅	yak
-鸙	yak
-㜰	yak
-𤒀	yak
-䟑	yak
-㿑	yak
-𨷲	yak
-𧢢	yak
-䠯	yak
-𨈋	yak
-䖃	yak
-略	liak	1000
-䌎	liak
-擽	liak
-掠	liak	1000
-㗉	liak
-䂮	liak
-𧎾	liak
-䀩	liak
-䛚	liak
-腳	kiak	1000
-脚	kiak	1000
-蹻	kiak
-#卻	kiak
-屩	kiak
-灼	ciak	1000
-斫	ciak	1000
-彴	ciak
-㣿	ciak
-#勺	ciak
-酌	ciak	1000
-繳	ciak	1%
-焯	ciak	100
-䅵	ciak
-妁	ciak
-謶	ciak
-𥯩	ciak
-犳	ciak
-䶂	ciak
-𧘑	ciak
-禚	ciak
-爍	shiak	1000
-鑠	shiak
-獡	shiak
-㜰	shiak
-爚	shiak
-䁻	shiak
-䟏	shiak
+拙	cioeh4	1000
+炪	cioeh4
+䂐	cioeh4
+梲	cioeh4
+蝃	cioeh4
+#準	cioeh4
+䫎	cioeh4
+𠭴	cioeh4
+䪼	cioeh4
+𨡸	cioeh4
+䖦	cioeh4
+歠	chioeh4
+啜	chioeh4	1000
+輟	cioeh4	1000
+畷	cioeh4
+惙	cioeh4
+餟	cioeh4
+罬	cioeh4
+剟	cioeh4
+醊	cioeh4
+#啜	cioeh4
+䟾	cioeh4
+#綴	cioeh4
+掇	cioeh4	1000
+腏	cioeh4
+𩋁	cioeh4
+叕	cioeh4
+𧖀	cioeh4
+劣	lioeh4	1000
+𢚃	lioeh4
+埒	lioeh4
+䟹	lioeh4
+鋝	lioeh4
+脟	lioeh4
+㸹	lioeh4
+蛶	lioeh4
+㲕	lioeh4
+浖	lioeh4
+哷	lioeh4
+㭩	lioeh4
+𦓤	lioeh4
+瞥	phieh4
+潎	phieh4
+#憋	phieh4
+#癟	phieh4
+別	bieh4	1000
+𡷘	bieh4
+轍	jieh4	1000
+徹	jieh4	1000
+撤	jieh4	1000
+澈	jieh4	1000
+㯙	jieh4
+䇷	pieh4
+𧧸	pieh4
+莂	pieh4
+#扒	pieh4
+別	pieh4	300
+㕞	soeh4
+刷	soeh4
+𠴪	soeh4
+𠻜	soeh4
+孑	kieh4
+訐	kieh4
+𨥂	kieh4
+趌	kieh4
+䅥	kieh4
+揭	kieh4
+設	shieh4	1000
+蔎	shieh4
+吶	nioeh4	1000
+𥄎	hioeh4
+𩖶	hioeh4
+𣧡	hioeh4
+烕	hioeh4
+𦐋	hioeh4
+吷	hioeh4
+妜	ioeh4
+𧱝	kioeh4
+𧣸	kioeh4
+䞵	kioeh4
+罬	kioeh4
+#茁	tsoeh4
+䵵	tsoeh4
+膬	tshioeh4
+絟	tshioeh4
+𥕹	tshioeh4
+敠	tshioeh4
+𧕾	tsieh4
+䘁	tsieh4
+𪇲	tsieh4
+尐	tsieh4
+𢪍	tsieh4
+𣧖	tsieh4
+䰏	tsieh4
+𠯙	tsieh4
+榝	saeh4
+焆	ieh4
+𠱝	ieh4
+屮	chieh4
+撤	chieh4	1000
+硩	chieh4
+徹	chieh4	1000
+䚢	chieh4
+聅	chieh4
+䒆	chieh4
+娎	hieh4
+焎	hieh4
+#啜	zhioeh4
+㔍	tshoeh4
+㿱	zioeh4
+𧋍	zioeh4
+#掣	chieh4
+瘛	chieh4
+抴	yeh4
+𨵊	zaeh4
+藥	yak4	1000
+躍	yak4	1000
+礿	yak4
+禴	yak4
+蘥	yak4
+鑰	yak4	1000
+𩱲	yak4
+瀹	yak4
+𤅢	yak4
+𤄶	yak4
+爚	yak4
+櫟	yak4
+龠	yak4
+䋤	yak4
+𠩃	yak4
+敫	yak4
+籥	yak4
+𢅹	yak4
+𥌺	yak4
+𧕋	yak4
+纅	yak4
+鸙	yak4
+㜰	yak4
+𤒀	yak4
+䟑	yak4
+㿑	yak4
+𨷲	yak4
+𧢢	yak4
+䠯	yak4
+𨈋	yak4
+䖃	yak4
+略	liak4	1000
+䌎	liak4
+擽	liak4
+掠	liak4	1000
+㗉	liak4
+䂮	liak4
+𧎾	liak4
+䀩	liak4
+䛚	liak4
+腳	kiak4	1000
+脚	kiak4	1000
+蹻	kiak4
+#卻	kiak4
+屩	kiak4
+灼	ciak4	1000
+斫	ciak4	1000
+彴	ciak4
+㣿	ciak4
+#勺	ciak4
+酌	ciak4	1000
+繳	ciak4	1%
+焯	ciak4	100
+䅵	ciak4
+妁	ciak4
+謶	ciak4
+𥯩	ciak4
+犳	ciak4
+䶂	ciak4
+𧘑	ciak4
+禚	ciak4
+爍	shiak4	1000
+鑠	shiak4
+獡	shiak4
+㜰	shiak4
+爚	shiak4
+䁻	shiak4
+䟏	shiak4
 若	niak{倘若}	1000
-弱	niak	1000
-鄀	niak
-箬	niak	1000
-蒻	niak
-楉	niak
-#溺	niak
-䐞	niak
-#惹	niak
-叒	niak
-𨀝	niak
-綽	chiak	1000
-繛	chiak
-婥	chiak
-磭	chiak
-約	iak	1000
-#葯	iak	0.00001%
-卻	khiak	1000
-却	khiak	1000
-𨟠	khiak
-𤷽	khiak
-虐	ngiak	1000
-磭	ngiak	1000
-瘧	ngiak	1000
-妁	zhiak
-勺	zhiak	1000
-汋	zhiak
-杓	zhiak
-仢	zhiak
-芍	zhiak
-㲋	chiak
-𤟭	chiak
-婼	chiak
-逴	chiak
-辵	chiak
-蠚	chiak
-削	siak	1000
-斮	tsok
-爵	tsiak	1000
-𩰥	tsiak
-雀	tsiak	1000
-爝	tsiak
-燋	tsiak
-㩱	tsiak
-䶂	tsiak
-皭	ziak
-嚼	ziak	1000
-爝	ziak
-鵲	tshiak	1000
-舄	tshiak
-趞	tshiak
-㹱	tshiak
-碏	tshiak
-芍	tshiak
-皵	tshiak	1000
-踖	tshiak
-䇎	tshiak
-䱜	tshiak
-噱	giak	1000
-蹻	giak
-𠊬	giak
-𧍕	giak
-𧮫	giak
-𠶸	giak
-臄	giak
-醵	giak
-䐘	giak
-嬳	iok
-𡤬	iok
-彠	iok
-臒	iok
-縛	vok	1000
-䂄	hiok
-矆	hiok
-彏	hiok
-戄	hiok
-籰	yok
-𧤽	yok
-𧅚	yok
-𥸘	yok
-䢲	yok
-玃	kiok
-貜	kiok
-𧾵	kiok
-钁	kiok
-攫	kiok
-矍	kiok
-𡚠	kiok
-彏	kiok
-躩	kiok
-𪈴	kiok
-𨏹	kiok
-芍	ciak
+弱	niak4	1000
+鄀	niak4
+箬	niak4	1000
+蒻	niak4
+楉	niak4
+#溺	niak4
+䐞	niak4
+#惹	niak4
+叒	niak4
+𨀝	niak4
+綽	chiak4	1000
+繛	chiak4
+婥	chiak4
+磭	chiak4
+約	iak4	1000
+#葯	iak4	0.00001%
+卻	khiak4	1000
+却	khiak4	1000
+𨟠	khiak4
+𤷽	khiak4
+虐	ngiak4	1000
+磭	ngiak4	1000
+瘧	ngiak4	1000
+妁	zhiak4
+勺	zhiak4	1000
+汋	zhiak4
+杓	zhiak4
+仢	zhiak4
+芍	zhiak4
+㲋	chiak4
+𤟭	chiak4
+婼	chiak4
+逴	chiak4
+辵	chiak4
+蠚	chiak4
+削	siak4	1000
+斮	tsok4
+爵	tsiak4	1000
+𩰥	tsiak4
+雀	tsiak4	1000
+爝	tsiak4
+燋	tsiak4
+㩱	tsiak4
+䶂	tsiak4
+皭	ziak4
+嚼	ziak4	1000
+爝	ziak4
+鵲	tshiak4	1000
+舄	tshiak4
+趞	tshiak4
+㹱	tshiak4
+碏	tshiak4
+芍	tshiak4
+皵	tshiak4	1000
+踖	tshiak4
+䇎	tshiak4
+䱜	tshiak4
+噱	giak4	1000
+蹻	giak4
+𠊬	giak4
+𧍕	giak4
+𧮫	giak4
+𠶸	giak4
+臄	giak4
+醵	giak4
+䐘	giak4
+嬳	iok4
+𡤬	iok4
+彠	iok4
+臒	iok4
+縛	vok4	1000
+䂄	hiok4
+矆	hiok4
+彏	hiok4
+戄	hiok4
+籰	yok4
+𧤽	yok4
+𧅚	yok4
+𥸘	yok4
+䢲	yok4
+玃	kiok4
+貜	kiok4
+𧾵	kiok4
+钁	kiok4
+攫	kiok4
+矍	kiok4
+𡚠	kiok4
+彏	kiok4
+躩	kiok4
+𪈴	kiok4
+𨏹	kiok4
+芍	ciak4
 著	ciak{衣著}	1000
-𥗁	ciak
-櫡	ciak
-鐯	ciak	1000
-𣃈	ciak
-擆	ciak
+𥗁	ciak4
+櫡	ciak4
+鐯	ciak4	1000
+𣃈	ciak4
+擆	ciak4
 著	jiak{著火，著陸，附著，碰著，土著}	1000
-躩	khiok
-𢖦	khiok
-戄	giok
-𧾵	giok
-𡚠	giok
-䣤	giok
-貜	giok
-逽	niak
-𨵫	niak
-蹃	niak
-𩅿	fok
-謔	hiak
-鐸	dok	1000
-剫	dok
+躩	khiok4
+𢖦	khiok4
+戄	giok4
+𧾵	giok4
+𡚠	giok4
+䣤	giok4
+貜	giok4
+逽	niak4
+𨵫	niak4
+蹃	niak4
+𩅿	fok4
+謔	hiak4
+鐸	dok4	1000
+剫	dok4
 度	dok{忖度}	1000
-𢜬	dok
-踱	dok	1000
-凙	dok	1000
-襗	dok
-𩑒	dok
-𧩧	dok
-𩍜	dok
-䐾	dok
-㤞	dok
-喥	dok	1000
-仛	dok
-𨍏	dok
-莫	mok	1000
-幕	mok	1000
-鄚	mok
+𢜬	dok4
+踱	dok4	1000
+凙	dok4	1000
+襗	dok4
+𩑒	dok4
+𧩧	dok4
+𩍜	dok4
+䐾	dok4
+㤞	dok4
+喥	dok4	1000
+仛	dok4
+𨍏	dok4
+莫	mok4	1000
+幕	mok4	1000
+鄚	mok4
 膜	mok{隔膜}	1000
-鏌	mok
-摸	mok	1000
-漠	mok	1000
-瘼	mok	1000
-寞	mok
-瞙	mok
-嗼	mok
-塻	mok
-𣩎	mok
-𢊗	mok
-𡈗	mok
-𠢓	mok
-落	lok	1000
-絡	lok	1000
-烙	lok	500
-洛	lok	300
-珞	lok
-酪	lok	600
+鏌	mok4
+摸	mok4	1000
+漠	mok4	1000
+瘼	mok4	1000
+寞	mok4
+瞙	mok4
+嗼	mok4
+塻	mok4
+𣩎	mok4
+𢊗	mok4
+𡈗	mok4
+𠢓	mok4
+落	lok4	1000
+絡	lok4	1000
+烙	lok4	500
+洛	lok4	300
+珞	lok4
+酪	lok4	600
 樂	lok{快樂，喜樂}	1000
-𩂣	lok
-轢	lok
-笿	lok
-硌	lok
-駱	lok	500
-𤽼	lok
-𩊚	lok
-㓢	lok
-#鉻	lok
-馲	lok
-𩧐	lok
-鮥	lok
-䶅	lok
-雒	lok	300
-𣛗	lok
-𧭥	lok
-躒	lok
-鵅	lok
-𤻲	lok
-𣧳	lok
-𤽥	lok
-挌	lok
-𪇱	lok
-濼	lok
-袼	lok
-䀩	lok
-𨏒	lok
-託	thok	1000
-袥	thok
-橐	thok
-魠	thok
-籜	thok
-柝	thok
-𣟄	thok
-拓	thok	1000
-馲	thok
-𩧐	thok
-跅	thok
-蘀	thok
-𦚈	thok
-侂	thok
-飥	thok
+𩂣	lok4
+轢	lok4
+笿	lok4
+硌	lok4
+駱	lok4	500
+𤽼	lok4
+𩊚	lok4
+㓢	lok4
+#鉻	lok4
+馲	lok4
+𩧐	lok4
+鮥	lok4
+䶅	lok4
+雒	lok4	300
+𣛗	lok4
+𧭥	lok4
+躒	lok4
+鵅	lok4
+𤻲	lok4
+𣧳	lok4
+𤽥	lok4
+挌	lok4
+𪇱	lok4
+濼	lok4
+袼	lok4
+䀩	lok4
+𨏒	lok4
+託	thok4	1000
+袥	thok4
+橐	thok4
+魠	thok4
+籜	thok4
+柝	thok4
+𣟄	thok4
+拓	thok4	1000
+馲	thok4
+𩧐	thok4
+跅	thok4
+蘀	thok4
+𦚈	thok4
+侂	thok4
+飥	thok4
 魄	thok{落魄（落拓，落托）}	5%
-沰	thok
-矺	thok
-作	tsok	1000
-迮	tsok
-柞	tsok
-糳	tsok
+沰	thok4
+矺	thok4
+作	tsok4	1000
+迮	tsok4
+柞	tsok4
+糳	tsok4
 鑿	tsok{言之鑿鑿，確鑿；形容詞：明確}	10%
-㘀	tsok
-錯	tshok
-厝	tshok
-䱜	tshok
-逪	tshok
-剒	tshok
-縒	tshok
-莡	tshok
-各	kok	1000
-閣	kok	1000
-#格	kok
-胳	kok	1000
-袼	kok
-恪	khok
-㤩	khok
-愙	khok
-咢	ngok	1000
-愕	ngok	1000
-鄂	ngok	1000
-諤	ngok	1000
-𠟎	ngok	1000
-𧊜	ngok	1000
-𧍞	ngok	1000
-遌	ngok	1000
-萼	ngok	1000
-鍔	ngok	1000
-𡅡	ngok	1000
-崿	ngok	1000
-鶚	ngok	1000
-鰐	ngok	1000
-噩	ngok	1000
-㗁	ngok	1000
-齶	ngok	1000
-顎	ngok	1000
-𡾙	ngok	1000
-鑩	ngok	1000
-偔	ngok	1000
-堮	ngok	1000
-𡓐	ngok	1000
-㮙	ngok	1000
-湂	ngok	1000
-𩔈	phok	1000
-奤	phok	1000
-濼	phok
-䨰	phok
-粕	phok	1000
-#膊	phok
-𦢸	phok
-䪙	phok
-#搏	phok
-胉	phok
-蒪	phok
-𥴮	phok
-𦿍	phok
-𦥭	phok
-𦐦	phok
-惡	ok	1000
-𢙣	ok
-堊	ok
-蝁	ok
-泊	bok	1000
-亳	bok
-箔	bok
-薄	bok	1000
-礴	bok	1000
-#簿	bok
-𩍿	bok
-鑮	bok
-踄	bok
-𩽛	bok
-䭦	bok
-𦞦	hok
-鄗	hok
-壑	hok	1000
-㕡	hok
-蠚	hok
-謞	hok
-郝	hok	1000
-鰝	hok
-熇	hok
-嗃	hok
-矐	hok
+㘀	tsok4
+錯	tshok4
+厝	tshok4
+䱜	tshok4
+逪	tshok4
+剒	tshok4
+縒	tshok4
+莡	tshok4
+各	kok4	1000
+閣	kok4	1000
+#格	kok4
+胳	kok4	1000
+袼	kok4
+恪	khok4
+㤩	khok4
+愙	khok4
+咢	ngok4	1000
+愕	ngok4	1000
+鄂	ngok4	1000
+諤	ngok4	1000
+𠟎	ngok4	1000
+𧊜	ngok4	1000
+𧍞	ngok4	1000
+遌	ngok4	1000
+萼	ngok4	1000
+鍔	ngok4	1000
+𡅡	ngok4	1000
+崿	ngok4	1000
+鶚	ngok4	1000
+鰐	ngok4	1000
+噩	ngok4	1000
+㗁	ngok4	1000
+齶	ngok4	1000
+顎	ngok4	1000
+𡾙	ngok4	1000
+鑩	ngok4	1000
+偔	ngok4	1000
+堮	ngok4	1000
+𡓐	ngok4	1000
+㮙	ngok4	1000
+湂	ngok4	1000
+𩔈	phok4	1000
+奤	phok4	1000
+濼	phok4
+䨰	phok4
+粕	phok4	1000
+#膊	phok4
+𦢸	phok4
+䪙	phok4
+#搏	phok4
+胉	phok4
+蒪	phok4
+𥴮	phok4
+𦿍	phok4
+𦥭	phok4
+𦐦	phok4
+惡	ok4	1000
+𢙣	ok4
+堊	ok4
+蝁	ok4
+泊	bok4	1000
+亳	bok4
+箔	bok4
+薄	bok4	1000
+礴	bok4	1000
+#簿	bok4
+𩍿	bok4
+鑮	bok4
+踄	bok4
+𩽛	bok4
+䭦	bok4
+𦞦	hok4
+鄗	hok4
+壑	hok4	1000
+㕡	hok4
+蠚	hok4
+謞	hok4
+郝	hok4	1000
+鰝	hok4
+熇	hok4
+嗃	hok4
+矐	hok4
 索	sok{繩索，線索}	1000
-𢱢	sok
-溹	sok
-𩌈	sok
-𦵫	sok
-㮦	sok
-涸	ghok	1000
-鶴	ghok	1000
-貈	ghok
-貉	ghok	1000
-狢	ghok
-𠗂	ghok
-佫	ghok
-䮤	ghok
-𥉑	ghok
-䅂	ghok
-䶅	ghok
-昨	zok	1000
-酢	zok
-莋	zok
-怍	zok
-𣫞	zok
+𢱢	sok4
+溹	sok4
+𩌈	sok4
+𦵫	sok4
+㮦	sok4
+涸	ghok4	1000
+鶴	ghok4	1000
+貈	ghok4
+貉	ghok4	1000
+狢	ghok4
+𠗂	ghok4
+佫	ghok4
+䮤	ghok4
+𥉑	ghok4
+䅂	ghok4
+䶅	ghok4
+昨	zok4	1000
+酢	zok4
+莋	zok4
+怍	zok4
+𣫞	zok4
 鑿	zok{動詞}	1000
-笮	zok
-筰	zok
-柞	zok
-㸲	zok
-岝	zok
-䣢	zok
-飵	zok
-𦁎	zok
-𢂃	zok
-䋏	zok
-秨	zok
-砟	zok
-葃	zok
-鈼	zok
-博	pok	1000
-髆	pok
-搏	pok	1000
-#爆	pok
-鎛	pok
-㗘	pok
-𪙍	pok
-襮	pok
-鑮	pok
-簙	pok
-䗚	pok
-猼	pok
-䍸	pok
-欂	pok
-𩌏	pok
-溥	pok
-䶈	pok
-餺	pok
-䙏	pok
-𥴮	pok
-諾	nok
-霍	huok	1000
-靃	huok
-霩	huok
-䁨	huok
-藿	huok
-矐	huok
-彉	huok
-彍	huok
-攉	huok
-瀖	huok
-劐	huok
-癨	huok
-郭	kuok	1000
-𩫏	kuok
-𨟍	kuok
-崞	kuok
-椁	kuok
-槨	kuok
-彉	kuok
-彍	kuok
-埻	kuok
-𦘅	kuok
-雘	uok
-蠖	uok
-𩟓	uok
-臒	uok
-鸌	uok
-嬳	uok
-穫	wok
-鑊	wok	1000
-㦜	wok
-檴	wok
-𤐰	wok
-濩	wok
-擭	wok
-䨥	wok
-𤻙	wok
-𢋒	wok
-廓	khuok	1000
-鞹	khuok
-漷	khuok
-𠠎	khuok
-籗	khuok
-噋	khuok
-瓁	nguok	1000
-硦	lok
-㘀	tsok
-陌	mak	1000
-帞	mak
-袹	mak
-𡠜	mak
-𡖶	mak
-貘	mak
-蛨	mak
-貊	mak
-佰	mak
-驀	mak	1000
-㹮	mak
-𩢷	mak
-嗼	mak
-貉	mak	1000
-洦	mak
-𢫦	mak
-𧻙	mak	1000
-銆	mak
-磔	tsak
-虴	tsak
-舴	tsak
-𤜤	tsak
-𪄱	tsak
-馲	tsak
-𩑒	tsak
-𪐏	tsak
-#嫡	tsak
-𥧮	tsak
-杔	tsak
-白	bak	1000
-帛	bak	1000
-舶	bak	1000
-鮊	bak
-𦰬	bak
-伯	pak	1000
-迫	pak	1000
-敀	pak
-百	pak	1000
-柏	pak	1000
-湐	pak
-𦯉	pak
-㼟	pak
-劇	giek	1000
-屐	giek	1000
-𨍺	giek
-谻	giek
-𢜭	giek
-㘌	giek
-戟	kiek
-撠	kiek
-𦻝	kiek
-𤜾	kiek
-谻	kiek
-丮	kiek
-𢜭	kiek
-𩯋	kiek
-𡩡	sek
-#索	sek
-䞽	sek
-溹	sek
-䂹	sek
-𥻨	sek
-#柵	tshek
-䜺	tshek
-簎	tshek
-嚄	wak
-𡄴	wak
-嘖	tsak
-迮	tsak
-窄	tsak
-笮	tsak
-㳻	tsak
-諎	tsak
-舴	tsak
-蚱	tsak	1000
-齚	zak
-齰	zak
-咋	zak
-泎	zak
-岝	zak
-隙	khiek	1000
-郤	khiek	1000
-綌	khiek
-𠊬	khiek
-𧯈	khiek
-𡭴	khiek
-𠶸	khiek
-額	ngak	1000
-頟	ngak	1000
-䱮	ngak	1000
-峉	ngak	1000
-詻	ngak	1000
-䩹	ngak	1000
-逆	ngiek	1000
-屰	ngiek	1000
-縌	ngiek	1000
-㘙	ngiek	1000
-𥿬	ngiek	1000
-𠱘	ngiek	1000
-客	khak	1000
-喀	khak	1000
-礊	khak
-揢	khak	1000
-#啞	ak
-𩚬	ak
-虩	hiek
-坼	tshak	1000
-䞣	tshak
-𩑒	tshak
-㿭	tshak
-𤖴	tshak
-𩎚	tshak
-䪝	uak
-拍	phak	1000
+笮	zok4
+筰	zok4
+柞	zok4
+㸲	zok4
+岝	zok4
+䣢	zok4
+飵	zok4
+𦁎	zok4
+𢂃	zok4
+䋏	zok4
+秨	zok4
+砟	zok4
+葃	zok4
+鈼	zok4
+博	pok4	1000
+髆	pok4
+搏	pok4	1000
+#爆	pok4
+鎛	pok4
+㗘	pok4
+𪙍	pok4
+襮	pok4
+鑮	pok4
+簙	pok4
+䗚	pok4
+猼	pok4
+䍸	pok4
+欂	pok4
+𩌏	pok4
+溥	pok4
+䶈	pok4
+餺	pok4
+䙏	pok4
+𥴮	pok4
+諾	nok4
+霍	huok4	1000
+靃	huok4
+霩	huok4
+䁨	huok4
+藿	huok4
+矐	huok4
+彉	huok4
+彍	huok4
+攉	huok4
+瀖	huok4
+劐	huok4
+癨	huok4
+郭	kuok4	1000
+𩫏	kuok4
+𨟍	kuok4
+崞	kuok4
+椁	kuok4
+槨	kuok4
+彉	kuok4
+彍	kuok4
+埻	kuok4
+𦘅	kuok4
+雘	uok4
+蠖	uok4
+𩟓	uok4
+臒	uok4
+鸌	uok4
+嬳	uok4
+穫	wok4
+鑊	wok4	1000
+㦜	wok4
+檴	wok4
+𤐰	wok4
+濩	wok4
+擭	wok4
+䨥	wok4
+𤻙	wok4
+𢋒	wok4
+廓	khuok4	1000
+鞹	khuok4
+漷	khuok4
+𠠎	khuok4
+籗	khuok4
+噋	khuok4
+瓁	nguok4	1000
+硦	lok4
+㘀	tsok4
+陌	mak4	1000
+帞	mak4
+袹	mak4
+𡠜	mak4
+𡖶	mak4
+貘	mak4
+蛨	mak4
+貊	mak4
+佰	mak4
+驀	mak4	1000
+㹮	mak4
+𩢷	mak4
+嗼	mak4
+貉	mak4	1000
+洦	mak4
+𢫦	mak4
+𧻙	mak4	1000
+銆	mak4
+磔	tsak4
+虴	tsak4
+舴	tsak4
+𤜤	tsak4
+𪄱	tsak4
+馲	tsak4
+𩑒	tsak4
+𪐏	tsak4
+#嫡	tsak4
+𥧮	tsak4
+杔	tsak4
+白	bak4	1000
+帛	bak4	1000
+舶	bak4	1000
+鮊	bak4
+𦰬	bak4
+伯	pak4	1000
+迫	pak4	1000
+敀	pak4
+百	pak4	1000
+柏	pak4	1000
+湐	pak4
+𦯉	pak4
+㼟	pak4
+劇	giek4	1000
+屐	giek4	1000
+𨍺	giek4
+谻	giek4
+𢜭	giek4
+㘌	giek4
+戟	kiek4
+撠	kiek4
+𦻝	kiek4
+𤜾	kiek4
+谻	kiek4
+丮	kiek4
+𢜭	kiek4
+𩯋	kiek4
+𡩡	sek4
+#索	sek4
+䞽	sek4
+溹	sek4
+䂹	sek4
+𥻨	sek4
+#柵	tshek4
+䜺	tshek4
+簎	tshek4
+嚄	wak4
+𡄴	wak4
+嘖	tsak4
+迮	tsak4
+窄	tsak4
+笮	tsak4
+㳻	tsak4
+諎	tsak4
+舴	tsak4
+蚱	tsak4	1000
+齚	zak4
+齰	zak4
+咋	zak4
+泎	zak4
+岝	zak4
+隙	khiek4	1000
+郤	khiek4	1000
+綌	khiek4
+𠊬	khiek4
+𧯈	khiek4
+𡭴	khiek4
+𠶸	khiek4
+額	ngak4	1000
+頟	ngak4	1000
+䱮	ngak4	1000
+峉	ngak4	1000
+詻	ngak4	1000
+䩹	ngak4	1000
+逆	ngiek4	1000
+屰	ngiek4	1000
+縌	ngiek4	1000
+㘙	ngiek4	1000
+𥿬	ngiek4	1000
+𠱘	ngiek4	1000
+客	khak4	1000
+喀	khak4	1000
+礊	khak4
+揢	khak4	1000
+#啞	ak4
+𩚬	ak4
+虩	hiek4
+坼	tshak4	1000
+䞣	tshak4
+𩑒	tshak4
+㿭	tshak4
+𤖴	tshak4
+𩎚	tshak4
+䪝	uak4
+拍	phak4	1000
 魄	phak{魂魄}	1000
-#怕	phak
-皛	phak
-敀	phak
-𠓗	phak
-珀	phak	500
-𧻙	phak
-𤖼	phak	1000
-洦	phak
-赫	hak	1000
-爀	hak
-嚇	hak	1000
-𢅰	hak
-𥋿	hak
-垎	ghak
-䞦	ghak
-楁	ghak
-𨍇	ghak
-格	kak	1000
-𢓜	kak
-茖	kak
-骼	kak
-觡	kak
-𩹺	kak
-鵅	kak
-挌	kak
-㦴	kak
-蛒	kak
-𪌣	kak
-𢼛	kak
-𩹿	kak
-#鉻	kak
-謋	huak
-諕	huak
-漷	huak
-砉	huak
-𦒧	huak
-湱	huak
-#硅	huak
-𢝇	huak
-宅	dzak	1000
-㡯	dzak
-擇	dzak	1000
-澤	dzak	1000
-𪀥	dzak
-翟	dzak	1000
-䕪	dzak
-檡	dzak
-鸅	dzak
-𩏪	dzak
-蠌	dzak
-襗	dzak
-𤂥	dzak
-虢	kuak
-𢼛	kuak
-㶁	kuak
-𧭣	kuak
-唬	kuak
-擭	uak
-濩	uak
-彠	uak
-䪝	uak
-㠛	uak
-蹃	nak
-搦	nak
-𧍕	khuak
-𠠎	khuak
-欂	biek
-𣝍	biek
-麥	mak	1000
-𧖴	mak
-脈	mak	1000
-脉	mak	1000
-衇	mak
-霢	mak
-眽	mak
-覛	mak
-𧡒	mak
-獲	wak	1000
+#怕	phak4
+皛	phak4
+敀	phak4
+𠓗	phak4
+珀	phak4	500
+𧻙	phak4
+𤖼	phak4	1000
+洦	phak4
+赫	hak4	1000
+爀	hak4
+嚇	hak4	1000
+𢅰	hak4
+𥋿	hak4
+垎	ghak4
+䞦	ghak4
+楁	ghak4
+𨍇	ghak4
+格	kak4	1000
+𢓜	kak4
+茖	kak4
+骼	kak4
+觡	kak4
+𩹺	kak4
+鵅	kak4
+挌	kak4
+㦴	kak4
+蛒	kak4
+𪌣	kak4
+𢼛	kak4
+𩹿	kak4
+#鉻	kak4
+謋	huak4
+諕	huak4
+漷	huak4
+砉	huak4
+𦒧	huak4
+湱	huak4
+#硅	huak4
+𢝇	huak4
+宅	dzak4	1000
+㡯	dzak4
+擇	dzak4	1000
+澤	dzak4	1000
+𪀥	dzak4
+翟	dzak4	1000
+䕪	dzak4
+檡	dzak4
+鸅	dzak4
+𩏪	dzak4
+蠌	dzak4
+襗	dzak4
+𤂥	dzak4
+虢	kuak4
+𢼛	kuak4
+㶁	kuak4
+𧭣	kuak4
+唬	kuak4
+擭	uak4
+濩	uak4
+彠	uak4
+䪝	uak4
+㠛	uak4
+蹃	nak4
+搦	nak4
+𧍕	khuak4
+𠠎	khuak4
+欂	biek4
+𣝍	biek4
+麥	mak4	1000
+𧖴	mak4
+脈	mak4	1000
+脉	mak4	1000
+衇	mak4
+霢	mak4
+眽	mak4
+覛	mak4
+𧡒	mak4
+獲	wak4	1000
 畫	wak{畫一；畫地為牢}	0.1
-嫿	wak
-劃	wak	1000
-鱯	wak
-彠	wak
-㗲	wak
-咟	wak
-蟈	kuak	1000
-馘	kuak
-聝	kuak
-幗	kuak
-膕	kuak
-𩪐	kuak
-埻	kuak
-摑	kuak
-漍	kuak
-𢹖	kuak
-䂸	kuak	1000
-慖	kuak
-嘓	kuak
-䬎	kuak
-讗	kuak
-𧖻	kuak
-檗	pak
-擘	pak	1000
-薜	pak
-𤖟	pak
-糪	pak
-䌟	bak
-繴	bak
-𦌠	bak
-欂	bak
-賾	zak
-鰿	zak
-葃	zak
-㣱	zak
-矠	zak
-耫	zak
-嘖	zak
-責	tsak	1000
-𩔳	tsak
-簀	tsak
-幘	tsak
-嘖	tsak	400
-謮	tsak
-#債	tsak
-𧐐	tsak
-𦟜	tsak
-嫧	tsak
-咋	tsak
-䞰	zak
-䟄	zak
-策	tshak	1000
-冊	tshak	1000
-笧	tshak
-嫧	tshak
-䶦	tshak
-筴	tshak
-𣌧	tshak
-矠	tshak
-憡	tshak
-皟	tshak
-㥽	tshak
-𧶷	tshak
-拺	tshak
-#柵	tshak
-礊	khak
-𩱘	khak
-䙐	khak
-緙	khak
-罊	khak
-諽	khak
-剨	huak
-繣	huak
-𦑌	huak
-㦎	huak
-劃	huak
-捇	huak
-掝	huak
-㖪	huak
-礊	huak
-䐸	huak
-焃	huak
-㩇	huak
-𢄶	huak
-𨐶	huak
-𥊮	huak
-湱	huak
-𤷇	huak
-䦝	huak
-𤁹	huak
-䬉	huak
-𠜻	huak
-覈	ghak	1000
-#繳	ghak
-䃒	ghak
-翮	ghak
-㮝	ghak
-核	ghak	1000
-𤈧	ghak
-滆	ghak
-蒚	ghak
-隔	kak	1000
-膈	kak	1000
-搹	kak
-鬲	kak
-槅	kak
-革	kak	1000
-𥴩	kak
-𢡍	kak
-諽	kak
-䪂	kak
-𧈑	kak
-䨣	kak
-𥉅	kak
-𦑜	kak
-𩹺	kak
-嗝	kak
-摘	tsak
-謫	tsak
-讁	tsak
-𤟍	tsak
-棏	tsak
-𡇠	tsak
-䊞	tsak
-厇	tsak
-矺	tsak
-戹	ak
-厄	ak
-搤	ak
-㧖	ak
-軶	ak
-阸	ak
-豟	ak
-呝	ak
-𪕶	ak
-貖	ak
-蚅	ak
-𩚬	ak
-#啞	ak
-𧠞	ak
-栜	sak
-𣽤	sak
-㾊	sak
-䨛	sak
-摵	sak
-愬	sak
-擌	sak
-拺	sak
-𡩡	sak
+嫿	wak4
+劃	wak4	1000
+鱯	wak4
+彠	wak4
+㗲	wak4
+咟	wak4
+蟈	kuak4	1000
+馘	kuak4
+聝	kuak4
+幗	kuak4
+膕	kuak4
+𩪐	kuak4
+埻	kuak4
+摑	kuak4
+漍	kuak4
+𢹖	kuak4
+䂸	kuak4	1000
+慖	kuak4
+嘓	kuak4
+䬎	kuak4
+讗	kuak4
+𧖻	kuak4
+檗	pak4
+擘	pak4	1000
+薜	pak4
+𤖟	pak4
+糪	pak4
+䌟	bak4
+繴	bak4
+𦌠	bak4
+欂	bak4
+賾	zak4
+鰿	zak4
+葃	zak4
+㣱	zak4
+矠	zak4
+耫	zak4
+嘖	zak4
+責	tsak4	1000
+𩔳	tsak4
+簀	tsak4
+幘	tsak4
+嘖	tsak4	400
+謮	tsak4
+#債	tsak4
+𧐐	tsak4
+𦟜	tsak4
+嫧	tsak4
+咋	tsak4
+䞰	zak4
+䟄	zak4
+策	tshak4	1000
+冊	tshak4	1000
+笧	tshak4
+嫧	tshak4
+䶦	tshak4
+筴	tshak4
+𣌧	tshak4
+矠	tshak4
+憡	tshak4
+皟	tshak4
+㥽	tshak4
+𧶷	tshak4
+拺	tshak4
+#柵	tshak4
+礊	khak4
+𩱘	khak4
+䙐	khak4
+緙	khak4
+罊	khak4
+諽	khak4
+剨	huak4
+繣	huak4
+𦑌	huak4
+㦎	huak4
+劃	huak4
+捇	huak4
+掝	huak4
+㖪	huak4
+礊	huak4
+䐸	huak4
+焃	huak4
+㩇	huak4
+𢄶	huak4
+𨐶	huak4
+𥊮	huak4
+湱	huak4
+𤷇	huak4
+䦝	huak4
+𤁹	huak4
+䬉	huak4
+𠜻	huak4
+覈	ghak4	1000
+#繳	ghak4
+䃒	ghak4
+翮	ghak4
+㮝	ghak4
+核	ghak4	1000
+𤈧	ghak4
+滆	ghak4
+蒚	ghak4
+隔	kak4	1000
+膈	kak4	1000
+搹	kak4
+鬲	kak4
+槅	kak4
+革	kak4	1000
+𥴩	kak4
+𢡍	kak4
+諽	kak4
+䪂	kak4
+𧈑	kak4
+䨣	kak4
+𥉅	kak4
+𦑜	kak4
+𩹺	kak4
+嗝	kak4
+摘	tsak4
+謫	tsak4
+讁	tsak4
+𤟍	tsak4
+棏	tsak4
+𡇠	tsak4
+䊞	tsak4
+厇	tsak4
+矺	tsak4
+戹	ak4
+厄	ak4
+搤	ak4
+㧖	ak4
+軶	ak4
+阸	ak4
+豟	ak4
+呝	ak4
+𪕶	ak4
+貖	ak4
+蚅	ak4
+𩚬	ak4
+#啞	ak4
+𧠞	ak4
+栜	sak4
+𣽤	sak4
+㾊	sak4
+䨛	sak4
+摵	sak4
+愬	sak4
+擌	sak4
+拺	sak4
+𡩡	sak4
 索	sak{索取，索求}	1000
-溹	sak
-𩊯	sak
-虩	sak
-㳻	sak
-𢶉	phak
-糪	phak
-虉	ngak	1000
-鳽	ngak	1000
-䩹	ngak	1000
-㣂	ngak	1000
-礐	lak
-𥖪	lak
-㩇	tsak
-𢷾	sak
-𧾛	guak
-疒	nak
-䭆	nak
-眲	nak
-昔	siek	1000
-𦠡	siek
-腊	siek
-惜	siek	1000
-潟	siek	1000
-磶	siek
-舄	siek
-𩍆	siek
-蕮	siek
-鬄	siek
-䯜	siek
-𩾼	siek
-焟	siek
-棤	siek
+溹	sak4
+𩊯	sak4
+虩	sak4
+㳻	sak4
+𢶉	phak4
+糪	phak4
+虉	ngak4	1000
+鳽	ngak4	1000
+䩹	ngak4	1000
+㣂	ngak4	1000
+礐	lak4
+𥖪	lak4
+㩇	tsak4
+𢷾	sak4
+𧾛	guak4
+疒	nak4
+䭆	nak4
+眲	nak4
+昔	siek4	1000
+𦠡	siek4
+腊	siek4
+惜	siek4	1000
+潟	siek4	1000
+磶	siek4
+舄	siek4
+𩍆	siek4
+蕮	siek4
+鬄	siek4
+䯜	siek4
+𩾼	siek4
+焟	siek4
+棤	siek4
 積	tsiek{累積，積累}	1000
-脊	tsiek	1000
-蹐	tsiek
-#借	tsiek
-迹	tsiek	1000
-跡	tsiek	1000
-𨒪	tsiek
-踖	tsiek
-𪃹	tsiek
-鰿	tsiek
-𧐐	tsiek
-𩺀	tsiek
-鯽	tsiek
-蹟	tsiek
-㵶	tsiek
-襀	tsiek
-䃊	tsiek
-庴	tsiek
-益	iek	1000
-謚	iek
-嗌	iek
-𨜶	iek
-齸	iek
-膉	iek
-𦶩	iek
-𪕶	iek
-繹	yek
-睪	yek
-亦	yek	1000
-弈	yek
-奕	yek
-帟	yek
-譯	yek	1000
-懌	yek
-斁	yek
-驛	yek	1000
-嶧	yek
-醳	yek
-腋	yek	1000
-掖	yek
-䘸	yek
+脊	tsiek4	1000
+蹐	tsiek4
+#借	tsiek4
+迹	tsiek4	1000
+跡	tsiek4	1000
+𨒪	tsiek4
+踖	tsiek4
+𪃹	tsiek4
+鰿	tsiek4
+𧐐	tsiek4
+𩺀	tsiek4
+鯽	tsiek4
+蹟	tsiek4
+㵶	tsiek4
+襀	tsiek4
+䃊	tsiek4
+庴	tsiek4
+益	iek4	1000
+謚	iek4
+嗌	iek4
+𨜶	iek4
+齸	iek4
+膉	iek4
+𦶩	iek4
+𪕶	iek4
+繹	yek4
+睪	yek4
+亦	yek4	1000
+弈	yek4
+奕	yek4
+帟	yek4
+譯	yek4	1000
+懌	yek4
+斁	yek4
+驛	yek4	1000
+嶧	yek4
+醳	yek4
+腋	yek4	1000
+掖	yek4
+䘸	yek4
 易	yek{易經，世易時移；姓氏}	1000
-液	yek	1000
-痬	yek
-蜴	yek
-埸	yek
-圛	yek
-襗	yek
+液	yek4	1000
+痬	yek4
+蜴	yek4
+埸	yek4
+圛	yek4
+襗	yek4
 射	yek{無射}
-墿	yek
-焲	yek
-𥜃	yek
-㴒	yek
-燡	yek
-𦔥	yek
-𡱿	yek
-㘁	yek
-𤑹	yek
-𠓋	yek
-釋	shiek	1000
-𥼶	shiek
-檡	shiek
-適	shiek
-奭	shiek
-#郝	shiek
-睗	shiek
-晹	shiek
-𡣪	shiek
-𦔥	shiek
-螫	shiek
-𩮜	shiek
-㚒	shiek
-冟	shiek
-䁺	shiek
-襫	shiek
-尺	chiek
-赤	chiek
-烾	chiek
-蚇	chiek
-㡿	chiek
-斥	chiek
-㚖	chiek
-#郝	chiek
-滷	chiek
-𠧚	chiek
-𠧵	chiek
-石	zhiek	1000
-碩	zhiek	1000
-祏	zhiek
-鉐	zhiek
-䄷	zhiek
-鼫	zhiek
-䲽	zhiek
-隻	ciek
-#適	ciek
-炙	ciek	1000
-墌	ciek
-摭	ciek
-#拓	ciek
-蹠	ciek
-跖	ciek
-䗪	ciek
-䨥	ciek
-䞠	ciek
-𠪮	ciek
-䘸	ciek
-擲	jiek	1000
-擿	jiek
-䵂	jiek
-躑	jiek
-蹢	jiek
-𧓸	jiek
-潪	jiek
-皵	tshiek	1000
-磧	tshiek
-刺	tshiek	1000
-𧻕	tshiek
-洓	tshiek
-䟄	tshiek
-𧙞	tshiek
-嫧	tshiek
-席	ziek	1000
-夕	ziek	1000
-穸	ziek
-汐	ziek	1000
-𨛳	ziek
-蓆	ziek	1000
-籍	ziek	1000
-踖	ziek
-𨆮	ziek
+墿	yek4
+焲	yek4
+𥜃	yek4
+㴒	yek4
+燡	yek4
+𦔥	yek4
+𡱿	yek4
+㘁	yek4
+𤑹	yek4
+𠓋	yek4
+釋	shiek4	1000
+𥼶	shiek4
+檡	shiek4
+適	shiek4
+奭	shiek4
+#郝	shiek4
+睗	shiek4
+晹	shiek4
+𡣪	shiek4
+𦔥	shiek4
+螫	shiek4
+𩮜	shiek4
+㚒	shiek4
+冟	shiek4
+䁺	shiek4
+襫	shiek4
+尺	chiek4
+赤	chiek4
+烾	chiek4
+蚇	chiek4
+㡿	chiek4
+斥	chiek4
+㚖	chiek4
+#郝	chiek4
+滷	chiek4
+𠧚	chiek4
+𠧵	chiek4
+石	zhiek4	1000
+碩	zhiek4	1000
+祏	zhiek4
+鉐	zhiek4
+䄷	zhiek4
+鼫	zhiek4
+䲽	zhiek4
+隻	ciek4
+#適	ciek4
+炙	ciek4	1000
+墌	ciek4
+摭	ciek4
+#拓	ciek4
+蹠	ciek4
+跖	ciek4
+䗪	ciek4
+䨥	ciek4
+䞠	ciek4
+𠪮	ciek4
+䘸	ciek4
+擲	jiek4	1000
+擿	jiek4
+䵂	jiek4
+躑	jiek4
+蹢	jiek4
+𧓸	jiek4
+潪	jiek4
+皵	tshiek4	1000
+磧	tshiek4
+刺	tshiek4	1000
+𧻕	tshiek4
+洓	tshiek4
+䟄	tshiek4
+𧙞	tshiek4
+嫧	tshiek4
+席	ziek4	1000
+夕	ziek4	1000
+穸	ziek4
+汐	ziek4	1000
+𨛳	ziek4
+蓆	ziek4	1000
+籍	ziek4	1000
+踖	ziek4
+𨆮	ziek4
 藉	ziek{狼藉}	1000
-耤	ziek
-塉	ziek
-瘠	ziek
-庴	ziek
-猎	ziek
-葃	ziek
-膌	ziek
-䣢	ziek
-簎	ziek
-擗	biek
-椑	biek
-#躄	biek
-闢	biek	1000
-辟	biek	1000
-㱸	biek
-𩪧	biek
-萆	biek
-𣮐	biek
-役	yoek	1000
-䓈	yoek
-疫	yoek	1000
-𩷍	yoek	400
-坄	yoek
-垼	yoek
-炈	yoek
-𪁛	yoek
-鈠	yoek
-𩂹	yoek
-豛	yoek
-𧈻	yoek
-瞁	hioek
-𥆛	hioek
-辟	piek	1000
-璧	piek
-鐴	piek
-躄	piek	1000
-𣦢	piek
-襞	piek
-𨐨	piek
-僻	phiek	1000
-辟	phiek	1000
-癖	phiek	1000
-廦	phiek
-#麝	zhiek
+耤	ziek4
+塉	ziek4
+瘠	ziek4
+庴	ziek4
+猎	ziek4
+葃	ziek4
+膌	ziek4
+䣢	ziek4
+簎	ziek4
+擗	biek4
+椑	biek4
+#躄	biek4
+闢	biek4	1000
+辟	biek4	1000
+㱸	biek4
+𩪧	biek4
+萆	biek4
+𣮐	biek4
+役	yoek4	1000
+䓈	yoek4
+疫	yoek4	1000
+𩷍	yoek4	400
+坄	yoek4
+垼	yoek4
+炈	yoek4
+𪁛	yoek4
+鈠	yoek4
+𩂹	yoek4
+豛	yoek4
+𧈻	yoek4
+瞁	hioek4
+𥆛	hioek4
+辟	piek4	1000
+璧	piek4
+鐴	piek4
+躄	piek4	1000
+𣦢	piek4
+襞	piek4
+𨐨	piek4
+僻	phiek4	1000
+辟	phiek4	1000
+癖	phiek4	1000
+廦	phiek4
+#麝	zhiek4
 射	zhiek{跑，突然冒出，滑，突兀，脫口或脫手}
-碧	piek	1000
-𪐏	ciek
-彳	chiek
-𤭏	chiek
-𦳮	cioek
-𥄎	tshioek
-𢔠	tshioek
-錫	siek	1000
-析	siek	1000
-㭊	siek
-裼	siek
-皙	siek	1000
-緆	siek
-𪎥	siek
-蜥	siek	1000
-菥	siek
-淅	siek	1000
-惁	siek
-𧊸	siek
-㱤	siek
-激	kiek	1000
-擊	kiek	1000
-墼	kiek
-轚	kiek
-獥	kiek
-㰾	kiek
-𦼷	kiek
-𡫀	kiek
-鸄	kiek
-霹	phiek	1000
-劈	phiek	1000
-澼	phiek
-憵	phiek
-䤨	phiek
-癖	phiek
-僻	phiek
-靂	liek	1000
-䟐	liek
-酈	liek
-癧	liek
-轢	liek
-鎘	liek
-䥶	liek
-礫	liek	1000
-瓅	liek
-秝	liek
-櫪	liek
-䍽	liek
-櫟	liek
-𩽏	liek
-歷	liek	1000
-曆	liek	1000
-藶	liek
-瀝	liek	1000
-磿	liek
-#寥	liek
-鬲	liek
-㽁	liek
-蒚	liek
-皪	liek
-𥌮	liek
-䍥	liek
-躒	liek
-䟏	liek
-𪙽	liek
-𤩚	liek
-厤	liek
-攊	liek
-䮥	liek
-𧙉	liek
-䤙	liek
-𡳸	liek
-𦠓	liek
-𨢌	liek
-㔏	liek
-𪅼	liek
-觻	liek
-𥽗	liek
-擽	liek
-濼	liek
-蚸	liek
-的	tiek	1000
-#適	tiek
-嫡	tiek	1000
-甋	tiek
-靮	tiek
-鏑	tiek
-馰	tiek
-滴	tiek	1000
-肑	tiek
-#弔	tiek
-芍	tiek
-蹢	tiek
-䶂	tiek
-玓	tiek
-樀	tiek
-𪄱	tiek
-𦉹	tiek
-𥕐	tiek
-𥐝	tiek
-扚	tiek
-𣂉	tiek
-啇	tiek
-魡	tiek
-㣿	tiek
-𨑩	tiek
-杓	tiek
-檄	yek
-覡	yek
-薂	yek
-𪕯	yek
-鸄	yek
-獥	yek
-椺	yek
-䚫	yek
-鷁	ngiek	1000
-鶂	ngiek	1000
-艗	ngiek	1000
-𠩫	ngiek	1000
-虉	ngiek	1000
-荻	diek
-狄	diek	1000
-敵	diek	1000
-籊	diek
-翟	diek	1000
-迪	diek	1000
-覿	diek
-𧠫	diek
-笛	diek	1000
-篴	diek
-糴	diek
-籴	diek	1000
-邮	diek
-滌	diek	1000
-蓧	diek
-蔋	diek
-踧	diek
-䌦	diek
-𩷎	diek
-䵂	diek
-樀	diek
-頔	diek
-梑	diek
-䊮	diek
-䨤	diek
-㹍	diek
-苖	diek
-滷	diek
-㣙	diek
-逖	thiek
-逷	thiek
-倜	thiek
-趯	thiek
-䢰	thiek
-剔	thiek	1000
-𠜓	thiek
-#詆	thiek
-惕	thiek
-䯜	thiek
-硩	thiek
-摘	thiek
-踢	thiek	1000
-䚐	thiek
-𩮜	thiek
-𤈥	thiek
-蓨	thiek
-籊	thiek
-悐	thiek
-𢞒	thiek
-𥉈	thiek
-績	tsiek	1000
-勣	tsiek
-樍	tsiek
-𪄸	tsiek
-燩	khiek
-𢶡	khiek
-𣪠	khiek
-喫	khiek
-𠿊	khiek
-𥍰	khiek
-𢿣	khiek
-𢞒	khiek
-䍊	khiek
-惄	niek
-𧖷	niek
-溺	niek
-愵	niek
-寂	ziek	1000
-𡧘	ziek
-𡧯	ziek
-𠴫	ziek
-䚐	ziek
-覓	miek
-覛	miek
-幎	miek
-幦	miek
-𧜀	miek
-䮭	miek
-糸	miek
-鼏	miek
-羃	miek	1000
-汨	miek	300
-㵋	miek
-漞	miek
-冂	miek
-䖑	miek
-蓂	miek
-𧱻	miek
-覭	miek
-䌐	miek
-𪒄	miek
-䈿	miek
-濗	miek
-𧐎	miek
-塓	miek
-甓	biek
-鷿	biek
-椑	biek
-㱸	biek
-壁	piek
-鼊	piek
-繴	piek
-廦	piek
-綼	piek
-𧲜	piek
-闃	khiuk
-䠐	khiuk
-郹	kiuk
-狊	kiuk
-鶪	kiuk
-湨	kiuk
-鼳	kiuk
-犑	kiuk
-𠋬	kiuk
-戚	tshiek	1000
-慼	tshiek	400
-𧒕	tshiek
-鼜	tshiek
-鏚	tshiek
-𪒑	tshiek
-𧠪	tshiek
-慽	tshiek	700
-𧐶	tshiek
-𦸗	tshiek
-磩	tshiek
-赥	hiek
-鬩	hiek
-𥍠	hiek
-𤄎	hiek
-𧨃	hiek
-䈪	hiek
-㤸	hiek
-𣣉	hiek
-㦦	hiek
-𥍟	hiuk
-砉	hiuk
-瞁	hiuk
-𥆛	hiuk
-狊	hiuk
-焱	hiuk
-殈	hiuk
-𣤩	thiek
-𥛚	thiek
-職	ciek	1000
-軄	ciek
-戠	ciek
-織	ciek	1000
-膱	ciek
-蟙	ciek
-𧄕	ciek
-䐈	ciek
-樴	ciek
-直	jiek	1000
-犆	jiek
-䐈	jiek
-𡸜	jiek
-力	liek	1000
-朸	liek
-屴	liek
-仂	liek
-鳨	liek
-𠢠	liek
-𣲒	liek
-𡯄	liek
-𧲡	liek
-敕	chiek	1000
-勅	chiek
-飭	chiek
-淔	chiek
-趩	chiek
-栻	chiek
-侙	chiek
-𪀦	chiek
-鷘	chiek
-恜	chiek
-慗	chiek
-遫	chiek
-荲	chiek
-㽚	chiek
-陟	ciek
-稙	ciek
-食	zhiek	1000
-蝕	zhiek	1000
-息	siek	1000
-㮩	siek
-鄎	siek
-瘜	siek
-蒠	siek
-熄	siek	1000
-𦞜	siek
-䭒	siek
-㴧	siek
-𥰝	siek
-𪄛	siek
-寔	zhiek
-湜	zhiek
-殖	zhiek	1000
-植	zhiek	1000
-埴	zhiek
-𡑠	zhiek
-㨁	zhiek
-遈	zhiek
-識	shiek	1000
-式	shiek	1000
-拭	shiek	1000
-𢂑	shiek
-軾	shiek	400
-飾	shiek	1000
-𥿮	shiek
-鉽	shiek
-烒	shiek
-𧄹	shiek
-赩	hiek
-衋	hiek
-䵱	hiek
-𥈜	hiek
-𢤋	hiek
-崱	ziek
-𡸦	ziek
-溭	ziek
-萴	ziek
-極	giek	1000
-匿	niek
-𧈟	niek
-𧏾	niek
-㥾	niek
-恧	niek
-𩺱	niek
-測	tshek	1000
-惻	tshek
-畟	tshek
-𦔎	tshek
-𡍫	tshek
-䔴	tshek
-憶	iek	1000
-億	iek	1000
-臆	iek
-肊	iek
-𠶷	iek
-繶	iek
-醷	iek
-澺	iek
-薏	iek
-𦺳	iek
-䗷	iek
-𩍖	iek
-檍	iek
-𣚍	iek
-抑	iek	1000
-𡊁	iek
-癔	iek
-色	sek	1000
-㱇	sek
-嗇	sek	1000
-𩍙	sek
-穡	sek
-#薔	sek
-轖	sek
-繬	sek
-濇	sek
-䉢	sek
-嬙	sek
-𧒗	sek
-懎	sek
-𩕡	sek
-𠢳	sek
-䩯	khiek
-殛	kiek
-㥛	kiek
-襋	kiek
-棘	kiek	1000
-亟	kiek	1000
-㻷	kiek
-悈	kiek
-𡕮	kiek
-蕀	kiek
-茍	kiek
-𧩦	kiek
-弋	yek	1000
-翊	yek
-翌	yek
-廙	yek
-黓	yek
-翼	yek	1000
-𩙺	yek
-𦏵	yek
-䴬	yek
-隿	yek
-𧃟	yek
-㚤	yek
-潩	yek
-杙	yek
-芅	yek
-㔴	yek
-𧾰	yek
-𨙒	yek
-𥡪	yek
-蛡	yek
-𤬩	yek
-𢖺	yek
-瀷	yek
-𢎀	yek
-𠥦	yek
-熼	yek
-釴	yek
-𤼌	yek
-𧑌	yek
-𦔜	yek
-䄩	yek
-𢓀	yek
-䘝	yek
-䣧	yek
-即	tsiek	1000
-卽	tsiek
-稷	tsiek
-㮨	tsiek
-㹄	tsiek
-蝍	tsiek
-楖	tsiek
-畟	tsiek
-𨂢	tsiek
-鯽	tsiek
-𤠎	tsiek
-堲	tsiek
-䐚	tsiek
-唧	tsiek
-𪃹	tsiek
-揤	tsiek
-逼	piek	1000
-偪	piek
-皕	piek
-#幅	piek
-楅	piek
-䮠	piek
-湢	piek
-䫾	piek
-㘠	piek
-皀	piek
-域	yuk	1000
-蜮	yuk
-罭	yuk
-棫	yuk
-㚜	yuk
-𪂉	yuk
-𦈸	yuk
-琙	yuk
-𪑝	yuk
-緎	yuk
-䮙	yuk
-魊	yuk
-淢	yuk
-𦱂	yuk
-洫	hiuk
-侐	hiuk
-䦗	hiuk
-閾	hiuk
-𨵨	hiuk
-𥄎	hiuk
-㰲	hiuk
-𤷇	hiuk
-𪑝	hiuk
-緎	hiuk
-𦑌	hiuk
-𠷾	hiuk
-淢	hiuk
-𧹭	hiuk
-堛	phiek
-愊	phiek
-踾	phiek
-𤗚	phiek
-𩜰	phiek
-揊	phiek
-稫	phiek
-#副	phiek	0.0001%
-畐	phiek
-䦼	phiek
-𢾇	phiek
-㽬	phiek
-疈	phiek
-稄	tsek
-𥟔	tsek
-𣅔	tsek
-𢯩	tsek
-仄	tsek	400
-昃	tsek
-㳁	tsek
-萴	tsek
-側	tsek	1000
-夨	tsek
-𠨮	tsek
-愎	biek	1000
-腷	biek
-𤐧	biek
-𥻅	biek
-𤗚	biek
-#馥	biek
-踾	biek	1000
-鶝	biek
-嶷	ngiek	1000
-薿	ngiek	1000
-㘈	ngiek	1000
-懝	ngiek	1000
-觺	ngiek	1000
-堲	ziek
-垐	ziek
-𢯩	ziek
-𡮞	ciek
-𣮊	ciek
-𢕚	ciek
-䁇	miek
-瀷	chiek
-𦔫	chiek
-德	tek	1000
-惪	tek
-𢛳	tek
-䙷	tek
-得	tek	1000
-淂	tek
-𨁽	tek
-𣌏	tek
-𠮊	tek
-則	tsek	1000
-𠟻	tsek
-𠟭	tsek
-勒	lek	1000
-肋	lek	1000
-扐	lek
-仂	lek	1000
-艻	lek
-朸	lek
-𤨕	lek
-玏	lek
-泐	lek	1000
-㔹	lek
-阞	lek
-竻	lek
-忒	thek	1000
-㧹	thek
-慝	thek
-貣	thek
-𥊸	thek
-㥂	thek
-刻	khek
-克	khek
-剋	khek
-勀	khek
-𡞢	khek
-特	dek	1000
-貣	dek
-𧈩	dek
-𧎢	dek
-樴	dek
-𤙰	dek
-棏	dek
-鴏	dek
-螣	dek
-黑	hek
-潶	hek
-㱄	hek
-墨	mek	500
-默	mek	400
-#冒	mek
-䘃	mek
-纆	mek
+碧	piek4	1000
+𪐏	ciek4
+彳	chiek4
+𤭏	chiek4
+𦳮	cioek4
+𥄎	tshioek4
+𢔠	tshioek4
+錫	siek4	1000
+析	siek4	1000
+㭊	siek4
+裼	siek4
+皙	siek4	1000
+緆	siek4
+𪎥	siek4
+蜥	siek4	1000
+菥	siek4
+淅	siek4	1000
+惁	siek4
+𧊸	siek4
+㱤	siek4
+激	kiek4	1000
+擊	kiek4	1000
+墼	kiek4
+轚	kiek4
+獥	kiek4
+㰾	kiek4
+𦼷	kiek4
+𡫀	kiek4
+鸄	kiek4
+霹	phiek4	1000
+劈	phiek4	1000
+澼	phiek4
+憵	phiek4
+䤨	phiek4
+癖	phiek4
+僻	phiek4
+靂	liek4	1000
+䟐	liek4
+酈	liek4
+癧	liek4
+轢	liek4
+鎘	liek4
+䥶	liek4
+礫	liek4	1000
+瓅	liek4
+秝	liek4
+櫪	liek4
+䍽	liek4
+櫟	liek4
+𩽏	liek4
+歷	liek4	1000
+曆	liek4	1000
+藶	liek4
+瀝	liek4	1000
+磿	liek4
+#寥	liek4
+鬲	liek4
+㽁	liek4
+蒚	liek4
+皪	liek4
+𥌮	liek4
+䍥	liek4
+躒	liek4
+䟏	liek4
+𪙽	liek4
+𤩚	liek4
+厤	liek4
+攊	liek4
+䮥	liek4
+𧙉	liek4
+䤙	liek4
+𡳸	liek4
+𦠓	liek4
+𨢌	liek4
+㔏	liek4
+𪅼	liek4
+觻	liek4
+𥽗	liek4
+擽	liek4
+濼	liek4
+蚸	liek4
+的	tiek4	1000
+#適	tiek4
+嫡	tiek4	1000
+甋	tiek4
+靮	tiek4
+鏑	tiek4
+馰	tiek4
+滴	tiek4	1000
+肑	tiek4
+#弔	tiek4
+芍	tiek4
+蹢	tiek4
+䶂	tiek4
+玓	tiek4
+樀	tiek4
+𪄱	tiek4
+𦉹	tiek4
+𥕐	tiek4
+𥐝	tiek4
+扚	tiek4
+𣂉	tiek4
+啇	tiek4
+魡	tiek4
+㣿	tiek4
+𨑩	tiek4
+杓	tiek4
+檄	yek4
+覡	yek4
+薂	yek4
+𪕯	yek4
+鸄	yek4
+獥	yek4
+椺	yek4
+䚫	yek4
+鷁	ngiek4	1000
+鶂	ngiek4	1000
+艗	ngiek4	1000
+𠩫	ngiek4	1000
+虉	ngiek4	1000
+荻	diek4
+狄	diek4	1000
+敵	diek4	1000
+籊	diek4
+翟	diek4	1000
+迪	diek4	1000
+覿	diek4
+𧠫	diek4
+笛	diek4	1000
+篴	diek4
+糴	diek4
+籴	diek4	1000
+邮	diek4
+滌	diek4	1000
+蓧	diek4
+蔋	diek4
+踧	diek4
+䌦	diek4
+𩷎	diek4
+䵂	diek4
+樀	diek4
+頔	diek4
+梑	diek4
+䊮	diek4
+䨤	diek4
+㹍	diek4
+苖	diek4
+滷	diek4
+㣙	diek4
+逖	thiek4
+逷	thiek4
+倜	thiek4
+趯	thiek4
+䢰	thiek4
+剔	thiek4	1000
+𠜓	thiek4
+#詆	thiek4
+惕	thiek4
+䯜	thiek4
+硩	thiek4
+摘	thiek4
+踢	thiek4	1000
+䚐	thiek4
+𩮜	thiek4
+𤈥	thiek4
+蓨	thiek4
+籊	thiek4
+悐	thiek4
+𢞒	thiek4
+𥉈	thiek4
+績	tsiek4	1000
+勣	tsiek4
+樍	tsiek4
+𪄸	tsiek4
+燩	khiek4
+𢶡	khiek4
+𣪠	khiek4
+喫	khiek4
+𠿊	khiek4
+𥍰	khiek4
+𢿣	khiek4
+𢞒	khiek4
+䍊	khiek4
+惄	niek4
+𧖷	niek4
+溺	niek4
+愵	niek4
+寂	ziek4	1000
+𡧘	ziek4
+𡧯	ziek4
+𠴫	ziek4
+䚐	ziek4
+覓	miek4
+覛	miek4
+幎	miek4
+幦	miek4
+𧜀	miek4
+䮭	miek4
+糸	miek4
+鼏	miek4
+羃	miek4	1000
+汨	miek4	300
+㵋	miek4
+漞	miek4
+冂	miek4
+䖑	miek4
+蓂	miek4
+𧱻	miek4
+覭	miek4
+䌐	miek4
+𪒄	miek4
+䈿	miek4
+濗	miek4
+𧐎	miek4
+塓	miek4
+甓	biek4
+鷿	biek4
+椑	biek4
+㱸	biek4
+壁	piek4
+鼊	piek4
+繴	piek4
+廦	piek4
+綼	piek4
+𧲜	piek4
+闃	khiuk4
+䠐	khiuk4
+郹	kiuk4
+狊	kiuk4
+鶪	kiuk4
+湨	kiuk4
+鼳	kiuk4
+犑	kiuk4
+𠋬	kiuk4
+戚	tshiek4	1000
+慼	tshiek4	400
+𧒕	tshiek4
+鼜	tshiek4
+鏚	tshiek4
+𪒑	tshiek4
+𧠪	tshiek4
+慽	tshiek4	700
+𧐶	tshiek4
+𦸗	tshiek4
+磩	tshiek4
+赥	hiek4
+鬩	hiek4
+𥍠	hiek4
+𤄎	hiek4
+𧨃	hiek4
+䈪	hiek4
+㤸	hiek4
+𣣉	hiek4
+㦦	hiek4
+𥍟	hiuk4
+砉	hiuk4
+瞁	hiuk4
+𥆛	hiuk4
+狊	hiuk4
+焱	hiuk4
+殈	hiuk4
+𣤩	thiek4
+𥛚	thiek4
+職	ciek4	1000
+軄	ciek4
+戠	ciek4
+織	ciek4	1000
+膱	ciek4
+蟙	ciek4
+𧄕	ciek4
+䐈	ciek4
+樴	ciek4
+直	jiek4	1000
+犆	jiek4
+䐈	jiek4
+𡸜	jiek4
+力	liek4	1000
+朸	liek4
+屴	liek4
+仂	liek4
+鳨	liek4
+𠢠	liek4
+𣲒	liek4
+𡯄	liek4
+𧲡	liek4
+敕	chiek4	1000
+勅	chiek4
+飭	chiek4
+淔	chiek4
+趩	chiek4
+栻	chiek4
+侙	chiek4
+𪀦	chiek4
+鷘	chiek4
+恜	chiek4
+慗	chiek4
+遫	chiek4
+荲	chiek4
+㽚	chiek4
+陟	ciek4
+稙	ciek4
+食	zhiek4	1000
+蝕	zhiek4	1000
+息	siek4	1000
+㮩	siek4
+鄎	siek4
+瘜	siek4
+蒠	siek4
+熄	siek4	1000
+𦞜	siek4
+䭒	siek4
+㴧	siek4
+𥰝	siek4
+𪄛	siek4
+寔	zhiek4
+湜	zhiek4
+殖	zhiek4	1000
+植	zhiek4	1000
+埴	zhiek4
+𡑠	zhiek4
+㨁	zhiek4
+遈	zhiek4
+識	shiek4	1000
+式	shiek4	1000
+拭	shiek4	1000
+𢂑	shiek4
+軾	shiek4	400
+飾	shiek4	1000
+𥿮	shiek4
+鉽	shiek4
+烒	shiek4
+𧄹	shiek4
+赩	hiek4
+衋	hiek4
+䵱	hiek4
+𥈜	hiek4
+𢤋	hiek4
+崱	ziek4
+𡸦	ziek4
+溭	ziek4
+萴	ziek4
+極	giek4	1000
+匿	niek4
+𧈟	niek4
+𧏾	niek4
+㥾	niek4
+恧	niek4
+𩺱	niek4
+測	tshek4	1000
+惻	tshek4
+畟	tshek4
+𦔎	tshek4
+𡍫	tshek4
+䔴	tshek4
+憶	iek4	1000
+億	iek4	1000
+臆	iek4
+肊	iek4
+𠶷	iek4
+繶	iek4
+醷	iek4
+澺	iek4
+薏	iek4
+𦺳	iek4
+䗷	iek4
+𩍖	iek4
+檍	iek4
+𣚍	iek4
+抑	iek4	1000
+𡊁	iek4
+癔	iek4
+色	sek4	1000
+㱇	sek4
+嗇	sek4	1000
+𩍙	sek4
+穡	sek4
+#薔	sek4
+轖	sek4
+繬	sek4
+濇	sek4
+䉢	sek4
+嬙	sek4
+𧒗	sek4
+懎	sek4
+𩕡	sek4
+𠢳	sek4
+䩯	khiek4
+殛	kiek4
+㥛	kiek4
+襋	kiek4
+棘	kiek4	1000
+亟	kiek4	1000
+㻷	kiek4
+悈	kiek4
+𡕮	kiek4
+蕀	kiek4
+茍	kiek4
+𧩦	kiek4
+弋	yek4	1000
+翊	yek4
+翌	yek4
+廙	yek4
+黓	yek4
+翼	yek4	1000
+𩙺	yek4
+𦏵	yek4
+䴬	yek4
+隿	yek4
+𧃟	yek4
+㚤	yek4
+潩	yek4
+杙	yek4
+芅	yek4
+㔴	yek4
+𧾰	yek4
+𨙒	yek4
+𥡪	yek4
+蛡	yek4
+𤬩	yek4
+𢖺	yek4
+瀷	yek4
+𢎀	yek4
+𠥦	yek4
+熼	yek4
+釴	yek4
+𤼌	yek4
+𧑌	yek4
+𦔜	yek4
+䄩	yek4
+𢓀	yek4
+䘝	yek4
+䣧	yek4
+即	tsiek4	1000
+卽	tsiek4
+稷	tsiek4
+㮨	tsiek4
+㹄	tsiek4
+蝍	tsiek4
+楖	tsiek4
+畟	tsiek4
+𨂢	tsiek4
+鯽	tsiek4
+𤠎	tsiek4
+堲	tsiek4
+䐚	tsiek4
+唧	tsiek4
+𪃹	tsiek4
+揤	tsiek4
+逼	piek4	1000
+偪	piek4
+皕	piek4
+#幅	piek4
+楅	piek4
+䮠	piek4
+湢	piek4
+䫾	piek4
+㘠	piek4
+皀	piek4
+域	yuk4	1000
+蜮	yuk4
+罭	yuk4
+棫	yuk4
+㚜	yuk4
+𪂉	yuk4
+𦈸	yuk4
+琙	yuk4
+𪑝	yuk4
+緎	yuk4
+䮙	yuk4
+魊	yuk4
+淢	yuk4
+𦱂	yuk4
+洫	hiuk4
+侐	hiuk4
+䦗	hiuk4
+閾	hiuk4
+𨵨	hiuk4
+𥄎	hiuk4
+㰲	hiuk4
+𤷇	hiuk4
+𪑝	hiuk4
+緎	hiuk4
+𦑌	hiuk4
+𠷾	hiuk4
+淢	hiuk4
+𧹭	hiuk4
+堛	phiek4
+愊	phiek4
+踾	phiek4
+𤗚	phiek4
+𩜰	phiek4
+揊	phiek4
+稫	phiek4
+#副	phiek4	0.0001%
+畐	phiek4
+䦼	phiek4
+𢾇	phiek4
+㽬	phiek4
+疈	phiek4
+稄	tsek4
+𥟔	tsek4
+𣅔	tsek4
+𢯩	tsek4
+仄	tsek4	400
+昃	tsek4
+㳁	tsek4
+萴	tsek4
+側	tsek4	1000
+夨	tsek4
+𠨮	tsek4
+愎	biek4	1000
+腷	biek4
+𤐧	biek4
+𥻅	biek4
+𤗚	biek4
+#馥	biek4
+踾	biek4	1000
+鶝	biek4
+嶷	ngiek4	1000
+薿	ngiek4	1000
+㘈	ngiek4	1000
+懝	ngiek4	1000
+觺	ngiek4	1000
+堲	ziek4
+垐	ziek4
+𢯩	ziek4
+𡮞	ciek4
+𣮊	ciek4
+𢕚	ciek4
+䁇	miek4
+瀷	chiek4
+𦔫	chiek4
+德	tek4	1000
+惪	tek4
+𢛳	tek4
+䙷	tek4
+得	tek4	1000
+淂	tek4
+𨁽	tek4
+𣌏	tek4
+𠮊	tek4
+則	tsek4	1000
+𠟻	tsek4
+𠟭	tsek4
+勒	lek4	1000
+肋	lek4	1000
+扐	lek4
+仂	lek4	1000
+艻	lek4
+朸	lek4
+𤨕	lek4
+玏	lek4
+泐	lek4	1000
+㔹	lek4
+阞	lek4
+竻	lek4
+忒	thek4	1000
+㧹	thek4
+慝	thek4
+貣	thek4
+𥊸	thek4
+㥂	thek4
+刻	khek4
+克	khek4
+剋	khek4
+勀	khek4
+𡞢	khek4
+特	dek4	1000
+貣	dek4
+𧈩	dek4
+𧎢	dek4
+樴	dek4
+𤙰	dek4
+棏	dek4
+鴏	dek4
+螣	dek4
+黑	hek4
+潶	hek4
+㱄	hek4
+墨	mek4	500
+默	mek4	400
+#冒	mek4
+䘃	mek4
+纆	mek4
 万	mek{万俟，複姓}	1%
-𢄏	mek
-艒	mek
-𡣫	mek
-䁇	mek
-䁿	mek
-𤲰	mek
-賊	zek	1000
-𧵪	zek
-鱡	zek
-鰂	zek
-蠈	zek
-𣿐	zek
-𦽒	zek
-塞	sek	1000
-𡫼	sek
-#寨	sek
-㥶	sek
-𢥛	sek
-北	pek	1000
-𧉥	pek
-菔	bek
-蔔	bek	1000
-僰	bek
-匐	bek	1000
-𠣵	bek
-踣	bek
-仆	bek	1000
-#菩	bek
-垘	bek
-䞳	bek
-䵗	bek
-𧟱	bek
-𢫯	bek
-或	wek	1000
-惑	wek	1000
-蜮	wek
-魊	wek
-𡿿	wek
-國	kuek	1000
-餩	ek
-殕	ek
-劾	ghek
-䘅	nek
-䎪	nek
-𣉘	nek
-裓	kek
-𢧧	kek
-孂	kek
-墄	tshek
-#覆	phek
-𧕡	phek
-𠣾	phek
-𢃤	huek
-𥇙	huek
-緝	tshik	1000
-葺	tshik
-諿	tshik	1000
-𧚨	tshik
-𪔪	tshik
-咠	tshik
-十	zhik	1000
-什	zhik	1000
-拾	zhik	1000
-褶	zhik
-執	cik	1000
-汁	cik	1000
-瓡	cik
-䥍	cik
-𡠗	cik
-慹	cik
-習	zik	1000
-襲	zik
-隰	zik
-鰼	zik
-騽	zik
-飁	zik
-槢	zik
-𪄶	zik
-𦸚	zik
-𥱵	zik
-䒁	zik
-褶	zik
-霫	zik
-集	zik	1000
-輯	zik	1000
-檝	zik
-亼	zik
-𠦫	zik
-𦺴	zik
-鏶	zik
-慹	zik
-箿	zik
-入	nik	1000
-廿	nik	1000
-揖	ik
-挹	ik
-溼	shik
-濕	shik	1000
-䏉	shik
-㗱	tsik
-潗	tsik
-䌖	tsik
-湒	tsik
-咠	tsik
-蓻	tsik
-𧚨	tsik
-葺	tsik
-䁒	tsik
-𥠋	tsik
-㠍	tsik
-及	gik	1000
-𨕤	gik
-𦶍	gik
-苙	gik
-䲯	gik
-笈	gik	1000
-㧀	gik
-蟄	jik	1000
-䐲	jik
-俋	jik
-㙷	jik
-㞏	jik
-譶	jik	1000
-縶	cik
-𩅀	cik
-馽	cik
-𡁉	cik
-立	lik	1000
-䶘	lik
-粒	lik	1000
-笠	lik	1000
-鴗	lik
-苙	lik
-䇐	lik
-岦	lik
-砬	lik
-急	kik	1000
-汲	kik	1000
-給	kik	1000
-伋	kik
-級	kik	1000
-芨	kik
-𦳌	kik
-㽺	kik
-彶	kik
-皀	kik
-𪀐	kik
-岌	ngik	1000
-㱞	ngik	1000
-泣	khik	1000
-㬤	khik
-湆	khik
-𩎕	sik
-卌	sik	1000
-霫	sik
-𧿅	sik
-㗩	sik
-歰	sek
-澀	sek	1000
-澁	sek
-鈒	sek
-雭	sek
-濇	sek
-㒊	sek
-翜	sek
-吸	hik	1000
-噏	hik
-歙	hik
-翕	hik
-𧬈	hik
-潝	hik
-熻	hik
-嬆	hik
-翖	hik
-𨝫	hik
-闟	hik
-𪅲	hik
-戢	tsek
-𥊬	tsek
-𧤏	tsek
-𧥄	tsek
-㗊	tsek
-蕺	tsek
-濈	tsek
-𠿠	tsek
-霵	tsek
-邑	ik
-悒	ik
-唈	ik
-裛	ik
-浥	ik
-䓃	ik
-䭂	ik
-𦶂	ik
-湁	chik
-雴	chik
-漐	chik
-煜	yik
-曄	yik
-熠	yik
-騽	yik
-熠	yik
-孴	yik
-孨	nik
-㵫	nik
-𣲷	nik
-㘝	nik
-𦮾	nik
-霵	zek
-䯂	zek
-𪀐	bik
-鵖	pik
-皀	pik
-㞚	tshek
-𡍪	tshek
-䙄	tshek
-𢕬	tshek
-卙	chik
-合	gheh	1000
-郃	gheh
-榙	gheh
-䢔	gheh
-㭘	gheh
-詥	gheh
-耠	gheh
-𡇶	gheh
-𪘁	gheh
-𦳬	gheh
-盒	gheh	1000
-閤	keh
-鴿	keh	1000
-合	keh	1000
-敆	keh
-鉿	keh
-鮯	keh
-蛤	keh	1000
-郃	keh
-#浩	keh
-匌	keh
-頜	keh
-佮	keh
-㧁	keh
-𣭝	keh
-㭘	keh
-㠷	keh
-鞈	keh
-韐	keh
-𢂷	keh
-答	teh	1000
-畣	teh
-𨅞	teh
-撘	teh	1000
-荅	teh
-褡	teh
-㜓	teh
-㾑	teh
-嗒	teh
-𤝰	teh
-㿯	teh
-㯚	teh
-趿	seh
-颯	seh
-靸	seh
-𩎕	seh
-馺	seh
-霅	seh
-卅	seh	1000
-㚫	seh
-𣬬	seh
-𢕬	seh
-鈒	seh
-沓	deh	1000
-誻	deh
-遝	deh
-㧺	deh	1000
-㭼	deh
-涾	deh
-𩣯	deh
-龖	deh
-𠉤	deh
-譶	deh
-𣝋	deh
-蹹	deh	1000
-䂿	deh
-䜚	deh
-𦂀	deh
-𦾽	deh
-𧌏	deh
-眔	deh
-錔	theh
-嚃	theh
-䓠	theh
-㛥	theh
-踏	theh	1000
-𢃕	theh
-鞜	theh
-𦑇	theh
-漯	theh
-濕	theh	800
-㹺	theh
-𦧟	theh
-䶀	theh
-#佮	theh
-䵬	theh
-𪘁	theh
-𨌭	theh
-㭼	theh
-䍝	theh
-濌	theh
-𪂌	theh
-䈋	theh
-雜	zeh	1000
-韴	zeh
-磼	zeh
-雥	zeh
-䕹	zeh
-𨅔	zeh
-䣟	zeh
-帀	tseh
-迊	tseh
-𠯗	tseh
-噆	tseh
-𣤶	tseh
-魳	tseh
-䍼	tseh
-嘁	tseh
-沞	tseh
-䞙	tseh
-拉	leh	1000
-搚	leh
-㩉	leh
-#摺	leh
-𦒆	leh
-磖	leh
-𪇹	leh
-菈	leh
-𣤊	leh
-㕇	leh
-𤛊	leh
-納	neh	1000
-䪏	neh
-蒳	neh
-軜	neh
-衲	neh
-魶	neh
-妠	neh
-㨥	neh
-溘	kheh
-𣩄	kheh
-㧁	kheh
-厒	kheh
-䆟	kheh
-匌	kheh
-歁	kheh
-姶	eh
-𤸱	eh
-罨	eh
-罯	eh
-媕	eh
-㔩	eh
-庵	eh
-𨂁	eh
-𩋊	eh
-𩇠	eh
-搕	eh
-鞥	eh
-佮	eh
-欱	heh
-㽺	heh	1000
-𣣹	heh
-㾑	heh
-𣊡	ngeh	1000
-礏	ngeh	1000
-#哈	ngeh	1000
-儑	ngeh	1000
-𡀾	ngeh	1000
-砐	ngeh	1000
-礘	ngeh	1000
-㾑	ngeh	1000
-䑥	ngeh	1000
-魥	ngeh	1000
-䟃	tsheh
-㜗	tsheh
-遪	tsheh
-唈	eh
-盍	gheh
-闔	gheh
-𨶩	gheh
-嗑	gheh
-#蓋	gheh
-𧪞	gheh
-篕	gheh
-㧁	gheh
-𨜴	gheh
-熆	gheh
-臘	laeh	1000
-臈	laeh
-𪙷	laeh
-䶘	laeh
-鑞	laeh	1000
-蠟	laeh	1000
-䗶	laeh
-擸	laeh
-𥀰	laeh
-𪇹	laeh
-搚	laeh
-𦒦	laeh
-𦅶	laeh
-邋	laeh	1000
-㿴	taeh
-耷	taeh
-搨	taeh
-搨	thaeh	1000
-㩉	taeh
-矺	taeh
-𠞈	taeh
-笚	taeh
-䓠	taeh
-褡	taeh
-𩝣	taeh
-䪚	taeh
-榻	thaeh	1000
-㯓	thaeh
-𦪙	thaeh
-毾	thaeh
-鰈	thaeh
-魼	thaeh
-鰨	thaeh	1000
-𦶑	thaeh
-傝	thaeh
-狧	thaeh
-𦧭	thaeh
-𧪦	thaeh
-𦐇	thaeh
-鞳	thaeh
-塔	thaeh	1000
-#搭	thaeh
-嗒	thaeh
-遢	thaeh	1000
-𩥑	thaeh
-𣣹	heh
-𩵢	heh
-#㽺	heh
-魶	naeh
-笝	naeh
-𩚛	naeh
-蹋	daeh	1000
-躢	daeh
-闒	daeh
-𤒻	daeh
-𧮑	daeh
-譫	daeh
-䍇	daeh
-䳴	daeh
-䈳	daeh
-𦑲	daeh
-𠎷	saeh
-𠿓	saeh
-𢶍	saeh
-卅	saeh	1000
-𨆂	saeh
-靸	saeh
-𩐅	saeh
-儑	ngeh	1000
-𥋙	ngeh	1000
-䪞	zaeh
-𢶍	zaeh
-䫦	keh
-𧪞	keh
-嗑	keh
-蓋	keh	0.0001%
-#閘	keh
-#鉀	keh
-䗘	keh
-𨜴	keh
-榼	kheh
-磕	kheh	1000
-𧛾	kheh
-㕎	kheh
-䶀	kheh
-𨍰	kheh
-鰪	eh
-盦	eh
-廅	eh
-𤸱	eh
-囃	tshaeh
-𥗭	tshaeh
-䵽	tshaeh
-砝	keh
-𪁍	keh
-譫	cieh
+𢄏	mek4
+艒	mek4
+𡣫	mek4
+䁇	mek4
+䁿	mek4
+𤲰	mek4
+賊	zek4	1000
+𧵪	zek4
+鱡	zek4
+鰂	zek4
+蠈	zek4
+𣿐	zek4
+𦽒	zek4
+塞	sek4	1000
+𡫼	sek4
+#寨	sek4
+㥶	sek4
+𢥛	sek4
+北	pek4	1000
+𧉥	pek4
+菔	bek4
+蔔	bek4	1000
+僰	bek4
+匐	bek4	1000
+𠣵	bek4
+踣	bek4
+仆	bek4	1000
+#菩	bek4
+垘	bek4
+䞳	bek4
+䵗	bek4
+𧟱	bek4
+𢫯	bek4
+或	wek4	1000
+惑	wek4	1000
+蜮	wek4
+魊	wek4
+𡿿	wek4
+國	kuek4	1000
+餩	ek4
+殕	ek4
+劾	ghek4
+䘅	nek4
+䎪	nek4
+𣉘	nek4
+裓	kek4
+𢧧	kek4
+孂	kek4
+墄	tshek4
+#覆	phek4
+𧕡	phek4
+𠣾	phek4
+𢃤	huek4
+𥇙	huek4
+緝	tshik4	1000
+葺	tshik4
+諿	tshik4	1000
+𧚨	tshik4
+𪔪	tshik4
+咠	tshik4
+十	zhik4	1000
+什	zhik4	1000
+拾	zhik4	1000
+褶	zhik4
+執	cik4	1000
+汁	cik4	1000
+瓡	cik4
+䥍	cik4
+𡠗	cik4
+慹	cik4
+習	zik4	1000
+襲	zik4
+隰	zik4
+鰼	zik4
+騽	zik4
+飁	zik4
+槢	zik4
+𪄶	zik4
+𦸚	zik4
+𥱵	zik4
+䒁	zik4
+褶	zik4
+霫	zik4
+集	zik4	1000
+輯	zik4	1000
+檝	zik4
+亼	zik4
+𠦫	zik4
+𦺴	zik4
+鏶	zik4
+慹	zik4
+箿	zik4
+入	nik4	1000
+廿	nik4	1000
+揖	ik4
+挹	ik4
+溼	shik4
+濕	shik4	1000
+䏉	shik4
+㗱	tsik4
+潗	tsik4
+䌖	tsik4
+湒	tsik4
+咠	tsik4
+蓻	tsik4
+𧚨	tsik4
+葺	tsik4
+䁒	tsik4
+𥠋	tsik4
+㠍	tsik4
+及	gik4	1000
+𨕤	gik4
+𦶍	gik4
+苙	gik4
+䲯	gik4
+笈	gik4	1000
+㧀	gik4
+蟄	jik4	1000
+䐲	jik4
+俋	jik4
+㙷	jik4
+㞏	jik4
+譶	jik4	1000
+縶	cik4
+𩅀	cik4
+馽	cik4
+𡁉	cik4
+立	lik4	1000
+䶘	lik4
+粒	lik4	1000
+笠	lik4	1000
+鴗	lik4
+苙	lik4
+䇐	lik4
+岦	lik4
+砬	lik4
+急	kik4	1000
+汲	kik4	1000
+給	kik4	1000
+伋	kik4
+級	kik4	1000
+芨	kik4
+𦳌	kik4
+㽺	kik4
+彶	kik4
+皀	kik4
+𪀐	kik4
+岌	ngik4	1000
+㱞	ngik4	1000
+泣	khik4	1000
+㬤	khik4
+湆	khik4
+𩎕	sik4
+卌	sik4	1000
+霫	sik4
+𧿅	sik4
+㗩	sik4
+歰	sek4
+澀	sek4	1000
+澁	sek4
+鈒	sek4
+雭	sek4
+濇	sek4
+㒊	sek4
+翜	sek4
+吸	hik4	1000
+噏	hik4
+歙	hik4
+翕	hik4
+𧬈	hik4
+潝	hik4
+熻	hik4
+嬆	hik4
+翖	hik4
+𨝫	hik4
+闟	hik4
+𪅲	hik4
+戢	tsek4
+𥊬	tsek4
+𧤏	tsek4
+𧥄	tsek4
+㗊	tsek4
+蕺	tsek4
+濈	tsek4
+𠿠	tsek4
+霵	tsek4
+邑	ik4
+悒	ik4
+唈	ik4
+裛	ik4
+浥	ik4
+䓃	ik4
+䭂	ik4
+𦶂	ik4
+湁	chik4
+雴	chik4
+漐	chik4
+煜	yik4
+曄	yik4
+熠	yik4
+騽	yik4
+熠	yik4
+孴	yik4
+孨	nik4
+㵫	nik4
+𣲷	nik4
+㘝	nik4
+𦮾	nik4
+霵	zek4
+䯂	zek4
+𪀐	bik4
+鵖	pik4
+皀	pik4
+㞚	tshek4
+𡍪	tshek4
+䙄	tshek4
+𢕬	tshek4
+卙	chik4
+合	gheh4	1000
+郃	gheh4
+榙	gheh4
+䢔	gheh4
+㭘	gheh4
+詥	gheh4
+耠	gheh4
+𡇶	gheh4
+𪘁	gheh4
+𦳬	gheh4
+盒	gheh4	1000
+閤	keh4
+鴿	keh4	1000
+合	keh4	1000
+敆	keh4
+鉿	keh4
+鮯	keh4
+蛤	keh4	1000
+郃	keh4
+#浩	keh4
+匌	keh4
+頜	keh4
+佮	keh4
+㧁	keh4
+𣭝	keh4
+㭘	keh4
+㠷	keh4
+鞈	keh4
+韐	keh4
+𢂷	keh4
+答	teh4	1000
+畣	teh4
+𨅞	teh4
+撘	teh4	1000
+荅	teh4
+褡	teh4
+㜓	teh4
+㾑	teh4
+嗒	teh4
+𤝰	teh4
+㿯	teh4
+㯚	teh4
+趿	seh4
+颯	seh4
+靸	seh4
+𩎕	seh4
+馺	seh4
+霅	seh4
+卅	seh4	1000
+㚫	seh4
+𣬬	seh4
+𢕬	seh4
+鈒	seh4
+沓	deh4	1000
+誻	deh4
+遝	deh4
+㧺	deh4	1000
+㭼	deh4
+涾	deh4
+𩣯	deh4
+龖	deh4
+𠉤	deh4
+譶	deh4
+𣝋	deh4
+蹹	deh4	1000
+䂿	deh4
+䜚	deh4
+𦂀	deh4
+𦾽	deh4
+𧌏	deh4
+眔	deh4
+錔	theh4
+嚃	theh4
+䓠	theh4
+㛥	theh4
+踏	theh4	1000
+𢃕	theh4
+鞜	theh4
+𦑇	theh4
+漯	theh4
+濕	theh4	800
+㹺	theh4
+𦧟	theh4
+䶀	theh4
+#佮	theh4
+䵬	theh4
+𪘁	theh4
+𨌭	theh4
+㭼	theh4
+䍝	theh4
+濌	theh4
+𪂌	theh4
+䈋	theh4
+雜	zeh4	1000
+韴	zeh4
+磼	zeh4
+雥	zeh4
+䕹	zeh4
+𨅔	zeh4
+䣟	zeh4
+帀	tseh4
+迊	tseh4
+𠯗	tseh4
+噆	tseh4
+𣤶	tseh4
+魳	tseh4
+䍼	tseh4
+嘁	tseh4
+沞	tseh4
+䞙	tseh4
+拉	leh4	1000
+搚	leh4
+㩉	leh4
+#摺	leh4
+𦒆	leh4
+磖	leh4
+𪇹	leh4
+菈	leh4
+𣤊	leh4
+㕇	leh4
+𤛊	leh4
+納	neh4	1000
+䪏	neh4
+蒳	neh4
+軜	neh4
+衲	neh4
+魶	neh4
+妠	neh4
+㨥	neh4
+溘	kheh4
+𣩄	kheh4
+㧁	kheh4
+厒	kheh4
+䆟	kheh4
+匌	kheh4
+歁	kheh4
+姶	eh4
+𤸱	eh4
+罨	eh4
+罯	eh4
+媕	eh4
+㔩	eh4
+庵	eh4
+𨂁	eh4
+𩋊	eh4
+𩇠	eh4
+搕	eh4
+鞥	eh4
+佮	eh4
+欱	heh4
+㽺	heh4	1000
+𣣹	heh4
+㾑	heh4
+𣊡	ngeh4	1000
+礏	ngeh4	1000
+#哈	ngeh4	1000
+儑	ngeh4	1000
+𡀾	ngeh4	1000
+砐	ngeh4	1000
+礘	ngeh4	1000
+㾑	ngeh4	1000
+䑥	ngeh4	1000
+魥	ngeh4	1000
+䟃	tsheh4
+㜗	tsheh4
+遪	tsheh4
+唈	eh4
+盍	gheh4
+闔	gheh4
+𨶩	gheh4
+嗑	gheh4
+#蓋	gheh4
+𧪞	gheh4
+篕	gheh4
+㧁	gheh4
+𨜴	gheh4
+熆	gheh4
+臘	laeh4	1000
+臈	laeh4
+𪙷	laeh4
+䶘	laeh4
+鑞	laeh4	1000
+蠟	laeh4	1000
+䗶	laeh4
+擸	laeh4
+𥀰	laeh4
+𪇹	laeh4
+搚	laeh4
+𦒦	laeh4
+𦅶	laeh4
+邋	laeh4	1000
+㿴	taeh4
+耷	taeh4
+搨	taeh4
+搨	thaeh4	1000
+㩉	taeh4
+矺	taeh4
+𠞈	taeh4
+笚	taeh4
+䓠	taeh4
+褡	taeh4
+𩝣	taeh4
+䪚	taeh4
+榻	thaeh4	1000
+㯓	thaeh4
+𦪙	thaeh4
+毾	thaeh4
+鰈	thaeh4
+魼	thaeh4
+鰨	thaeh4	1000
+𦶑	thaeh4
+傝	thaeh4
+狧	thaeh4
+𦧭	thaeh4
+𧪦	thaeh4
+𦐇	thaeh4
+鞳	thaeh4
+塔	thaeh4	1000
+#搭	thaeh4
+嗒	thaeh4
+遢	thaeh4	1000
+𩥑	thaeh4
+𣣹	heh4
+𩵢	heh4
+#㽺	heh4
+魶	naeh4
+笝	naeh4
+𩚛	naeh4
+蹋	daeh4	1000
+躢	daeh4
+闒	daeh4
+𤒻	daeh4
+𧮑	daeh4
+譫	daeh4
+䍇	daeh4
+䳴	daeh4
+䈳	daeh4
+𦑲	daeh4
+𠎷	saeh4
+𠿓	saeh4
+𢶍	saeh4
+卅	saeh4	1000
+𨆂	saeh4
+靸	saeh4
+𩐅	saeh4
+儑	ngeh4	1000
+𥋙	ngeh4	1000
+䪞	zaeh4
+𢶍	zaeh4
+䫦	keh4
+𧪞	keh4
+嗑	keh4
+蓋	keh4	0.0001%
+#閘	keh4
+#鉀	keh4
+䗘	keh4
+𨜴	keh4
+榼	kheh4
+磕	kheh4	1000
+𧛾	kheh4
+㕎	kheh4
+䶀	kheh4
+𨍰	kheh4
+鰪	eh4
+盦	eh4
+廅	eh4
+𤸱	eh4
+囃	tshaeh4
+𥗭	tshaeh4
+䵽	tshaeh4
+砝	keh4
+𪁍	keh4
+譫	cieh4
 葉	yeh{枝葉}	1000
-楪	yeh
-揲	yeh
-鍱	yeh
-偞	yeh
-枼	yeh
-㯿	yeh
-煠	yeh
-䈎	yeh
-殜	yeh
-接	tsieh	1000
-椄	tsieh
-睫	tsieh
-䀹	tsieh
-楫	tsieh
-檝	tsieh
-婕	tsieh
-菨	tsieh
-𣶏	tsieh
-鯜	tsieh
-䈉	tsieh
-攝	shieh	1000
-灄	shieh
+楪	yeh4
+揲	yeh4
+鍱	yeh4
+偞	yeh4
+枼	yeh4
+㯿	yeh4
+煠	yeh4
+䈎	yeh4
+殜	yeh4
+接	tsieh4	1000
+椄	tsieh4
+睫	tsieh4
+䀹	tsieh4
+楫	tsieh4
+檝	tsieh4
+婕	tsieh4
+菨	tsieh4
+𣶏	tsieh4
+鯜	tsieh4
+䈉	tsieh4
+攝	shieh4	1000
+灄	shieh4
 葉	shieh{葉縣，葉公好龍}	0.5%
-歙	shieh	300
-欇	shieh
-𥍉	shieh
-弽	shieh
-韘	shieh
-涉	zhieh	1000
-𣻣	zhieh
-欇	zhieh
-䤮	zhieh
-獵	lieh	1000
-鬣	lieh	1000
-㲱	lieh
-躐	lieh
-䁽	lieh
-𣋲	lieh
-擸	lieh
-儠	lieh
-犣	lieh
-䪉	lieh
-㼲	lieh
-䉭	lieh
-鱲	lieh
-𡂏	lieh
-𥪂	lieh
-𠠗	lieh
-#邋	lieh
-㯿	lieh
-䜲	lieh
-䃳	lieh
-巤	lieh
-獦	lieh
-捷	zieh	1000
-疌	zieh
-寁	zieh
-倢	zieh
-崨	zieh
-踕	zieh
-䌖	zieh
-誱	zieh
-䐑	jieh
-㙷	jieh
-殜	jieh
-㪑	ieh
-裛	ieh
-#腌	ieh
-𦀖	ieh
-聶	nieh
-躡	nieh
-鑷	nieh
-𤴘	nieh
-㚔	nieh
-睪	nieh
-帇	nieh
-𩣘	nieh
-籋	nieh
-䌜	nieh
-𣌍	nieh
-㸎	nieh
-踂	nieh
-𥬬	nieh
-䳖	nieh
-𣀳	nieh
-謵	chieh
-𣠞	chieh
-㚲	chieh
-詀	chieh
-䧪	chieh
-喢	chieh
-㤴	chieh
-㳧	chieh
-𦛖	chieh
-讘	nieh
-顳	nieh
-喦	nieh
-囁	nieh
-𦣀	nieh
-讋	cieh
-囁	cieh
-懾	cieh
-慴	cieh
-慹	cieh
-霅	cieh
+歙	shieh4	300
+欇	shieh4
+𥍉	shieh4
+弽	shieh4
+韘	shieh4
+涉	zhieh4	1000
+𣻣	zhieh4
+欇	zhieh4
+䤮	zhieh4
+獵	lieh4	1000
+鬣	lieh4	1000
+㲱	lieh4
+躐	lieh4
+䁽	lieh4
+𣋲	lieh4
+擸	lieh4
+儠	lieh4
+犣	lieh4
+䪉	lieh4
+㼲	lieh4
+䉭	lieh4
+鱲	lieh4
+𡂏	lieh4
+𥪂	lieh4
+𠠗	lieh4
+#邋	lieh4
+㯿	lieh4
+䜲	lieh4
+䃳	lieh4
+巤	lieh4
+獦	lieh4
+捷	zieh4	1000
+疌	zieh4
+寁	zieh4
+倢	zieh4
+崨	zieh4
+踕	zieh4
+䌖	zieh4
+誱	zieh4
+䐑	jieh4
+㙷	jieh4
+殜	jieh4
+㪑	ieh4
+裛	ieh4
+#腌	ieh4
+𦀖	ieh4
+聶	nieh4
+躡	nieh4
+鑷	nieh4
+𤴘	nieh4
+㚔	nieh4
+睪	nieh4
+帇	nieh4
+𩣘	nieh4
+籋	nieh4
+䌜	nieh4
+𣌍	nieh4
+㸎	nieh4
+踂	nieh4
+𥬬	nieh4
+䳖	nieh4
+𣀳	nieh4
+謵	chieh4
+𣠞	chieh4
+㚲	chieh4
+詀	chieh4
+䧪	chieh4
+喢	chieh4
+㤴	chieh4
+㳧	chieh4
+𦛖	chieh4
+讘	nieh4
+顳	nieh4
+喦	nieh4
+囁	nieh4
+𦣀	nieh4
+讋	cieh4
+囁	cieh4
+懾	cieh4
+慴	cieh4
+慹	cieh4
+霅	cieh4
 摺	cieh{摺疊}	1000
-𣠞	cieh
-䜆	cieh
-謺	cieh
-襵	cieh
-䝕	cieh
-妾	tshieh	1000
-緁	tshieh
-䌌	tshieh
-𠟪	tshieh
-鏶	tshieh
-淁	tshieh
-鯜	tshieh
-𣠺	tshieh
-穕	tshieh
-踥	tshieh
-鍤	chieh
-煠	chieh
-㤴	chieh
-𩂻	chieh
-䈎	chieh
-𥯥	chieh
-衱	gieh
-极	gieh
-笈	gieh	1000
-㭘	gieh
-𪀐	gieh
-輒	cieh	1000
-耴	cieh
-襵	cieh
-𦯍	cieh
-𢬴	cieh
-鮿	cieh
-㡇	cieh
-㭯	cieh
-曄	yeh
-曅	yeh
-饁	yeh
-燁	yeh
-爗	yeh
-皣	yeh
-瞱	yeh
-𤷾	khieh
-萐	saeh
-箑	saeh
-歃	saeh
-霎	saeh
-喢	saeh
-㰼	saeh
-𦀖	kieh
-鵖	kieh
-魘	ieh
-擪	ieh
-靨	ieh	1000
-嬮	ieh
-𣄉	ieh
-#厭	ieh
-𣚕	ieh
-怗	thiaeh
-帖	thiaeh
-𪔧	thiaeh
-鉆	thiaeh
-䩞	thiaeh
-貼	thiaeh	1000
-跕	thiaeh
-#蝶	thiaeh
-䑜	thiaeh
-呫	thiaeh
-㡇	thiaeh
-協	yaeh	1000
-叶	yaeh	1000
-勰	yaeh
-綊	yaeh
-挾	yaeh	1000
-俠	yaeh	1000
-𠗉	yaeh
-劦	yaeh
-𤙒	yaeh
-𢂐	yaeh
-頰	kiaeh	1000
-𩠣	kiaeh
-鋏	kiaeh
-筴	kiaeh
-梜	kiaeh
-莢	kiaeh
-蛺	kiaeh
-唊	kiaeh
-𥞵	kiaeh
-愜	khiaeh	1000
-㥦	khiaeh
-悏	khiaeh
-㾜	khiaeh
-匧	khiaeh
-篋	khiaeh
-㤲	khiaeh
-㛍	khiaeh
-牒	diaeh	1000
-喋	diaeh	1000
-蹀	diaeh	1000
-諜	diaeh	1000
-堞	diaeh
-𨈈	diaeh
-氎	diaeh
-𣯉	diaeh
-褺	diaeh
-曡	diaeh
-疊	diaeh	1000
-䥡	diaeh
-慴	diaeh
-䠟	diaeh
-㥈	diaeh
-𥷕	diaeh
-牃	diaeh
-褋	diaeh
-#墊	diaeh
-惵	diaeh
-褶	diaeh
-𨐁	diaeh
-蝶	diaeh	1000
-𠗨	diaeh
-䴑	diaeh
-揲	diaeh
-㩹	diaeh
-𪑧	diaeh
-䁋	diaeh
-𤗨	diaeh
-苶	niaeh
-埝	niaeh
-暬	niaeh
-𩐭	niaeh
-捻	niaeh	1000
-錜	niaeh
-慹	niaeh
-敜	niaeh
-#攝	niaeh
-㘨	niaeh
-籋	niaeh
-鑈	niaeh
-惗	niaeh
-𩋏	niaeh
-菍	niaeh
-燮	siaeh
-屧	siaeh
-屟	siaeh
-躞	siaeh
-韘	siaeh
-𤫉	siaeh
-𤏻	siaeh
-鞢	siaeh
-徢	siaeh
-𦔼	siaeh
-𤗈	siaeh
-蜨	siaeh
-𧕊	siaeh
-䕈	siaeh
-𡞘	siaeh
-𦩌	siaeh
-㼲	liaeh
-𪑧	liaeh
-𡂩	liaeh
-𦖩	liaeh
-聑	tiaeh
-𠲷	tiaeh
-𢬴	tiaeh
-笘	tiaeh
-#喋	tiaeh
-㝪	tiaeh
-跕	tiaeh
-䩞	tiaeh
-𧚊	tiaeh
-㑙	tiaeh
-𨓊	tiaeh
-#涉	tiaeh
-䕹	ziaeh
-浹	tsiaeh
-𠗉	tsiaeh
-㼪	tsiaeh
-弽	hiaeh
-䁋	hiaeh
-㛍	hiaeh
-偞	hiaeh
-䢡	siaeh
-洽	ghaeh
-䨐	ghaeh
-狹	ghaeh	1000
-陜	ghaeh
-陿	ghaeh
-祫	ghaeh
-峽	ghaeh
-硤	ghaeh
-𢈙	ghaeh
-𪘘	ghaeh
-𤲍	ghaeh
-烚	ghaeh
-珨	ghaeh
-䞩	ghaeh
-恰	khaeh	1000
-掐	khaeh	1000
-䁍	khaeh
-㓣	khaeh
-䶢	khaeh
-帢	khaeh
-𠕣	khaeh
-𢂿	khaeh
-㡊	khaeh
-𣁴	khaeh
-箑	zaeh
-煠	zaeh	1000
-䮢	zaeh
-渫	zaeh
-牐	zaeh	1000
-𧼰	zaeh	1000
-夾	kaeh	1000
-郟	kaeh
-筴	kaeh
-韐	kaeh
-𢂷	kaeh
-跲	kaeh
-袷	kaeh
-裌	kaeh
-䀫	kaeh
-餄	kaeh
-㿓	kaeh
-䶢	kaeh
-鵊	kaeh
-䩡	kaeh
-鞈	kaeh
-眨	tsaeh
-㞚	tsaeh
-偛	tsaeh
-䙄	tsaeh
-𥀈	tsaeh
-䛽	tsaeh
-插	tshaeh	1000
-臿	tshaeh
-疀	tshaeh
-鍤	tshaeh
-扱	tshaeh
-笈	tshaeh
-㛼	tshaeh
-㷅	tshaeh
-喢	tshaeh
-𤜯	tshaeh
-㘝	naeh
-𡤙	naeh
-㗙	naeh
-㑳	naeh
-䶎	haeh
-欱	haeh
-㰰	haeh
-敮	haeh
-霎	saeh
-歃	saeh
-箑	saeh
-䈉	saeh
-萐	saeh
-喢	saeh
-𧳛	saeh
-劄	tsaeh
-𠍹	tsaeh
-𧉫	tsaeh
-𨂁	aeh
-凹	aeh	800
-浥	aeh
-圔	aeh
-䀴	ngaeh	1000
-𥃐	tshaeh
-狎	ghaeh	700
-翈	ghaeh
-霅	ghaeh
-𠗉	ghaeh
-柙	ghaeh
-匣	ghaeh	1000
-𧆥	ghaeh
-𦾏	ghaeh
-𢘉	ghaeh
-炠	ghaeh
-笚	ghaeh
-𠗨	dzaeh
-#喋	dzaeh
-擖	dzaeh
-霅	dzaeh
-𤁳	dzaeh
-𧃹	dzaeh
-鴨	aeh	1000
-壓	aeh	1000
-庘	aeh
-䆘	aeh
-#閘	aeh
-押	aeh	1000
-甲	kaeh
-胛	kaeh
-梜	kaeh
-#押	kaeh
-𥑐	kaeh
-鉀	kaeh	1000
-玾	kaeh
-𨒇	kaeh
-𠩘	kaeh
-𩌍	kaeh
-翣	saeh
-𧲌	saeh
-啑	saeh
-帹	saeh
-翜	saeh
-䬊	saeh
-㞚	saeh
-𧻵	saeh
-呷	haeh	600
-譀	haeh	1000
-䛅	haeh
-𣢗	haeh
-業	ngieh	1000
-㸣	ngieh	1000
-鄴	ngieh	1000
-驜	ngieh	1000
-嶪	ngieh	1000
-𠟪	ngieh	1000
-䧨	ngieh	1000
-㗼	ngieh	1000
-𠄅	ngieh	1000
-𩑃	ngieh	1000
-䲜	ngieh	1000
-𢢜	ngieh	1000
-𩼋	ngieh	1000
-鸈	ngieh	1000
-澲	ngieh	1000
-脅	hieh	1000
-𣣲	hieh
-𣢩	hieh
-愶	hieh
-㢵	hieh
-嗋	hieh
-熁	hieh
-𣹩	hieh
-拹	hieh
-怯	khieh	1000
-㹤	khieh
-抾	khieh
-呿	khieh
-魥	khieh
-胠	khieh
-𠩂	khieh
-㾀	khieh
-𤴼	khieh
-劫	kieh
-衱	kieh
-袷	kieh
-蜐	kieh
-跲	kieh
-鉣	kieh
-砝	kieh
-𦀖	kieh
-䀷	kieh
-#腌	ieh
-䱒	ieh
-罨	ieh
-裛	ieh
-䎨	ieh
-殗	ieh
-㡋	ieh
-浥	ieh
-㪑	ieh
-䤶	ieh
-𩋊	ieh
-𦤡	ieh
-餣	ieh
-䁆	ieh
-殜	yeh
-𩐱	yeh
-跲	gieh
-㭘	gieh
-昅	gieh
-极	gieh
-笈	gieh	1000
-乏	vaeh	1000
+𣠞	cieh4
+䜆	cieh4
+謺	cieh4
+襵	cieh4
+䝕	cieh4
+妾	tshieh4	1000
+緁	tshieh4
+䌌	tshieh4
+𠟪	tshieh4
+鏶	tshieh4
+淁	tshieh4
+鯜	tshieh4
+𣠺	tshieh4
+穕	tshieh4
+踥	tshieh4
+鍤	chieh4
+煠	chieh4
+㤴	chieh4
+𩂻	chieh4
+䈎	chieh4
+𥯥	chieh4
+衱	gieh4
+极	gieh4
+笈	gieh4	1000
+㭘	gieh4
+𪀐	gieh4
+輒	cieh4	1000
+耴	cieh4
+襵	cieh4
+𦯍	cieh4
+𢬴	cieh4
+鮿	cieh4
+㡇	cieh4
+㭯	cieh4
+曄	yeh4
+曅	yeh4
+饁	yeh4
+燁	yeh4
+爗	yeh4
+皣	yeh4
+瞱	yeh4
+𤷾	khieh4
+萐	saeh4
+箑	saeh4
+歃	saeh4
+霎	saeh4
+喢	saeh4
+㰼	saeh4
+𦀖	kieh4
+鵖	kieh4
+魘	ieh4
+擪	ieh4
+靨	ieh4	1000
+嬮	ieh4
+𣄉	ieh4
+#厭	ieh4
+𣚕	ieh4
+怗	thiaeh4
+帖	thiaeh4
+𪔧	thiaeh4
+鉆	thiaeh4
+䩞	thiaeh4
+貼	thiaeh4	1000
+跕	thiaeh4
+#蝶	thiaeh4
+䑜	thiaeh4
+呫	thiaeh4
+㡇	thiaeh4
+協	yaeh4	1000
+叶	yaeh4	1000
+勰	yaeh4
+綊	yaeh4
+挾	yaeh4	1000
+俠	yaeh4	1000
+𠗉	yaeh4
+劦	yaeh4
+𤙒	yaeh4
+𢂐	yaeh4
+頰	kiaeh4	1000
+𩠣	kiaeh4
+鋏	kiaeh4
+筴	kiaeh4
+梜	kiaeh4
+莢	kiaeh4
+蛺	kiaeh4
+唊	kiaeh4
+𥞵	kiaeh4
+愜	khiaeh4	1000
+㥦	khiaeh4
+悏	khiaeh4
+㾜	khiaeh4
+匧	khiaeh4
+篋	khiaeh4
+㤲	khiaeh4
+㛍	khiaeh4
+牒	diaeh4	1000
+喋	diaeh4	1000
+蹀	diaeh4	1000
+諜	diaeh4	1000
+堞	diaeh4
+𨈈	diaeh4
+氎	diaeh4
+𣯉	diaeh4
+褺	diaeh4
+曡	diaeh4
+疊	diaeh4	1000
+䥡	diaeh4
+慴	diaeh4
+䠟	diaeh4
+㥈	diaeh4
+𥷕	diaeh4
+牃	diaeh4
+褋	diaeh4
+#墊	diaeh4
+惵	diaeh4
+褶	diaeh4
+𨐁	diaeh4
+蝶	diaeh4	1000
+𠗨	diaeh4
+䴑	diaeh4
+揲	diaeh4
+㩹	diaeh4
+𪑧	diaeh4
+䁋	diaeh4
+𤗨	diaeh4
+苶	niaeh4
+埝	niaeh4
+暬	niaeh4
+𩐭	niaeh4
+捻	niaeh4	1000
+錜	niaeh4
+慹	niaeh4
+敜	niaeh4
+#攝	niaeh4
+㘨	niaeh4
+籋	niaeh4
+鑈	niaeh4
+惗	niaeh4
+𩋏	niaeh4
+菍	niaeh4
+燮	siaeh4
+屧	siaeh4
+屟	siaeh4
+躞	siaeh4
+韘	siaeh4
+𤫉	siaeh4
+𤏻	siaeh4
+鞢	siaeh4
+徢	siaeh4
+𦔼	siaeh4
+𤗈	siaeh4
+蜨	siaeh4
+𧕊	siaeh4
+䕈	siaeh4
+𡞘	siaeh4
+𦩌	siaeh4
+㼲	liaeh4
+𪑧	liaeh4
+𡂩	liaeh4
+𦖩	liaeh4
+聑	tiaeh4
+𠲷	tiaeh4
+𢬴	tiaeh4
+笘	tiaeh4
+#喋	tiaeh4
+㝪	tiaeh4
+跕	tiaeh4
+䩞	tiaeh4
+𧚊	tiaeh4
+㑙	tiaeh4
+𨓊	tiaeh4
+#涉	tiaeh4
+䕹	ziaeh4
+浹	tsiaeh4
+𠗉	tsiaeh4
+㼪	tsiaeh4
+弽	hiaeh4
+䁋	hiaeh4
+㛍	hiaeh4
+偞	hiaeh4
+䢡	siaeh4
+洽	ghaeh4
+䨐	ghaeh4
+狹	ghaeh4	1000
+陜	ghaeh4
+陿	ghaeh4
+祫	ghaeh4
+峽	ghaeh4
+硤	ghaeh4
+𢈙	ghaeh4
+𪘘	ghaeh4
+𤲍	ghaeh4
+烚	ghaeh4
+珨	ghaeh4
+䞩	ghaeh4
+恰	khaeh4	1000
+掐	khaeh4	1000
+䁍	khaeh4
+㓣	khaeh4
+䶢	khaeh4
+帢	khaeh4
+𠕣	khaeh4
+𢂿	khaeh4
+㡊	khaeh4
+𣁴	khaeh4
+箑	zaeh4
+煠	zaeh4	1000
+䮢	zaeh4
+渫	zaeh4
+牐	zaeh4	1000
+𧼰	zaeh4	1000
+夾	kaeh4	1000
+郟	kaeh4
+筴	kaeh4
+韐	kaeh4
+𢂷	kaeh4
+跲	kaeh4
+袷	kaeh4
+裌	kaeh4
+䀫	kaeh4
+餄	kaeh4
+㿓	kaeh4
+䶢	kaeh4
+鵊	kaeh4
+䩡	kaeh4
+鞈	kaeh4
+眨	tsaeh4
+㞚	tsaeh4
+偛	tsaeh4
+䙄	tsaeh4
+𥀈	tsaeh4
+䛽	tsaeh4
+插	tshaeh4	1000
+臿	tshaeh4
+疀	tshaeh4
+鍤	tshaeh4
+扱	tshaeh4
+笈	tshaeh4
+㛼	tshaeh4
+㷅	tshaeh4
+喢	tshaeh4
+𤜯	tshaeh4
+㘝	naeh4
+𡤙	naeh4
+㗙	naeh4
+㑳	naeh4
+䶎	haeh4
+欱	haeh4
+㰰	haeh4
+敮	haeh4
+霎	saeh4
+歃	saeh4
+箑	saeh4
+䈉	saeh4
+萐	saeh4
+喢	saeh4
+𧳛	saeh4
+劄	tsaeh4
+𠍹	tsaeh4
+𧉫	tsaeh4
+𨂁	aeh4
+凹	aeh4	800
+浥	aeh4
+圔	aeh4
+䀴	ngaeh4	1000
+𥃐	tshaeh4
+狎	ghaeh4	700
+翈	ghaeh4
+霅	ghaeh4
+𠗉	ghaeh4
+柙	ghaeh4
+匣	ghaeh4	1000
+𧆥	ghaeh4
+𦾏	ghaeh4
+𢘉	ghaeh4
+炠	ghaeh4
+笚	ghaeh4
+𠗨	dzaeh4
+#喋	dzaeh4
+擖	dzaeh4
+霅	dzaeh4
+𤁳	dzaeh4
+𧃹	dzaeh4
+鴨	aeh4	1000
+壓	aeh4	1000
+庘	aeh4
+䆘	aeh4
+#閘	aeh4
+押	aeh4	1000
+甲	kaeh4
+胛	kaeh4
+梜	kaeh4
+#押	kaeh4
+𥑐	kaeh4
+鉀	kaeh4	1000
+玾	kaeh4
+𨒇	kaeh4
+𠩘	kaeh4
+𩌍	kaeh4
+翣	saeh4
+𧲌	saeh4
+啑	saeh4
+帹	saeh4
+翜	saeh4
+䬊	saeh4
+㞚	saeh4
+𧻵	saeh4
+呷	haeh4	600
+譀	haeh4	1000
+䛅	haeh4
+𣢗	haeh4
+業	ngieh4	1000
+㸣	ngieh4	1000
+鄴	ngieh4	1000
+驜	ngieh4	1000
+嶪	ngieh4	1000
+𠟪	ngieh4	1000
+䧨	ngieh4	1000
+㗼	ngieh4	1000
+𠄅	ngieh4	1000
+𩑃	ngieh4	1000
+䲜	ngieh4	1000
+𢢜	ngieh4	1000
+𩼋	ngieh4	1000
+鸈	ngieh4	1000
+澲	ngieh4	1000
+脅	hieh4	1000
+𣣲	hieh4
+𣢩	hieh4
+愶	hieh4
+㢵	hieh4
+嗋	hieh4
+熁	hieh4
+𣹩	hieh4
+拹	hieh4
+怯	khieh4	1000
+㹤	khieh4
+抾	khieh4
+呿	khieh4
+魥	khieh4
+胠	khieh4
+𠩂	khieh4
+㾀	khieh4
+𤴼	khieh4
+劫	kieh4
+衱	kieh4
+袷	kieh4
+蜐	kieh4
+跲	kieh4
+鉣	kieh4
+砝	kieh4
+𦀖	kieh4
+䀷	kieh4
+#腌	ieh4
+䱒	ieh4
+罨	ieh4
+裛	ieh4
+䎨	ieh4
+殗	ieh4
+㡋	ieh4
+浥	ieh4
+㪑	ieh4
+䤶	ieh4
+𩋊	ieh4
+𦤡	ieh4
+餣	ieh4
+䁆	ieh4
+殜	yeh4
+𩐱	yeh4
+跲	gieh4
+㭘	gieh4
+昅	gieh4
+极	gieh4
+笈	gieh4	1000
+乏	vaeh4	1000
 泛	vaeh{肥皂泛；泡沫}	100
-姂	vaeh
-法	faeh	1000
-灋	faeh	1000
-𥎰	faeh
-猲	khieh
-姂	khieh
-䎎	nieh
-𣹵	nieh
-𡷝	nieh
-𦑣	chieh
+姂	vaeh4
+法	faeh4	1000
+灋	faeh4	1000
+𥎰	faeh4
+猲	khieh4
+姂	khieh4
+䎎	nieh4
+𣹵	nieh4
+𡷝	nieh4
+𦑣	chieh4
 鉛	khae1	1000
 碰	bang3	1000
 碰	phang3	1000
 歪	hua1	1000
-夾	gaeh	1000
-軋	gaeh	1000
+夾	gaeh4	1000
+軋	gaeh4	1000
 #可	ak{一般疑問句虛詞}	10
-阿	ak
+阿	ak4
 嶴	au3
 扷	au3
 爿	bae1
@@ -27312,7 +27312,7 @@ M̌	m2
 𡉑	da3	1000
 䈆	da3
 颱	dai1	1000
-場	dak
+場	dak4
 䛻	doeng3
 珶	di3
 糰	doe1
@@ -27322,7 +27322,7 @@ M̌	m2
 挭	gang1
 搞	gao2	1000
 螯	gao1
-搿	geh
+搿	geh4
 #鉅	gei3
 佷	geng2
 何	gha1	100
@@ -27336,40 +27336,40 @@ M̌	m2
 侾	hao1
 蔻	heu3
 𦸅	heu3
-怴	hioeh
+怴	hioeh4
 伙	hou2	1000
 甩	huae2	1000
-淴	huek
+淴	huek4
 #幺	iau1
 懨	ie3
-𢺴	iuik
+𢺴	iuik4
 隘	ka3
 庎	ka3
 襉	kae2
 餃	kao2	400
-亇	keh
+亇	keh4
 #卡	kho2
 砍	khe2
 囥	khong3
 捆	khueng2
 睏	khueng3
-擴	khuok
-#搛	kiaeh
+擴	khuok4
+#搛	kiaeh4
 捐	kioe1
-括	kuaeh
-颳	kuaeh
+括	kuaeh4
+颳	kuaeh4
 崑	kueng1	1000
 棍	kueng3	1000
 在	lai2	1000
 #在	lai3
-攔	laeh	1000
-喇	laeh	1000
+攔	laeh4	1000
+喇	laeh4	1000
 㟹	lau1
 憦	lau3
 佬	lau2	1000
 咾	lau2	1000
 擂	lei3
-垃	leh	1000
+垃	leh4	1000
 疁	leu1
 俐	li3
 莉	li3
@@ -27377,7 +27377,7 @@ M̌	m2
 㟹	liao1
 謰	lie1
 琉	lieu1
-率	liuik
+率	liuik4
 埨	liuing2
 㫰	long3
 玀	lou1
@@ -27406,18 +27406,18 @@ M̌	m2
 #㟹	liau1
 莉	li3
 酶	mei1
-潑	phoeh
-率	liuik
+潑	phoeh4
+率	liuik4
 艿	na2
 錶	piau2
-侄	jik
+侄	jik4
 痧	so1
 颱	tshy1
 鱔	zhie2
 鏾	siae3
 埨	liuing2
 #刨	bau1
-颳	kuaeh
+颳	kuaeh4
 姉	tsy2
 捆	khueng2
 綁	pong2
@@ -27429,22 +27429,22 @@ M̌	m2
 珺	giuing3
 #砍	khe3
 睏	khueng3	1000	1000
-擴	khuok
+擴	khuok4
 #崑	kueng1
-#喇	laeh
-垃	leh	1000
+#喇	laeh4
+垃	leh4	1000
 琉	lieu1
 撸	lu1	1000
 濾	li3	1000
 #癌	ngae1	1000
 妞	nieu2
-叭	phaeh
-撇	phiaeh
+叭	phaeh4
+撇	phiaeh4
 屄	pi1
 毴	pi1
-𤉤	piaeh
+𤉤	piaeh4
 菠	pou1
-圾	seh
+圾	seh4
 芯	sing1
 粗	tshu1	1000
 #污	u3
@@ -27456,14 +27456,14 @@ M̌	m2
 枾	zy2
 臟	zong3
 #齣	tshy1
-擱	kok
+擱	kok4
 搾	tso3
-㛫	siek
+㛫	siek4
 掭	thiae3
-𢫭	niuk
+𢫭	niuk4
 爊	au1
 煉	liae3
-紥	tsaeh
+紥	tsaeh4
 榫	siuing2
 呆	mei1	10%
 籽	tsy2
@@ -27494,11 +27494,11 @@ M̌	m2
 壩	po3
 搬	poe1
 錛	peng1
-缽	poeh
+缽	poeh4
 砒	phi1
 秘	pi3
-鱉	pieh
-掰	pak
+鱉	pieh4
+掰	pak4
 騙	phie3
 飰	vae3
 滮	bieu1
@@ -27529,7 +27529,7 @@ M̌	m2
 墱	teng3
 戥	teng2
 粜	thiao3
-戳	chiok
+戳	chiok4
 苐	di1
 蒂	ti3
 疔	tieng1
@@ -27538,9 +27538,9 @@ M̌	m2
 鷻	doe1
 躲	tou2
 躱	tou2
-扼	ak
-軛	ak
-醱	phoeh
+扼	ak4
+軛	ak4
+醱	phoeh4
 瘋	fung1
 緐	vie1
 緐	boe1
@@ -27551,7 +27551,7 @@ M̌	m2
 峰	fung1
 湗	fung3
 葡	bu1
-礡	bok
+礡	bok4
 #咐	pu3
 袝	bu3
 埠	bu3
@@ -27561,7 +27561,7 @@ M̌	m2
 趕	koe2
 銲	ghoe3
 飦	kie1
-讝	tsaeh
+讝	tsaeh4
 糕	kau1
 稿	kau2
 睾	kau1
@@ -27574,8 +27574,8 @@ M̌	m2
 暭	ghau2
 皓	ghau2
 吿	kau3
-吿	kuk
-敋	kak
+吿	kuk4
+敋	kak4
 衮	kueng2
 滚	kueng2
 嗡	ung1
@@ -27584,12 +27584,12 @@ M̌	m2
 骷	khu1
 蝴	wu1
 熔	yung1
-峪	kuk
+峪	kuk4
 窩	ou1
 萵	ou1
 筷	khua3
-决	hioeh
-决	kioeh
+决	hioeh4
+决	kioeh4
 鑵	kuoe3
 #捱	ngo1
 雟	wi1
@@ -27597,26 +27597,26 @@ M̌	m2
 藱	kuei1
 癱	thae1
 盖	ka3
-瞌	kheh
-寉	wuk
+瞌	kheh4
+寉	wuk4
 享	hiang2
 烹	phang1
 嘩	huo1
 蛔	wei1
 湣	ming2
 乩	ki1
-卪	tsiaeh
-鶺	tsiek
+卪	tsiaeh4
+鶺	tsiek4
 彑	ki3
-擦	tshaeh
+擦	tshaeh4
 傢	ko1
-岬	kaeh
+岬	kaeh4
 賺	dzae3
 灠	lae2
 尷	kae1
 韊	lae1
 撊	ghae2
-葜	khaeh
+葜	khaeh4
 搇	khing3
 撳	khing3
 觔	king1
@@ -27625,17 +27625,17 @@ M̌	m2
 勾	keu1
 翑	giu1
 颶	giu3
-橛	gioeh
+橛	gioeh4
 群	giuing1
 裙	giuing1
 烤	khau2
 拷	khau2
 銬	khau3
-殼	khok
-勊	khek
+殼	khok4
+勊	khek4
 筘	kheu3
 綑	khueng2
-辣	laeh
+辣	laeh4
 嫘	liu1
 洡	lei3
 蒞	li3
@@ -27644,7 +27644,7 @@ M̌	m2
 躪	ling3
 欞	lieng1
 另	lieng3
-圥	luk
+圥	luk4
 壟	lung2
 瘺	leu3
 灶	tsau3
@@ -27654,8 +27654,8 @@ M̌	m2
 牦	mau1
 耗	hau3
 閿	meng1
-冖	miek
-冪	miek
+冖	miek4
+冪	miek4
 暋	ming2
 饃	mou1
 摹	mu1
@@ -27666,14 +27666,14 @@ M̌	m2
 硇	nao1
 褦	nai3
 溯	su3
-鱷	ngok	1000
-拆	tshak
-蝷	liek
+鱷	ngok4	1000
+拆	tshak4
+蝷	liek4
 搗	tau2
 擃	nong2
 拿	no1
 蟛	bang1
-鴄	phik
+鴄	phik4
 #票	phiau1
 票	phiau3
 賠	bei1
@@ -27697,7 +27697,7 @@ M̌	m2
 坍	thae1
 冗	niung2
 壡	yu3
-撒	saeh
+撒	saeh4
 蟮	zhie2
 淌	thong2
 倘	thong2
@@ -27708,7 +27708,7 @@ M̌	m2
 墈	khe3
 茌	zy1
 屜	thi3
-碟	diaeh
+碟	diaeh4
 婿	si3	1000
 耍	so2
 閂	sae1	1000
@@ -27716,12 +27716,12 @@ M̌	m2
 瀟	siao1
 鏽	sieu3
 鴕	dou1
-塌	thaeh
-溻	thaeh
+塌	thaeh4
+溻	thaeh4
 忐	the2
 淘	dau1
 祹	dau1
-忑	thek
+忑	thek4
 舔	thiae2
 餂	thiae2
 梚	mae2
@@ -27729,14 +27729,14 @@ M̌	m2
 #歪	huo1
 謊	huong2
 虻	mang1
-卼	nguek	1000
+卼	nguek4	1000
 溦	mi1
 擓	khua1
 瘟	ueng1
 玫	mei1
 卥	si1
 浠	hi1
-晰	siek
+晰	siek4
 蓰	sai2
 韯	sie1
 嫻	ghae1
@@ -27752,9 +27752,9 @@ M̌	m2
 銹	sieu3
 糯	nou3
 蠕	niu1
-蘖	ngieh	1000
-孽	ngieh	1000
-糵	ngieh	1000
+蘖	ngieh4	1000
+孽	ngieh4	1000
+糵	ngieh4	1000
 勲	hiuing1
 憳	the2
 覀	o3
@@ -27767,8 +27767,8 @@ M̌	m2
 徭	yau1
 爺	ya1
 迤	yi2
-拽	yeh
-挖	uaeh
+拽	yeh4
+挖	uaeh4
 襶	tai3
 玳	dai3
 甙	dai3
@@ -27786,15 +27786,15 @@ M̌	m2
 碗	uoe2
 魂	weng1
 兖	yoe2
-匝	tseh
-咂	tseh
+匝	tseh4
+咂	tseh4
 皂	zau2
-鍘	zaeh
+鍘	zaeh4
 掂	tiae1
 嫜	ciang1
 肇	jiau2
-托	thok
-乇	tsak
+托	thok4
+乇	tsak4
 扯	chio2
 煮	cy2
 幀	tsang3
@@ -27822,32 +27822,32 @@ M̌	m2
 児	ng1	1000
 ㄦ	ng1	1000
 癌	ngae1	1000
-鶴	ngok	1000
+鶴	ngok4	1000
 伲	ni1
 妮	ni1
 廿	niae3
 念	niae3
-捏	niaeh
-捻	niaeh
+捏	niaeh4
+捻	niaeh4
 妞	nieu1
-掿	niok
+掿	niok4
 囡	noe1{實爲nhoe1}
 掗	o3
 唩	ou1
-叭	phaeh
+叭	phaeh4
 𠜱	phi1
-撇	phiaeh
+撇	phiaeh4
 奤	phoe1
-潑	phoeh
+潑	phoeh4
 潽	phu1
 屄	pi1
-𤉤	pieh
-膊	pok
+𤉤	pieh4
+膊	pok4
 綁	pong2
 菠	pou1
-𥈊	saeh
+𥈊	saeh4
 𢜶	sau3
-圾	seh
+圾	seh4
 恜	shy3
 侙	shy3
 尿	siu1
@@ -27857,25 +27857,25 @@ M̌	m2
 芯	sing1
 閯	so3
 痧	so1
-𢝉	teh
-𡍲	teh
-搭	teh
+𢝉	teh4
+𡍲	teh4
+搭	teh4
 𨂞	thae3
 奤	thai1
 氽	theng2
 㪗	theu2
 嗲	tia2
-厔	tik
+厔	tik4
 囝	tsai2
 笡	tshia3
 𢳍	tshie1
-輯	tshik
+輯	tshik4
 汆	tshoe1
 #姊	tsi2
 姉	tsi2
-𧉆	tsik
+𧉆	tsik4
 腈	tsieng1
-厾	tuk
+厾	tuk4
 污	u1
 摀	u1
 熓	u2
@@ -27884,7 +27884,7 @@ M̌	m2
 #餵	iu3
 齆	ung3
 搲	uo1
-#𧼱	vek
+#𧼱	vek4
 烷	woe1
 鬍	wu1
 氧	yang2
@@ -27893,7 +27893,7 @@ M̌	m2
 𤵥	zau1
 嚐	zhiang1
 鱔	zhie2
-侄	zhik
+侄	zhik4
 枾	zy2
 鱭	zi2
 塮	zia3
@@ -27904,20 +27904,20 @@ M̌	m2
 啦	la1
 嗎	mo3
 嘛	ma1
-麼	mek	10%
+麼	mek4	10%
 吧	va1
 #啥	sa3
 #啥	shio3
 咗	tsou1
-昰	dik
+昰	dik4
 #箇	ko3
 #系	ghei3
 爸	pa1
 媽	ma1{也讀作mha1}
-#這	tsek
+#這	tsek4
 #她	tha1
 肥	bi1
-縛	bok
+縛	bok4
 防	bong1
 齣	chiuik{一齣戲}
 𠏕	hiau3
@@ -27938,22 +27938,22 @@ M̌	m2
 伏	bu3{伏小雞}
 馮	bung1{僅用作姓氏}
 鳳	bung3
-隻	tsak
-尺	tshak
-赤	tshak
-斥	tshak
-蚇	tshak
-敕	tshak
-勅	tshak
-彳	tshak
+隻	tsak4
+尺	tshak4
+赤	tshak4
+斥	tshak4
+蚇	tshak4
+敕	tshak4
+勅	tshak4
+彳	tshak4
 沱	da3
 坦	dae3{草坦；平地}
 #㴬	dza3
 爭	dzang1
 #蕩	dang2
-𢫭	niok
+𢫭	niok4
 塲	dang2
-#場	dak
+#場	dak4
 帉	feng3
 峧	gao3
 #絞	gao2
@@ -27963,16 +27963,16 @@ M̌	m2
 #勁	gieng3
 躿	gong3
 #㽘	gong3
-擱	kok
+擱	kok4
 跍	gu1
 聵	guei3
 鱟	heu3
-噱	yok
-噱	hiok
-甩	huaeh
+噱	yok4
+噱	hiok4
+甩	huaeh4
 椅	iu2	1%
-擲	dzak
-#個	kek
+擲	dzak4
+#個	kek4
 可	kha2{{一般疑問句虛詞}	100
 #檻	khae3
 窘	khiuing2
@@ -28000,14 +28000,14 @@ M̌	m2
 閻	ngie1	1000
 閆	ye1
 #娛	ng1	1000
-#褐	oeh
+#褐	oeh4
 跛	pa2
 #褒	peu2
 破	pha3
 庇	phi3
 弛	sa1
 駛	sa2
-柵	sak
+柵	sak4
 死	si2{死人；北部吳語口語音}	1%
 嫷	siu3
 多	ta1	400
@@ -28018,10 +28018,10 @@ M̌	m2
 鬚	su1
 盛	zang3
 査	zo1
-塑	suk
-閘	zaeh
+塑	suk4
+閘	zaeh4
 #粜	thiau3
-籴	diek
+籴	diek4
 飰	vae2
 
 ###

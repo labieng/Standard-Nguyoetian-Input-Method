@@ -23,11 +23,11 @@
 #	* opencc - 開放中文轉換
 #		 http://code.google.com/p/opencc/
 #
-# 版本號：24.7.15
+# 版本號：26.12.07
 
 ---
 name: zioephieng.singgiuchy2
-version:	"2024.7.15"
+version:	"2026.12.07"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -827,7 +827,7 @@ use_preset_vocabulary: true
 	
 	
 無樂	mu1 ngao3
-弗樂	fek ngao3
+弗樂	fek4 ngao3
 
 	
 	

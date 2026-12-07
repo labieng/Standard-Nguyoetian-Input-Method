@@ -23,11 +23,11 @@
 #	* opencc - 開放中文轉換
 #		 http://code.google.com/p/opencc/
 #
-# 版本號：24.6.19
+# 版本號：26.12.07
 
 ---
 name: zioephieng.singgiuchy1.dict.yaml
-version:	"2024.6.19"
+version:	"2026.12.07"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -68,7 +68,7 @@ use_preset_vocabulary: true
 出蛟	
 	
 落雪	
-奪雪	doeng3 sioeh
+奪雪	doeng3 sioeh4
 	
 	
 	
