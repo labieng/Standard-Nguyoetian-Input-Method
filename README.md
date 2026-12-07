@@ -8,3 +8,5 @@ Rime版本適用於Windows、macOS搭Linux操作系統；iRime版本適用於iOS
 Rime: https://github.com/rime
 #
 iRime: https://github.com/jimmy54/iRime-Resource/tree/master
+#
+Rime 繪文字: https://github.com/rime/rime-emoji
