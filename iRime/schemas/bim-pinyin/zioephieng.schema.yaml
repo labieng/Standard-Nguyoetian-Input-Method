@@ -32,17 +32,14 @@ switches:
     states: [漢字, 洋文]
   - options: [ noop, variants_hk, trad_tw, simplification ]
     states: [ 傳統漢字, 香港傳統漢字, 臺灣傳統漢字, 大陆简化汉字 ]
-    # 修改下行，改變預設用字 [0, 1, 2, 3 --> 對應上表]
-    # Edit the following line to change the default character style
-    #    [0 = OpenCC Traditional Chinese; 1 = Hong Kong TC; 2 = Taiwan TC; 3 = Mainland Simplified Chinese]
-    # Or remove to remember user setting
-    
   - name: full_shape
     states: [半角, 全角]
-    
   - name: ascii_punct
     states: [ 。，, ．， ]
     reset: 0
+  - name: emoji_suggestion
+    reset: 1
+    states: [ "🈚️", "🈶️" ]
     
 style:
   antialias_mode: default
@@ -79,11 +76,11 @@ engine:
     - punct_translator
     - script_translator@luna_pinyin
     - reverse_lookup_translator
-    
   filters:
     - simplifier@variants_hk
     - simplifier@trad_tw
     - simplifier
+    - simplifier@emoji_suggestion
     - uniquifier
     - reverse_lookup_filter@zioephieng_reverse_lookup
 
@@ -280,3 +277,8 @@ recognizer:
     punct: "^/([0-9]0?|[A-Za-z]+)$"
     luna_pinyin: "^q[a-z']*$"
     stroke: "^x[hspnz]*$"
+    
+emoji_suggestion:
+  opencc_config: emoji.json
+  option_name: emoji_suggestion
+  tips: all
