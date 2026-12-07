@@ -6,7 +6,7 @@
 schema:
   schema_id: zioephieng
   name: 標準吳語
-  version: "2026.12.06" 
+  version: "2026.12.07" 
   description: |
     標準吳語輸入灋（2026.12.07）
     拼法替用字參考標準吳語方案
@@ -100,25 +100,26 @@ speller:
     - erase/^0$/
     - "xform/'//"
     
-    # 1. 聲調字母替代（保留原本帶數字1234的編碼為最高優先級）
+    # 1. 聲調字母轉換（1234 轉 q/x/r/qq）
     - "derive/1/q/"
     - "derive/2/x/"
     - "derive/3/r/"
-    - "derive/^([A-Za-z]*[kh])4$/$1qq/"
+    - "derive/^([A-Za-z]*[kh])4$/$1qq/" # q=1平聲；x=2上聲；r=3去聲；qq=4入聲
+    - "derive/^([A-Za-z]*[kh])4$/$1q/"  # 讓入聲字在僅鍵入單個 q（如 mekq）時也能提前顯示候選字
     
-    # 2. 無調全拼派生（讓不打聲調也能出字，但優先級低於帶調全拼）
+    # 2. 無調全拼派生（例如 ma2 -> ma, ni2 -> ni, ngi3 -> ngi）
     - derive/^([A-Za-z]+)([nghk]{0,2})([1-4qxr]{0,2})(\{.*\})?$/$1$2/
-    
-    # 3. 聲母簡拼（限制只對「不帶調」的純字母進行簡拼，防止帶調輸入時匹配到詞組簡拼）
-    - abbrev/^([ptkgszc]h)[a-z]+$/$1/
-    - abbrev/^(tsh)[a-z]+$/$1/
-    - abbrev/^(ts)[a-z]+$/$1/
-    - abbrev/^(dz)[a-z]+$/$1/
-    - abbrev/^(ng)[a-z]+$/$1/
+
+    # 3. 多字母聲母與 m/n 開頭音節派生
+    - derive/^([ptkgszc]h).+$/$1/
+    - derive/^(tsh).+$/$1/
+    - derive/^(ts).+$/$1/
+    - derive/^(dz).+$/$1/
+    - derive/^(ng).+$/$1/
+    - derive/^([mn]).+$/$1/
+
+    # 4. 單字母首字母簡拼
     - abbrev/^([a-z])[a-z]+$/$1/
-    
-    # 4. m/n 獨立音節共存
-    - derive/^([mn])[a-z]+$/$1/
 
     #- derive/^w/ghu/ #dict.yaml #字開頭個ghu/w弗分 
     #- derive/wu$/ghu/ #dict.yaml #字開頭個ghu/w弗分
@@ -197,6 +198,41 @@ translator:
   enable_user_dict: true
   # 提高精準全拼單字的權重，避免高頻詞組在精準輸入時搶佔第一位
   spelling_hints: 10
+  comment_format:
+    - xform/([aeiou])(ng|n|l)([123])/$1$3$2/
+    - xform/([aeo])([iu])([123])/$1$3$2/
+    - xform/([aeo])([uo])([123])/$1$3$2/
+    - xform/([aeo])([aeo])([123])/$1$3$2/
+    - xform/a1/ā/
+    - xform/a2/ǎ/
+    - xform/a3/á/
+    - xform/e1/ē/
+    - xform/e2/ě/
+    - xform/e3/é/
+    - xform/o1/ō/
+    - xform/o2/ǒ/
+    - xform/o3/ó/
+    - xform/i1/ī/
+    - xform/i2/ǐ/
+    - xform/i3/í/
+    - xform/u1/ū/
+    - xform/u2/ǔ/
+    - xform/u3/ú/
+    - xform/y1/ȳ/
+    - xform/y2/y̌/
+    - xform/y3/ý/
+    - xform/ng1/n̄g/
+    - xform/ng2/ňg/
+    - xform/ng3/ńg/
+    - xform/m1/m̄/
+    - xform/m2/m̌/
+    - xform/m3/ḿ/
+    - xform/n1/n̄/
+    - xform/n2/ň/
+    - xform/n3/ń/
+    # 隱藏入聲字後方的 4，並補上一個肉眼看不見的零寬空格（防止因與輸入碼完全相同而被 Rime 自動隱藏）
+    - "xform/([kh])4\\b/$1\u200B/"
+    - "xform/[;']/-/"
   preedit_format: &tone
     - xform/([aeiou])(ng|n|l)([123])/$1$3$2/
     - xform/([aeo])([iu])([123])/$1$3$2/
@@ -225,12 +261,11 @@ translator:
     - xform/ng3/ńg/
     - xform/m1/m̄/
     - xform/m2/m̌/
-    - xform/m3/ḿ/
+    - xform/m3/ḿ/
     - xform/n1/n̄/
     - xform/n2/ň/
     - xform/n3/ń/
     - "xform/[;']/-/"
-  comment_format: *tone
 
 luna_pinyin:
   tag: luna_pinyin
