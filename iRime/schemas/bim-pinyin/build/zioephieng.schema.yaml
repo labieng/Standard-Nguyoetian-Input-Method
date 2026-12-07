@@ -94,36 +94,31 @@ speller:
     # abbrev  - 簡拼（出字優先級傍前兩組低）
     # fuzz    - 略拼（衹用在組詞，弗出單字）
     # xlit    - 變換（適合大量个一對一變換）
-    
     # erase   - 刪除
+    
     - erase/^xx$/
     - erase/^0$/
     - "xform/'//"
     
-    # 1. 聲調字母轉換（1234 轉 q/x/r/qq）
+    # 1. 聲調字母替代（保留原本帶數字1234的編碼為最高優先級）
     - "derive/1/q/"
     - "derive/2/x/"
     - "derive/3/r/"
-    - "derive/^([A-Za-z]*[kh])4$/$1qq/" # q=1平聲；x=2上聲；r=3去聲；qq=4入聲
+    - "derive/^([A-Za-z]*[kh])4$/$1qq/"
     
-    # 2. 統一去除所有聲調（1-4, q, x, r）與大括號備註，產生純無調拼音（如 ciek4 -> ciek, mek4 -> mek）
+    # 2. 無調全拼派生（讓不打聲調也能出字，但優先級低於帶調全拼）
     - derive/^([A-Za-z]+)([nghk]{0,2})([1-4qxr]{0,2})(\{.*\})?$/$1$2/
     
-    # 3. 雙拼/多字母聲母（改用 derive 提高優先級，確保打 dz、ch、tsh 等只出單字，不被雙字縮寫干擾）
-    - derive/^([ptkgszc]h).+$/$1/
-    - derive/^(tsh).+$/$1/
-    - derive/^(ts).+$/$1/
-    - derive/^(dz).+$/$1/
-    - derive/^(ng).+$/$1/
+    # 3. 聲母簡拼（限制只對「不帶調」的純字母進行簡拼，防止帶調輸入時匹配到詞組簡拼）
+    - abbrev/^([ptkgszc]h)[a-z]+$/$1/
+    - abbrev/^(tsh)[a-z]+$/$1/
+    - abbrev/^(ts)[a-z]+$/$1/
+    - abbrev/^(dz)[a-z]+$/$1/
+    - abbrev/^(ng)[a-z]+$/$1/
+    - abbrev/^([a-z])[a-z]+$/$1/
     
-    # 4. 單字母首字母簡拼（讓 ciek -> c, mek -> m，使輸入 cm 能組出 ciek4 mek4）
-    - abbrev/^([a-z]).+$/$1/
-    
-    # 5. m/n 獨立音節與聲母共存處理
-    - derive/^([mn]).+$/$1/
-    
-    # 5. m/n 獨立音節與聲母共存處理
-    - derive/^([mn]).+$/$1/
+    # 4. m/n 獨立音節共存
+    - derive/^([mn])[a-z]+$/$1/
 
     #- derive/^w/ghu/ #dict.yaml #字開頭個ghu/w弗分 
     #- derive/wu$/ghu/ #dict.yaml #字開頭個ghu/w弗分
@@ -198,7 +193,10 @@ speller:
 
 translator:
   dictionary: zioephieng
-  spelling_hints: 8
+  enable_sentence: true
+  enable_user_dict: true
+  # 提高精準全拼單字的權重，避免高頻詞組在精準輸入時搶佔第一位
+  spelling_hints: 10
   preedit_format: &tone
     - xform/([aeiou])(ng|n|l)([123])/$1$3$2/
     - xform/([aeo])([iu])([123])/$1$3$2/
@@ -279,6 +277,6 @@ recognizer:
     stroke: "^x[hspnz]*$"
     
 emoji_suggestion:
-  opencc_config: emoji.json
+  opencc_config: ngu_emoji.json
   option_name: emoji_suggestion
   tips: all
