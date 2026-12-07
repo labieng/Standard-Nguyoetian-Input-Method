@@ -23,11 +23,11 @@
 #	* opencc - 開放中文轉換
 #		 http://code.google.com/p/opencc/
 #
-# 版本號：26.2.26
+# 版本號：26.12.07
 
 ---
 name: zioephieng.zhianghai
-version:	"2026.02.26"
+version:	"2026.12.07"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -571,7 +571,7 @@ A貨	ei1 hou3
 虧本	
 用空	
 進分	tsing3 feng1
-肉裏分	niuk li2 feng1
+肉裏分	niuk4 li2 feng1
 拆份頭	
 除帽子	
 出還	
@@ -826,7 +826,7 @@ SPA	sy1 pa1
 寄賣行	
 當店	
 典當	
-劃衣莊	wak i1 tsong1
+劃衣莊	wak4 i1 tsong1
 押頭店	
 小押店	
 娘舅家	
@@ -2978,8 +2978,8 @@ USB	yeu1 ae1 sy1 bi1
 金手指	
 閃存	
 谷歌翻譯	
-DeepL	di1 phek e1 lek
-生成式AI	sang1 zhieng1 shiek ei1 ai1
+DeepL	di1 phek4 e1 lek4
+生成式AI	sang1 zhieng1 shiek4 ei1 ai1
 解山河機器人	
 	
 #2.教學	
@@ -3259,7 +3259,7 @@ DeepL	di1 phek e1 lek
 汗馬夾	
 背褡	
 汗衫	
-T恤衫	thi1 siuik sae1
+T恤衫	thi1 siuik4 sae1
 襯衫	
 襯裏短衫	
 襯裏衫褲	
@@ -4614,7 +4614,7 @@ A字裙	ei1 zy3 giuing1
 鹹鴨蛋	
 鴨肫	
 鴨肫乾	
-鴨膀	aeh pong2
+鴨膀	aeh4 pong2
 醬鴨	
 鴨頭頸	
 時件	
@@ -5059,7 +5059,7 @@ A字裙	ei1 zy3 giuing1
 攤頭小喫	
 黑暗料理	
 彭浦一炸	
-220辣肉麵	liang2 liang2 lieng1 laeh niuk miae3
+220辣肉麵	liang2 liang2 lieng1 laeh4 niuk4 miae3
 辣肉麵	
 洋快餐	
 自助餐	
@@ -5930,8 +5930,8 @@ A字裙	ei1 zy3 giuing1
 驗涴	
 量血壓	
 拍片子	
-照X光	ciau3 ae1 khek sy1 kuong1
-拍X光片	phak ae1 khek sy1 kuong1 phiae3
+照X光	ciau3 ae1 khek4 sy1 kuong1
+拍X光片	phak4 ae1 khek4 sy1 kuong1 phiae3
 藥罐頭	
 藥粉	
 藥箱	
@@ -6096,7 +6096,7 @@ A字裙	ei1 zy3 giuing1
 做三朝	
 滿月	
 做滿月	
-一百朝	ik pak ciau1
+一百朝	ik4 pak4 ciau1
 小月生	
 大月生	
 一記歲	
@@ -7568,7 +7568,7 @@ A字裙	ei1 zy3 giuing1
 白梨瓜	
 解放瓜	
 平湖西瓜	
-8424	paeh sy3 liang2 sy3
+8424	paeh4 sy3 liang2 sy3
 網瓜	
 青皮白玉瓜	
 馬鈴浜瓜	
@@ -8090,8 +8090,8 @@ A字裙	ei1 zy3 giuing1
 包車夫	
 車模	
 手藝人	
-靠色	khau3 sek
-Coser	khau3 sek
+靠色	khau3 sek4
+Coser	khau3 sek4
 匠人	
 木匠	
 泥水木作	
@@ -9225,7 +9225,7 @@ PK	phi1 khei1
 將光郎頭	
 將煞	
 打車	
-劃象	wak ziang2
+劃象	wak4 ziang2
 上象	
 飛象	
 撐士	
@@ -9236,7 +9236,7 @@ PK	phi1 khei1
 和棋	
 搓麻將	
 搓麻將牌	
-學習144號文件	ghok zik ik pak sy3 zhik sy3 ghau3 meng1 gie2
+學習144號文件	ghok4 zik4 ik4 pak4 sy3 zhik4 sy3 ghau3 meng1 gie2
 砌墻頭	
 築方城	
 碰和	
@@ -9276,7 +9276,7 @@ PK	phi1 khei1
 打撲克	
 打派司	
 打老K	tang2 lau2 khei1
-學習54號文件	ghok zik ngu2 zhik sy3 ghau3 meng1 gie2
+學習54號文件	ghok4 zik4 ngu2 zhik4 sy3 ghau3 meng1 gie2
 撲克牌	
 紅桃	
 草花	
@@ -9771,7 +9771,7 @@ AA制	ei1 ei1 ci3
 #6.交往事宜	
 	
 事體	
-一個K司	ik keh khei1 sy1
+一個K司	ik4 keh4 khei1 sy1
 方向	
 沒方向	
 無方向	
@@ -10482,12 +10482,12 @@ AA制	ei1 ei1 ci3
 箇個然	
 箇然介	
 實能	
-是然	zek neng1
+是然	zek4 neng1
 是介	
 實蓋	
-是箇然	zek geh neng1
-是箇然	zy2 geh neng1
-是箇然	zy2 keh neng1
+是箇然	zek4 geh4 neng1
+是箇然	zy2 geh4 neng1
+是箇然	zy2 keh4 neng1
 實個能	
 箇然	
 箇然樣子	
@@ -10513,8 +10513,8 @@ AA制	ei1 ei1 ci3
 昰昶	
 昰昶裏	
 昰段辰光	
-昰然	dik neng1
-昰然介	dik neng1 ka3
+昰然	dik4 neng1
+昰然介	dik4 neng1 ka3
 昰個然	
 昰然樣子	
 昰排	
@@ -11749,8 +11749,8 @@ AA制	ei1 ei1 ci3
 #2.表象	
 	
 
-戾轉	liaeh cioe2
-戾轉著	liaeh cioe2 dzy1
+戾轉	liaeh4 cioe2
+戾轉著	liaeh4 cioe2 dzy1
 #□	#ɕi53
 	
 人頭興	
@@ -12224,7 +12224,7 @@ AA制	ei1 ei1 ci3
 喫弗連牽	
 做弗連牽	
 冤枉	
-合算	keh soe3
+合算	keh4 soe3
 稀奇	
 危險	
 著力	
@@ -12290,7 +12290,7 @@ AA制	ei1 ei1 ci3
 牽勻	
 跟腳	
 落拓	
-落魄	lok thok
+落魄	lok4 thok4
 作孽	
 罪過	
 罪過相	
@@ -12339,7 +12339,7 @@ AA制	ei1 ei1 ci3
 黴黰氣	
 黴黰	
 	
-空奯奯	khung1 huoeh huoeh
+空奯奯	khung1 huoeh4 huoeh4
 	
 丁倒	
 像樣	
@@ -13175,7 +13175,7 @@ AA制	ei1 ei1 ci3
 老茄三千	
 老卵級格	
 木知木覺	
-木而覺著	muk ni1 kok dzy1
+木而覺著	muk4 ni1 kok4 dzy1
 木裏木嘓	
 烏七八糟	
 烏裏買裏	
@@ -13187,7 +13187,7 @@ AA制	ei1 ei1 ci3
 囉裏八蘇	
 極裏極呴	
 稀裏糊塗	
-挖著挖掐	uaeh dzy1 uaeh khaeh
+挖著挖掐	uaeh4 dzy1 uaeh4 khaeh4
 花裏花綠	
 煞死煞活	
 麥克麥克	
@@ -13414,7 +13414,7 @@ AA制	ei1 ei1 ci3
 捩斷脫	
 捩斷爻	
 捩乾	
-捩轉著	liaeh cioe2 dzy1
+捩轉著	liaeh4 cioe2 dzy1
 	
 牚牢	
 牚飽	
@@ -13546,8 +13546,8 @@ AA制	ei1 ei1 ci3
 	
 擲骰子	
 
-光脫	kuong3 thoeh
-光脫	kuong3 theh
+光脫	kuong3 thoeh4
+光脫	kuong3 theh4
 光埲塵	kuong3 bung2 jing1
 光塳塵	kuong3 bung1 jing1
 光光看	kuong3 kuong3 khoe3
@@ -13732,17 +13732,17 @@ AA制	ei1 ei1 ci3
 閛僵	
 
 硬碰硬	ngang3 bang3 ngang3
-碰著	bang3 jiak
-碰碰額角頭	bang3 bang3 ngak kok deu1
+碰著	bang3 jiak4
+碰碰額角頭	bang3 bang3 ngak4 kok4 deu1
 硬閛硬	
 碰門	bang3 meng1
-一碰	ik bang3
+一碰	ik4 bang3
 
-摑出去	guak chiuik khei3
+摑出去	guak4 chiuik4 khei3
 摑著	
-摑竹竿	guak ciuk koe1
-摑㫰衣裳竹竿	guak long3 i1 zhiang1 ciuk koe1
-摑笐竿	guak ghong3 koe1
+摑竹竿	guak4 ciuk4 koe1
+摑㫰衣裳竹竿	guak4 long3 i1 zhiang1 ciuk4 koe1
+摑笐竿	guak4 ghong3 koe1
 
 䌟小辮子	
 䌟繩子	
@@ -14110,8 +14110,8 @@ AA制	ei1 ei1 ci3
 蕩開	dong3 khai1
 蕩馬路	dong3 mo2 lu3
 蕩東蕩西	dong3 tung1 dong3 si1
-蕩孛相	dong3 bek siang2
-一蕩	ik dong3
+蕩孛相	dong3 bek4 siang2
+一蕩	ik4 dong3
 盪一盪	
 蕩鞦韆	
 蕩秋千	
@@ -14183,13 +14183,13 @@ AA制	ei1 ei1 ci3
 脫腳	
 	
 尥倒	liao3 tau2
-一腳尥倒	ik kiak liao3 tau2
-一腳尦倒	ik kiak liao3 tau2
+一腳尥倒	ik4 kiak4 liao3 tau2
+一腳尦倒	ik4 kiak4 liao3 tau2
 尦倒	liao3 tau2
 	
-折腳折手	zhieh kiak zhieh shieu2
-折腳	zhieh kiak
-折手	zhieh shieu2	
+折腳折手	zhieh4 kiak4 zhieh4 shieu2
+折腳	zhieh4 kiak4
+折手	zhieh4 shieu2	
 	
 跳浜	
 跳浜浜	
@@ -14581,7 +14581,7 @@ AA制	ei1 ei1 ci3
 摜殺	
 坐臀中	
 拾鈔票	
-著冷	jiak lang2
+著冷	jiak4 lang2
 	
 釁起來	
 皮膚上釁起來	
@@ -14614,12 +14614,12 @@ AA制	ei1 ei1 ci3
 睏一寣	
 睏失寣	
 睏落寣	
-著寣	jiak huek
+著寣	jiak4 huek4
 落寣	
 睏夢頭裏	
 朝天睏	
 合扑睏	
-睏著寣	khueng3 jiak huek
+睏著寣	khueng3 jiak4 huek4
 搭棚睏	
 	
 覺著	
@@ -14681,9 +14681,9 @@ AA制	ei1 ei1 ci3
 赤屁股	
 出屁股	
 精赤仔	
-精赤著	tsieng1 tshak dzy1
-赤卵	tshak loe2
-赤卵赤膊	tshak loe2 tshak pok
+精赤著	tsieng1 tshak4 dzy1
+赤卵	tshak4 loe2
+赤卵赤膊	tshak4 loe2 tshak4 pok4
 走光	tseu2 kuong1
 #□跤	#bəʔ11 kɔ23/bəʔ22 kɔ53
 勃交	
@@ -14701,7 +14701,7 @@ AA制	ei1 ei1 ci3
 畫地圖	
 跑馬	
 見紅	
-摸卵	mok loe2
+摸卵	mok4 loe2
 搓卵	tshou1 loe2
 蠻卵	mae1 loe2
 戳屄	
@@ -14789,36 +14789,36 @@ AA制	ei1 ei1 ci3
 碰壁	
 
 㕐下來	sia3 gho3 lai1
-㕐落來	sia3 lok lai1
+㕐落來	sia3 lok4 lai1
 
-著在	ciak lai2
-著衣裳	ciak i1 zhiang1
-著衣	ciak i1
-著襪子	ciak maeh tsy2
-著襪	ciak maeh
-著鞋	ciak gha1
-著鞋子	ciak gha1 tsy2
-著象棋	ciak ziang2 gi1
+著在	ciak4 lai2
+著衣裳	ciak4 i1 zhiang1
+著衣	ciak4 i1
+著襪子	ciak4 maeh4 tsy2
+著襪	ciak4 maeh4
+著鞋	ciak4 gha1
+著鞋子	ciak4 gha1 tsy2
+著象棋	ciak4 ziang2 gi1
 
-猜著	tshai1 jiak
-刺著	tshy3 jiak
-上弗著天	zhiang3 fek jiak thiae1
-上弗著天	zhiang3 vek jiak thiae1
-下弗著地	gho2 fek jiak di3
-下弗著地	gho2 vek jiak di3
-火著	hou2 jiak
-脫籠著	thoeh lung1 ciak
+猜著	tshai1 jiak4
+刺著	tshy3 jiak4
+上弗著天	zhiang3 fek4 jiak4 thiae1
+上弗著天	zhiang3 vek4 jiak4 thiae1
+下弗著地	gho2 fek4 jiak4 di3
+下弗著地	gho2 vek4 jiak4 di3
+火著	hou2 jiak4
+脫籠著	thoeh4 lung1 ciak4
 迸傷	
 迸傷脫	
 摒傷	
 摒傷脫	
 屏傷	pieng2 shiang1
-屏傷脫	pieng2 shiang1 thoeh
-屏傷脫	pieng2 shiang1 theh
+屏傷脫	pieng2 shiang1 thoeh4
+屏傷脫	pieng2 shiang1 theh4
 #□	#kͪE34
 #□著一隻烏青塊	
 #□壞脫	
-厥倒	kioeh tau2
+厥倒	kioeh4 tau2
 厥過去	
 	
 𩑦殺	
@@ -14840,8 +14840,8 @@ AA制	ei1 ei1 ci3
 擺弓架	
 拆身體	
 摒弗牢	
-屏弗牢	pieng2 fek lau1
-屏弗牢	pieng2 vek lau1
+屏弗牢	pieng2 fek4 lau1
+屏弗牢	pieng2 vek4 lau1
 頂弗牢	
 	
 搖幾搖幾	
@@ -14857,8 +14857,8 @@ AA制	ei1 ei1 ci3
 #出空身體	
 	
 候上去	gheu3 zhiang2 khei3
-候弗著	gheu3 fek jiak
-候弗著	gheu3 vek jiak
+候弗著	gheu3 fek4 jiak4
+候弗著	gheu3 vek4 jiak4
 候準足	
 	
 𨒃在	
@@ -14922,17 +14922,17 @@ AA制	ei1 ei1 ci3
 	
 來上	lai1 zhiang2
 上上下下	zhiang3 zhiang3 gho2 gho2
-上上落落	zhiang2 zhiang2 lok lok
-弗上	fek zhiang2
-弗上	vek zhiang2
+上上落落	zhiang2 zhiang2 lok4 lok4
+弗上	fek4 zhiang2
+弗上	vek4 zhiang2
 下去	gho3 khei3
 落去	
 做下去	tsou3 gho3 khei3
 做落去	
-上弗上	zhiang2 fek zhiang2
-上弗上	zhiang2 vek zhiang2
-下弗下	gho3 fek gho3
-下弗下	gho3 vek gho3
+上弗上	zhiang2 fek4 zhiang2
+上弗上	zhiang2 vek4 zhiang2
+下弗下	gho3 fek4 gho3
+下弗下	gho3 vek4 gho3
 落弗落	
 抄近路	
 遠兜轉	
@@ -15080,9 +15080,9 @@ AA制	ei1 ei1 ci3
 擺句言話	
 出說話	
 出言話	
-衝得出	chiung1 tek chiuik
-衝弗出	chiung1 fek chiuik
-衝弗出	chiung1 vek chiuik
+衝得出	chiung1 tek4 chiuik4
+衝弗出	chiung1 fek4 chiuik4
+衝弗出	chiung1 vek4 chiuik4
 講大弗出	
 	
 告訴	
@@ -15126,8 +15126,8 @@ AA制	ei1 ei1 ci3
 弗領笨	
 	
 難爲	nae1 yu1
-難爲脫	nae1 yu1 thoeh
-難爲脫	nae1 yu1 theh
+難爲脫	nae1 yu1 thoeh4
+難爲脫	nae1 yu1 theh4
 費神思	
 拆神思	
 轉念頭	
@@ -15214,7 +15214,7 @@ AA制	ei1 ei1 ci3
 收進	
 	
 𢴳風	
-著水	ciak shiu2
+著水	ciak4 shiu2
 	
 對鑲	
 鑲冷水	
@@ -15249,11 +15249,11 @@ AA制	ei1 ei1 ci3
 牮正	
 
 攋開	la3 khai1
-攋著	la3 jiak
+攋著	la3 jiak4
 
-灠著	le3 jiak
+灠著	le3 jiak4
 
-累得	liu3 tek
+累得	liu3 tek4
 	
 鍃一隻洞	
 	
@@ -15486,9 +15486,9 @@ AA制	ei1 ei1 ci3
 上心	zhiang2 sing1
 動氣	
 憑良心	
-犯著	vae2 jiak
-犯弗著	vae2 fek jiak
-犯弗著	vae2 vek jiak
+犯著	vae2 jiak4
+犯弗著	vae2 fek4 jiak4
+犯弗著	vae2 vek4 jiak4
 	
 嫌比	
 嫌之	
@@ -15501,7 +15501,7 @@ AA制	ei1 ei1 ci3
 稱你	
 好算算	
 得知	
-碰著䰡佬	bang3 jiak chik lau2
+碰著䰡佬	bang3 jiak4 chik4 lau2
 差板	tsho1 pae2
 統扯	thung2 chio2
 出頭	
@@ -15521,7 +15521,7 @@ AA制	ei1 ei1 ci3
 #□	#tͪin
 #挺	
 
-臨著	ling1 jiak
+臨著	ling1 jiak4
 臨到	
 照顧	
 	
@@ -15532,10 +15532,10 @@ AA制	ei1 ei1 ci3
 薦人	
 
 空罷	khung3 ba2
-空著	khung3 jiak
+空著	khung3 jiak4
 空著	khung3 dzy1
-空出來	khung3 chiuik lai1
-空得來	khung3 tek lai1
+空出來	khung3 chiuik4 lai1
+空得來	khung3 tek4 lai1
 落脫	
 	
 拺脫	
@@ -15580,7 +15580,7 @@ AA制	ei1 ei1 ci3
 碰巧	bang3 khao2
 欺負	khi1 veu2
 對弗攏頭	
-出空	chiuik khung1
+出空	chiuik4 khung1
 出脫	
 出檔	
 出彩	
@@ -15598,12 +15598,12 @@ AA制	ei1 ei1 ci3
 端正好罷	
 端正好著	
 解剛	ka2 kong1
-解剛脫	ka2 kong1 theh
-解剛脫	ka2 kong1 thoeh
+解剛脫	ka2 kong1 theh4
+解剛脫	ka2 kong1 thoeh4
 搞定	
 開尺	
 有經緯	
-著色	ciak sek
+著色	ciak4 sek4
 插檔	
 收梢	
 收篷	
@@ -15627,20 +15627,20 @@ AA制	ei1 ei1 ci3
 秀罷一把	
 撟照會	
 搭脫	
-搭得著	teh tek jiak
+搭得著	teh4 tek4 jiak4
 	
 捱辰光	
 捱到	
-挨著	a2 jiak
-挨弗	a2 fek
-挨弗	a2 vek
+挨著	a2 jiak4
+挨弗	a2 fek4
+挨弗	a2 vek4
 
 挨過來	a2 kou3 lai1
 	
 候候	
 候在許	
 候在居	
-候著	gheu3 jiak
+候著	gheu3 jiak4
 	
 骾骾叫	
 骾牢	
@@ -15672,8 +15672,8 @@ AA制	ei1 ei1 ci3
 隑脫	
 失風	
 脫空	
-弗著落	fek jiak lok
-弗著落	vek jiak lok
+弗著落	fek4 jiak4 lok4
+弗著落	vek4 jiak4 lok4
 弗是好路道	
 失撇	
 老鬼失撇	
@@ -15693,7 +15693,7 @@ AA制	ei1 ei1 ci3
 弄點	
 弄渧	
 弄眼	
-弄得著	lung3 tek jiak
+弄得著	lung3 tek4 jiak4
 弄過去	
 	
 來一客	
@@ -15724,7 +15724,7 @@ AA制	ei1 ei1 ci3
 管賬	
 弗管賬	
 作道	
-著港	jiak kong2
+著港	jiak4 kong2
 煞癢	
 煞癮	
 刮散	
@@ -15787,8 +15787,8 @@ AA制	ei1 ei1 ci3
 
 拖到	
 	
-奪脫	doeh thoeh
-奪脫	doeh theh
+奪脫	doeh4 thoeh4
+奪脫	doeh4 theh4
 奪在	
 奪在許	
 奪在居	
@@ -15816,7 +15816,7 @@ AA制	ei1 ei1 ci3
 搭牢在	
 
 彈棉花	dae1 mie1 huo1
-彈得	dae1 tek
+彈得	dae1 tek4
 
 𢯰𢯰乾	
 𢯰乾	
@@ -15942,7 +15942,7 @@ AA制	ei1 ei1 ci3
 #□起來	
 	
 爁到	
-爁著	lae2 jiak
+爁著	lae2 jiak4
 	
 灼緊著	
 	
@@ -16067,7 +16067,7 @@ AA制	ei1 ei1 ci3
 	
 光著	kuong1 dzy1
 光滿	kuong1 moe2
-光足	kuong1 tsiuk
+光足	kuong1 tsiuk4
 	
 澥脫	
 澥個	
@@ -16125,8 +16125,8 @@ AA制	ei1 ei1 ci3
 弗著	
 弗得弗然	
 
-用弗著	yung3 fek jiak
-用弗著	yung3 fek ciak
+用弗著	yung3 fek4 jiak4
+用弗著	yung3 fek4 ciak4
 
 使得	
 未了	
@@ -16777,10 +16777,10 @@ AA制	ei1 ei1 ci3
 弗上檯面	
 弗大弗小	
 弗死弗活	
-弗著弗落	fek jiak fek lok
+弗著弗落	fek4 jiak4 fek4 lok4
 弗尷弗尬	
 天下世界	
-天長日久	thiae1 jiang1 nik kieu2
+天長日久	thiae1 jiang1 nik4 kieu2
 天地良心	
 天差地遣	
 無天野地	
@@ -16795,9 +16795,9 @@ AA制	ei1 ei1 ci3
 五虛六腫	
 少有少見	
 少有出見	
-日長世久	nik jiang1 shi3 kieu2
-日長夜大	nik ciang2 ya3 dou3
-日長夜長	nik ciang2 ya3 ciang2
+日長世久	nik4 jiang1 shi3 kieu2
+日長夜大	nik4 ciang2 ya3 dou3
+日長夜長	nik4 ciang2 ya3 ciang2
 見笑大方	
 牛頭馬面	
 毛手毛腳	
@@ -16817,7 +16817,7 @@ AA制	ei1 ei1 ci3
 甩叮甩咚	
 正門正路	
 正行正經	
-號腸拍肚	ghau1 jiang1 phak du2
+號腸拍肚	ghau1 jiang1 phak4 du2
 打擦邊球	
 平碰三響	
 軋姐妹淘	
@@ -16917,8 +16917,8 @@ AA制	ei1 ei1 ci3
 忙手忙腳	
 當頭灌腳	
 當耳邊風	
-當著弗實	tong1 jiak fek zhik
-當著弗實	tong1 jiak vek zhik
+當著弗實	tong1 jiak4 fek4 zhik4
+當著弗實	tong1 jiak4 vek4 zhik4
 汗毛淋淋	
 安心樂意	
 尋孔討氣	
@@ -16944,7 +16944,7 @@ AA制	ei1 ei1 ci3
 紅顏綠色	
 扭頭厾頸	
 扭頭齾頸	
-遠七長八	yoe2 tshik jiang1 paeh
+遠七長八	yoe2 tshik4 jiang1 paeh4
 遠開一眼	
 遠兜遠轉	
 撫牆摸壁	
@@ -16978,8 +16978,8 @@ AA制	ei1 ei1 ci3
 無事無端	
 無啥話頭	
 無要無緊	
-無著無落	mu1 jiak mu1 lok
-無著無落	m1 jiak m1 lok
+無著無落	mu1 jiak4 mu1 lok4
+無著無落	m1 jiak4 m1 lok4
 亂話三千	
 亂說亂話	
 坐冷板凳	
@@ -17152,7 +17152,7 @@ AA制	ei1 ei1 ci3
 眼睛一䀹	
 懸筆揮揮	
 野頭野腦	
-啥個煩著	sa1 keh vae1 jiak
+啥個煩著	sa1 keh4 vae1 jiak4
 𤖼手𤖼腳	
 做大頭夢	
 做腔做勢	
@@ -17161,7 +17161,7 @@ AA制	ei1 ei1 ci3
 腳高腳低	
 脫頭落腳	
 旋轉碌轉	
-著連襠褲	ciak lie1 tong1 khu3
+著連襠褲	ciak4 lie1 tong1 khu3
 粗手粗腳	
 清水光湯	
 混天糊塗	
@@ -17323,7 +17323,7 @@ AA制	ei1 ei1 ci3
 日光搭火光	
 水火弗饒人	
 長線放遠鶴	jiang1 sie3 fong3 yoe2 yau3
-長得很抱歉	jiang1 tek gheng2 bau2 khiae3
+長得很抱歉	jiang1 tek4 gheng2 bau2 khiae3
 長病無孝子	jiang1 bieng3 mu1 hao3 tsy2
 長病無孝子	jiang1 bieng3 m1 hao3 tsy2
 弗是生意經	
@@ -17378,9 +17378,9 @@ AA制	ei1 ei1 ci3
 扯足順風旗	
 摀搞百頁結	
 花無百日紅	
-兩頭弗著港	liang2 deu1 fek jiak kong2
-兩頭弗著落	liang2 deu1 fek jiak lok
-兩面弗著實	liang2 mie3 fek jiak zhik
+兩頭弗著港	liang2 deu1 fek4 jiak4 kong2
+兩頭弗著落	liang2 deu1 fek4 jiak4 lok4
+兩面弗著實	liang2 mie3 fek4 jiak4 zhik4
 兩眼墨黜黑	
 來得去弗得	
 無馬狗牽犁	
@@ -17405,8 +17405,8 @@ AA制	ei1 ei1 ci3
 雨落天留客	
 賣狗皮膏藥	
 乖乖弄底冬	
-和氣弗折本	ghou1 khi3 fek zhieh peng2
-和氣弗折本	ghou1 khi3 vek zhieh peng2
+和氣弗折本	ghou1 khi3 fek4 zhieh4 peng2
+和氣弗折本	ghou1 khi3 vek4 zhieh4 peng2
 貪心喫白粥	
 狗眼看人輕	
 寶貝肉心肝	
@@ -17479,7 +17479,7 @@ AA制	ei1 ei1 ci3
 瞎纏三官經	
 路極無君子	
 碰鼻頭轉彎	
-碰著䰡佬了	bang3 jiak chik lau2 liao2
+碰著䰡佬了	bang3 jiak4 chik4 lau2 liao2
 像電線木頭	
 像煞有介事	
 敲橡皮圖章	
@@ -17502,7 +17502,7 @@ AA制	ei1 ei1 ci3
 一心弗好兩用	
 一心孬兩用	
 一動不如一靜	
-一是一二是二	ik zy2 ik ni3 zy2 ni3
+一是一二是二	ik4 zy2 ik4 ni3 zy2 ni3
 一客弗煩兩主	
 一拳來一腳去	
 一遭生兩遭熟	
@@ -17524,7 +17524,7 @@ AA制	ei1 ei1 ci3
 天弗怕地弗怕	
 五六七保密廠	
 日弗做夜摸索	
-長一埋大一埋	ciang2 ik ma1 dou3 ik ma1
+長一埋大一埋	ciang2 ik4 ma1 dou3 ik4 ma1
 今朝三明朝四	
 #弗…弗要銅鈿	
 弗靈弗要銅鈿	
@@ -17558,9 +17558,9 @@ AA制	ei1 ei1 ci3
 死到角角裡去	
 喫五枝雪茄煙	
 喫對門謝隔壁	
-喫素碰著月大	khiek su3 bang3 jiak ngioeh dou3
+喫素碰著月大	khiek4 su3 bang3 jiak4 ngioeh4 dou3
 先小人後君子	
-合著家做啥乖	keh dzy1 ko1 tsou3 sa1 kua1
+合著家做啥乖	keh4 dzy1 ko1 tsou3 sa1 kua1
 多喫飯少開口	
 多借債窮得快	
 陣頭大雨點小	jing3 deu1 dou3 yu2 tiae2 siau2
@@ -17586,8 +17586,8 @@ AA制	ei1 ei1 ci3
 張家長李家短	
 拆東牆補西牆	
 撥一撥動一動	
-頂著石臼做戲	tieng2 dzy1 zhiak gieu2 tsou3 hi3
-頂著石臼做戲	tieng2 dzy1 zhiek gieu2 tsou3 hi3
+頂著石臼做戲	tieng2 dzy1 zhiak4 gieu2 tsou3 hi3
+頂著石臼做戲	tieng2 dzy1 zhiek4 gieu2 tsou3 hi3
 軟柴可捆硬柴	
 到鐵板新村去	
 到啥山斫啥柴	
@@ -17612,8 +17612,8 @@ AA制	ei1 ei1 ci3
 前腳走後腳跟	
 洋弗洋腔弗腔	
 鹽瓶倒醋瓶翻	
-捉著骱弗用刀	ciok jiak ga3 fek yung3 tau1
-捉著骱弗用刀	ciok jiak ga3 vek yung3 tau1
+捉著骱弗用刀	ciok4 jiak4 ga3 fek4 yung3 tau1
+捉著骱弗用刀	ciok4 jiak4 ga3 vek4 yung3 tau1
 熱煎盤上螞蟻	
 橋歸橋路歸路	
 冤有頭債有主	
@@ -17627,7 +17627,7 @@ AA制	ei1 ei1 ci3
 量柴頭數米角	
 瞎貓拖死老蟲	
 眼裡疔肉裡瘡	
-眼眼調碰得著	ngae2 ngae2 diao3 bang3 tek jiak
+眼眼調碰得著	ngae2 ngae2 diao3 bang3 tek4 jiak4
 野野烏皮老虎	
 借人衣弗敢披	
 船到岸弗要亂	
@@ -17660,7 +17660,7 @@ AA制	ei1 ei1 ci3
 一鈿逼殺英雄漢	
 一腳踢到十六鋪	
 十隻節頭隻隻痛	
-十隻節頭有長短	zhik tsak tsiaeh deu1 yeu2 jiang1 toe2
+十隻節頭有長短	zhik4 tsak4 tsiaeh4 deu1 yeu2 jiang1 toe2
 七十二個大頭鬼	
 七石缸裡撩芝麻	
 人老珠黃弗值錢	
@@ -17681,7 +17681,7 @@ AA制	ei1 ei1 ci3
 千鈿容易一鈿難	
 馬屁拍在馬腳上	
 鄉下獅子鄉下調	
-開著天窗說亮話	khai1 dzy1 thiae1 tshiong1 shioeh liang3 wo3
+開著天窗說亮話	khai1 dzy1 thiae1 tshiong1 shioeh4 liang3 wo3
 夫妻相打夜裡好	
 無事弗登三寶殿	
 手裡無錢活死人	
@@ -17720,11 +17720,11 @@ AA制	ei1 ei1 ci3
 有緣千里來相會	
 死要面子活受罪	
 夾忙頭裡膀牽筋	
-喫著對門謝𧾁角	khiek dzy1 tei3 meng1 zia3 zaeh kok
-喫著對門謝隔壁	khiek dzy1 tei3 meng1 zia3 kak piek
+喫著對門謝𧾁角	khiek4 dzy1 tei3 meng1 zia3 zaeh4 kok4
+喫著對門謝隔壁	khiek4 dzy1 tei3 meng1 zia3 kak4 piek4
 喫飯弗忘種田人	
-喫著朝頓無夜頓	khiek dzy1 ciau1 toeng3 mu1 ya3 toeng3
-喫著朝頓無夜頓	khiek dzy1 ciau1 toeng3 m1 ya3 toeng3
+喫著朝頓無夜頓	khiek4 dzy1 ciau1 toeng3 mu1 ya3 toeng3
+喫著朝頓無夜頓	khiek4 dzy1 ciau1 toeng3 m1 ya3 toeng3
 自扳䃙磚自揢腳	
 行得春風有夏雨	
 會捉老蟲貓弗叫	
@@ -17746,7 +17746,7 @@ AA制	ei1 ei1 ci3
 兩隻肩胛扛個頭	
 豆腐裡向尋骨頭	
 靈弗靈當場試驗	
-男長三十女長廿	ne1 ciang2 sae1 zhik ni2 ciang2 niae3
+男長三十女長廿	ne1 ciang2 sae1 zhik4 ni2 ciang2 niae3
 男是冤家女是債	
 困龍也有上天時	
 吹牛屄弗打草稿	
@@ -17769,7 +17769,7 @@ AA制	ei1 ei1 ci3
 狗嘴裡無沒象牙	
 細皮白肉文縐縐	
 前世裡無沒見過	
-拾著雞毛當令箭	zhik jiak ki1 mau1 tong1 lieng3 tsie3
+拾著雞毛當令箭	zhik4 jiak4 ki1 mau1 tong1 lieng3 tsie3
 挑到籃裡便是菜	
 牽絲扳藤牛皮糖	
 順風耳朵千里眼	
@@ -17791,13 +17791,13 @@ AA制	ei1 ei1 ci3
 繡花枕頭一包草	
 黃梅弗落青梅落	
 黃狼跺在雞棚上	
-救著田雞蛇餓煞	kieu3 dzy1 diae1 ki1 zhio1 ngou3 saeh
+救著田雞蛇餓煞	kieu3 dzy1 diae1 ki1 zhio1 ngou3 saeh4
 聾𦗭耳朵空招牌	
 蛇喫鰻鱺䞁長短	
 閻羅王阿爹老鬼	
 情人眼裡出西施	
 銅鈿眼裡穿跟垛	
-偷雞弗著蝕把米	theu1 ki1 fek jiak zhiek po2 mi2
+偷雞弗著蝕把米	theu1 ki1 fek4 jiak4 zhiek4 po2 mi2
 船到橋洞自會直	
 腳饅頭上打瞌𥅻	
 象牙筷上扳皵絲	
@@ -17814,27 +17814,27 @@ AA制	ei1 ei1 ci3
 濕手插在乾麵裏	
 強龍難鬥地頭蛇	
 強盜女婿賊外甥	
-強盜碰著賊爺爺	giang1 dau3 bang3 jiak zek ya1 ya1
+強盜碰著賊爺爺	giang1 dau3 bang3 jiak4 zek4 ya1 ya1
 強中自有強中手	
 隔層肚皮隔重山	
 隔夜飯也嘔出來	
 騙人上樓拔短梯	
 碗底朝天隻隻空	
 跳進黃浦汏弗清	
-矮子裡向拔長子	a2 tsy2 li2 hiang1 baeh jiang1 tsy2
+矮子裡向拔長子	a2 tsy2 li2 hiang1 baeh4 jiang1 tsy2
 矮子肚裡疙瘩多	
 痴心女子負心漢	
 新箍馬桶三日香	
 新官上任三把火	
 嫁出囡兒潑出水	
 瞎講有啥講頭啦	
-瞎貓撞著死老蟲	haeh mao1 dziong3 jiak sy2 lau2 jiung1
-瞎貓撞著死老蟲	haeh mao1 dziong3 jiak si2 lau2 jiung1
+瞎貓撞著死老蟲	haeh4 mao1 dziong3 jiak4 sy2 lau2 jiung1
+瞎貓撞著死老蟲	haeh4 mao1 dziong3 jiak4 si2 lau2 jiung1
 聰明面孔笨肚腸	
-鞋子弗著落個樣	gha1 tsy2 fek ciak lok keh yang3
-鞋子弗著落啥樣	gha1 tsy2 fek ciak lok sa1 yang3
-鞋子弗著落個樣	gha1 tsy2 vek ciak lok keh yang3
-鞋子弗著落啥樣	gha1 tsy2 vek ciak lok sa1 yang
+鞋子弗著落個樣	gha1 tsy2 fek4 ciak4 lok4 keh4 yang3
+鞋子弗著落啥樣	gha1 tsy2 fek4 ciak4 lok4 sa1 yang3
+鞋子弗著落個樣	gha1 tsy2 vek4 ciak4 lok4 keh4 yang3
+鞋子弗著落啥樣	gha1 tsy2 vek4 ciak4 lok4 sa1 yang
 黴頭觸到哈爾濱	
 額角頭上頂扁擔	
 額角頭上亮晶晶	
@@ -17852,7 +17852,7 @@ AA制	ei1 ei1 ci3
 三十是狼四十是虎	
 三伏弗熱五穀弗結	
 三十年風水輪流轉	
-三寸舌害著六尺身	sae1 tshoeng3 zhieh gha3 dzy1 luk tshak shing1
+三寸舌害著六尺身	sae1 tshoeng3 zhieh4 gha3 dzy1 luk4 tshak4 shing1
 三分本事七分家生	
 三歲喫羹飯小老鬼	
 大著塊頭無著清頭	dou3 dzy1 khuei3 deu1 mu1 dzy1 tshieng1 deu1
@@ -17876,12 +17876,12 @@ AA制	ei1 ei1 ci3
 日圖三頓夜圖一寣	
 手心是肉手背是肉	
 弗見高山哪見平地	
-弗怕弗長只怕弗養	fek pho3 fek ciang2 tsy2 pho3 fek yang2
-弗怕弗長只怕弗養	vek pho3 vek ciang2 tsy2 pho3 vek yang2
+弗怕弗長只怕弗養	fek4 pho3 fek4 ciang2 tsy2 pho3 fek4 yang2
+弗怕弗長只怕弗養	vek4 pho3 vek4 ciang2 tsy2 pho3 vek4 yang2
 弗識相要喫辣火醬	
 六十年風水輪流轉	
-六月裡著棉鞋熱腳	luk ngioeh li2 ciak mie1 gha1 nieh kiak
-六月裡著棉鞋日腳	luk ngioeh li2 ciak mie1 gha1 nik kiak
+六月裡著棉鞋熱腳	luk4 ngioeh4 li2 ciak4 mie1 gha1 nieh4 kiak4
+六月裡著棉鞋日腳	luk4 ngioeh4 li2 ciak4 mie1 gha1 nik4 kiak4
 東耳朵進西耳朵出	
 舊個弗去新個弗來	
 叫花子弗留隔夜食	
@@ -17930,7 +17930,7 @@ AA制	ei1 ei1 ci3
 狗頭上插弗得金花	
 茶來伸手飯來張口	
 樹高千丈葉落歸根	
-急驚風碰著慢郎中	kik kieng1 fung1 bang3 jiak mae3 long1 ciung1
+急驚風碰著慢郎中	kik4 kieng1 fung1 bang3 jiak4 mae3 long1 ciung1
 送君千里終須一別	
 說到曹操曹操就到	
 蝦有蝦路蟹有蟹路	
@@ -17975,10 +17975,10 @@ AA制	ei1 ei1 ci3
 壞腳抬轎喫力弗討好	
 豆芽菜炒藕勾勾搭搭	
 陌生人弔孝死人得知	
-駝子跌倒兩頭弗著實	dou1 tsy2 tiaeh tau2 liang2 deu1 fek jiak zhik
-駝子跌倒兩頭弗著實	dou1 tsy2 tiaeh tau2 liang2 deu1 vek jiak zhik
-駝子跌倒兩頭弗著實	dou1 tsy2 diaeh tau2 liang2 deu1 fek jiak zhik
-駝子跌倒兩頭弗著實	dou1 tsy2 diaeh tau2 liang2 deu1 fek jiak zhik
+駝子跌倒兩頭弗著實	dou1 tsy2 tiaeh4 tau2 liang2 deu1 fek4 jiak4 zhik4
+駝子跌倒兩頭弗著實	dou1 tsy2 tiaeh4 tau2 liang2 deu1 vek4 jiak4 zhik4
+駝子跌倒兩頭弗著實	dou1 tsy2 diaeh4 tau2 liang2 deu1 fek4 jiak4 zhik4
+駝子跌倒兩頭弗著實	dou1 tsy2 diaeh4 tau2 liang2 deu1 fek4 jiak4 zhik4
 啞子喫黃連說弗出苦	
 拜菩薩弗計較蒲團破	
 真人面前弗可說假話	
@@ -17988,7 +17988,7 @@ AA制	ei1 ei1 ci3
 就有就有初一到廿九	
 黑眼烏珠看見白銀子	
 滿飯喫得滿話說不得	
-額角頭碰著隔壁鄰舍	ngak kok deu bang3 jiak kak piek ling1 shio3
+額角頭碰著隔壁鄰舍	ngak4 kok4 deu bang3 jiak4 kak4 piek4 ling1 shio3
 癩痢頭頭髮稀稀忒少	
 	
 #十字格	
@@ -18011,7 +18011,7 @@ AA制	ei1 ei1 ci3
 小囡吐饞唾一沰還一沰	
 小囡吐瀺唾一沰還一沰	
 小暑一聲雷倒轉做黃梅	
-千揀萬揀揀著頭珠瞎眼	tshiae1 kae2 mae3 kae2 kae2 jiak deu1 ciu1 haeh ngae2
+千揀萬揀揀著頭珠瞎眼	tshiae1 kae2 mae3 kae2 kae2 jiak4 deu1 ciu1 haeh4 ngae2
 天下無難事獨怕老面皮	
 天無一直雨人無一世窮	
 牙齒替舌頭也要打相打	
@@ -18020,7 +18020,7 @@ AA制	ei1 ei1 ci3
 烏雲結得高明朝曬斷腰	
 弗聽老人言喫苦在眼前	
 弗怕弗看貨就怕貨比貨	
-欠著小人債一日討到夜	khie3 dzy1 siau2 ning1 tsa3 ik nik thau2 tau3 ya3
+欠著小人債一日討到夜	khie3 dzy1 siau2 ning1 tsa3 ik4 nik4 thau2 tau3 ya3
 欠著小人債早晨討到夜	khie3 dzy1 siau2 ning1 tsa3 tsau2 zhing1 thau2 tau3 ya3
 醜戲鑼鼓多醜人言話多	
 醜戲鑼鼓多醜人閑話多	
@@ -18049,7 +18049,7 @@ AA制	ei1 ei1 ci3
 買屋要看樑娶媳要看娘	
 閑言未必真聽話聽三分	
 閑時弗燒香急來抱佛腳	
-秀才碰著兵有理講弗清	sieu3 zai1 bang3 jiak pieng1 yeu2 li2 kong2 fek tshieng1
+秀才碰著兵有理講弗清	sieu3 zai1 bang3 jiak4 pieng1 yeu2 li2 kong2 fek4 tshieng1
 床底下放鷂子大高弗妙	
 冷來要被絮老來要大細	
 若要人弗知除非己莫為	
@@ -18125,8 +18125,8 @@ AA制	ei1 ei1 ci3
 做事要順人心講話要憑良心	
 筷頭上出忤逆棒頭上出孝子	
 嫁得好哈哈笑嫁弗好雙腳跳	
-鞋子著在腳上褲子套在頭上	gha1 tsy2 ciak lai2 kiak long3 khu3 tsy2 thau3 lai2 deu1 long3
-鞋子著在腳上褲子套在頭上	gha1 tsy2 ciak lai2 kiak zhiang3 khu3 tsy2 thau3 lai2 deu1 zhiang3
+鞋子著在腳上褲子套在頭上	gha1 tsy2 ciak4 lai2 kiak4 long3 khu3 tsy2 thau3 lai2 deu1 long3
+鞋子著在腳上褲子套在頭上	gha1 tsy2 ciak4 lai2 kiak4 zhiang3 khu3 tsy2 thau3 lai2 deu1 zhiang3
 懶人自有懶福晏來喫碗厚粥	
 嘴薄兩層皮翻來翻去全是理	
 	
@@ -18136,7 +18136,7 @@ AA制	ei1 ei1 ci3
 一隻嘴兩爿皮話好話壞全是佢	
 丈母娘看女婿銅勺鏟刀像做戲	
 弗貪金弗貪銀只貪丈夫俏玲玲	
-喫弗窮著弗窮算計弗通一世窮	khiek fek giung1 ciak fek giung1 soe3 ki3 fek thung1 ik shi3 giung1
+喫弗窮著弗窮算計弗通一世窮	khiek4 fek4 giung1 ciak4 fek4 giung1 soe3 ki3 fek4 thung1 ik4 shi3 giung1
 男有心女有心銅牆鐵壁鑽得進	
 	
 #十四字	
@@ -18155,25 +18155,25 @@ AA制	ei1 ei1 ci3
 毛頭姑娘十八變臨到上轎變三變	
 弗開善門弗修福菩薩也愛香搭燭	
 弗開善門弗修福菩薩也愛香替燭	
-弗有新婦要新婦有著新婦罵新婦	fek yeu2 sing1 veu2 iau3 sing1 veu2 yeu2 dzy1 sing1 veu2 mo3 sing1 veu2
-弗有新婦要新婦有著新婦罵新婦	vek yeu2 sing1 veu2 iau3 sing1 veu2 yeu2 dzy1 sing1 veu2 mo3 sing1 veu2
-無沒新婦要新婦有著新婦罵新婦	m1 mek sing1 veu2 iau3 sing1 veu2 yeu2 dzy1 sing1 veu2 mo3 sing1 veu2
+弗有新婦要新婦有著新婦罵新婦	fek4 yeu2 sing1 veu2 iau3 sing1 veu2 yeu2 dzy1 sing1 veu2 mo3 sing1 veu2
+弗有新婦要新婦有著新婦罵新婦	vek4 yeu2 sing1 veu2 iau3 sing1 veu2 yeu2 dzy1 sing1 veu2 mo3 sing1 veu2
+無沒新婦要新婦有著新婦罵新婦	m1 mek4 sing1 veu2 iau3 sing1 veu2 yeu2 dzy1 sing1 veu2 mo3 sing1 veu2
 半夜睏在姐身邊半夜睏在債身邊	
 有情哪怕隔千里無情哪怕門對門	
 有緣千里來相會無緣對面弗相逢	
-年紀活著七八十風雲氣色看弗出	niae1 ki3 woeh dzy1 tshik paeh zhik fung1 yuing1 3 sek khoe3 fek chiuik
-年紀活著七八十風雲氣色看弗出	niae1 ki3 woeh dzy1 tshik paeh zhik fung1 yuing1 3 sek khoe3 vek chiuik
+年紀活著七八十風雲氣色看弗出	niae1 ki3 woeh4 dzy1 tshik4 paeh4 zhik4 fung1 yuing1 3 sek4 khoe3 fek4 chiuik4
+年紀活著七八十風雲氣色看弗出	niae1 ki3 woeh4 dzy1 tshik4 paeh4 zhik4 fung1 yuing1 3 sek4 khoe3 vek4 chiuik4
 多管閑事多拆屁少管閑事掃垃圾	
-宅上出著賢嫂嫂個個姑娘全學好	dzak long3 chiuik dzy1 yae1 sau2 sau2 kou3 kou3 ku1 niang1 zioe1 ghok hau2
-宅上出著賢嫂嫂個個姑娘全學好	dzak zhiang3 chiuik dzy1 yae1 sau2 sau2 kou3 kou3 ku1 niang1 zioe1 ghok hau2
+宅上出著賢嫂嫂個個姑娘全學好	dzak4 long3 chiuik4 dzy1 yae1 sau2 sau2 kou3 kou3 ku1 niang1 zioe1 ghok4 hau2
+宅上出著賢嫂嫂個個姑娘全學好	dzak4 zhiang3 chiuik4 dzy1 yae1 sau2 sau2 kou3 kou3 ku1 niang1 zioe1 ghok4 hau2
 兩相情願脫褲子一相情願喫官司	
-快快活活活著命氣氣悶悶成著病	khua3 khua3 woeh woeh woeh dzy1 mieng3 khi3 khi3 meng3 meng3 zhieng1 dzy1 bieng3
+快快活活活著命氣氣悶悶成著病	khua3 khua3 woeh4 woeh4 woeh4 dzy1 mieng3 khi3 khi3 meng3 meng3 zhieng1 dzy1 bieng3
 看人挑擔弗喫力自上肩胛嘴要歪	
 家花弗及野花香可惜野花弗久長	
 雪中送炭真君子錦上添花是小人	
 做天難做四月天做人難做中年人	
-銜牢奶頭嫡嫡親有著娘子黑良心	ghae1 lau1 na2 deu1 tiek tiek tshing1 yeu2 dzy1 niang1 tsy2 hek liang1 sing1
-銜牢奶頭嫡嫡親有著娘子黑良心	gae1 lau1 na2 deu1 tiek tiek tshing1 yeu2 dzy1 niang1 tsy2 hek liang1 sing1
+銜牢奶頭嫡嫡親有著娘子黑良心	ghae1 lau1 na2 deu1 tiek4 tiek4 tshing1 yeu2 dzy1 niang1 tsy2 hek4 liang1 sing1
+銜牢奶頭嫡嫡親有著娘子黑良心	gae1 lau1 na2 deu1 tiek4 tiek4 tshing1 yeu2 dzy1 niang1 tsy2 hek4 liang1 sing1
 新箍馬桶三日香第四日就臭朋朋	
 暴躁個人跳咾叫智慧個人坐在笑	
 	

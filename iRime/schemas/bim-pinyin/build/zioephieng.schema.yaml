@@ -1,14 +1,14 @@
 ﻿# Rime schema
 # vim: set sw=2 sts=2 et:
 # encoding: utf-8
-# 版本號：26.12.05
+# 版本號：26.12.07
 
 schema:
   schema_id: zioephieng
   name: 標準吳語
-  version: "2026.12.05" 
+  version: "2026.12.06" 
   description: |
-    標準吳語輸入灋（2026.12.05）
+    標準吳語輸入灋（2026.12.07）
     拼法替用字參考標準吳語方案
     反查功能依賴“朙月拼音”替“五筆畫”。
     "q"：漢語普通話拼音反查 
@@ -36,12 +36,14 @@ switches:
     # Edit the following line to change the default character style
     #    [0 = OpenCC Traditional Chinese; 1 = Hong Kong TC; 2 = Taiwan TC; 3 = Mainland Simplified Chinese]
     # Or remove to remember user setting
+    
   - name: full_shape
     states: [半角, 全角]
+    
   - name: ascii_punct
     states: [ 。，, ．， ]
     reset: 0
-
+    
 style:
   antialias_mode: default
   ascii_tip_follow_cursor: false
@@ -95,30 +97,36 @@ speller:
     # abbrev  - 簡拼（出字優先級傍前兩組低）
     # fuzz    - 略拼（衹用在組詞，弗出單字）
     # xlit    - 變換（適合大量个一對一變換）
+    
     # erase   - 刪除
     - erase/^xx$/
     - erase/^0$/
     - "xform/'//"
+    
+    # 1. 聲調字母轉換（1234 轉 q/x/r/qq）
     - "derive/1/q/"
     - "derive/2/x/"
     - "derive/3/r/"
-    - "derive/^([A-Za-z]+)([nghk]{0,2})([1-3qxr]{0,2})(\\{.*\\})?$/$1$2/"  
-    #- "abbrev/^([YMNymn])([1-3qxr]{0,2})(\\{.*\\})?$/$1/"
-    - abbrev/^(?![mn])([a-z]).+$/$1/
-    - derive/^([mn]).+$/$1/ #確保在許鍵入m弗物n個辰光，好弗單單匹配到自成音節個m替n，也好匹配到以m弗物n開頭個單字
+    - "derive/^([A-Za-z]*[kh])4$/$1qq/" # q=1平聲；x=2上聲；r=3去聲；qq=4入聲
     
+    # 2. 統一去除所有聲調（1-4, q, x, r）與大括號備註，產生純無調拼音（如 ciek4 -> ciek, mek4 -> mek）
+    - derive/^([A-Za-z]+)([nghk]{0,2})([1-4qxr]{0,2})(\{.*\})?$/$1$2/
+    
+    # 3. 雙拼/多字母聲母（改用 derive 提高優先級，確保打 dz、ch、tsh 等只出單字，不被雙字縮寫干擾）
     - derive/^([ptkgszc]h).+$/$1/
-    
-    - derive/\b(tsh\w*)\b(?!\s+\w*)/$1/
-    - derive/\b(ts\w*)\b(?!\s+\w*)/$1/
-    - abbrev/\b(tsh)\w*.+$/$1/ #確保在許鍵入tsh個辰光，優先匹配tsh開頭個單字而非詞組
-    - abbrev/\b(ts)[^\Wh]*$/$1/ #確保在許鍵入ts個辰光，優先匹配ts開頭個單字而非詞組
-    
+    - derive/^(tsh).+$/$1/
+    - derive/^(ts).+$/$1/
     - derive/^(dz).+$/$1/
-    - derive/\b(dz\w*)\b(?!\s+\w*)/$1/
-    - derive/\b(ng\w*)\b(?!\s+\w*)/$1/
-    - abbrev/\b(dz)\w*.+$/$1/ #確保在許鍵入dz個辰光，優先匹配dz開頭個單字而非詞組
-    - abbrev/\b(ng)\w*.*$/$1/ #確保在許鍵入ng個辰光，優先匹配ng開頭個單字而非詞組
+    - derive/^(ng).+$/$1/
+    
+    # 4. 單字母首字母簡拼（讓 ciek -> c, mek -> m，使輸入 cm 能組出 ciek4 mek4）
+    - abbrev/^([a-z]).+$/$1/
+    
+    # 5. m/n 獨立音節與聲母共存處理
+    - derive/^([mn]).+$/$1/
+    
+    # 5. m/n 獨立音節與聲母共存處理
+    - derive/^([mn]).+$/$1/
 
     #- derive/^w/ghu/ #dict.yaml #字開頭個ghu/w弗分 
     #- derive/wu$/ghu/ #dict.yaml #字開頭個ghu/w弗分
@@ -228,16 +236,6 @@ translator:
     - xform/n3/ń/
     - "xform/[;']/-/"
   comment_format: *tone
-
-rime_ice_26:
-  tag: rime_ice_26
-  dictionary: rime_ice_26
-  prefix: "q"
-  tips: 〔漢語普通話拼音〕
-  preedit_format:
-    - xform/([nl])v/$1ü/
-    - xform/([nl])ue/$1üe/
-    - xform/([jqxy])v/$1u/
 
 luna_pinyin:
   tag: luna_pinyin

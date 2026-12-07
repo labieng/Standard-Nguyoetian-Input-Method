@@ -23,11 +23,11 @@
 #	* opencc - 開放中文轉換
 #		 http://code.google.com/p/opencc/
 #
-# 版本號：26.12.06
+# 版本號：26.12.07
 
 ---
 name: zioephieng.thawu
-version:	"2026.12.06"
+version:	"2026.12.07"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -441,7 +441,7 @@ use_preset_vocabulary: true
 兩股
 兩萬五千里長征
 兩萬多
-兩葉松	liang2 yeh ziung1
+兩葉松	liang2 yeh4 ziung1
 兩號人物
 兩號機
 兩號電池
@@ -1994,7 +1994,7 @@ use_preset_vocabulary: true
 賣弗出去
 賣個
 賣隻
-質量	cik liang1
+質量	cik4 liang1
 質量推板
 賴在
 賺弗了
@@ -2138,8 +2138,8 @@ use_preset_vocabulary: true
 鑲的
 鑽隻
 鑽隻洞
-長弗大	ciang2 vek dou3
-長弗大	ciang2 fek dou3
+長弗大	ciang2 vek4 dou3
+長弗大	ciang2 fek4 dou3
 門牌號頭
 閃在
 閉在
@@ -2317,7 +2317,7 @@ use_preset_vocabulary: true
 一味
 一哄而上
 一哄而起
-一員大將	ik yoe1 da3 tsiang3
+一員大將	ik4 yoe1 da3 tsiang3
 一回生
 一回生兩回熟
 一報還一報
@@ -2351,7 +2351,7 @@ use_preset_vocabulary: true
 一忽兒
 一意孤行
 一手兒
-一技之長	ik gi2 tsy1 jiang1
+一技之長	ik4 gi2 tsy1 jiang1
 一把死拿兒
 一把辛酸淚
 一拉
@@ -2392,8 +2392,8 @@ use_preset_vocabulary: true
 一汽大衆
 一流人才
 一溜兒
-一無所長	ik mu1 su2 jiang1
-一無長物	ik mu1 jiang1 mek
+一無所長	ik4 mu1 su2 jiang1
+一無長物	ik4 mu1 jiang1 mek4
 一片狼藉
 一物降一物
 一班人
@@ -2458,8 +2458,8 @@ use_preset_vocabulary: true
 一銃子性兒
 一錘子買賣
 一錘定音
-一長	ik jiang1
-一長一短	ik jiang1 ik toe2
+一長	ik4 jiang1
+一長一短	ik4 jiang1 ik4 toe2
 一間
 一隻貓
 一集
@@ -2523,7 +2523,7 @@ use_preset_vocabulary: true
 七行詩
 七覺支
 七魄
-万俟	mek gi1
+万俟	mek4 gi1
 丈二和尚
 丈二和尚摸不著頭腦
 丈二金剛
@@ -4093,7 +4093,7 @@ use_preset_vocabulary: true
 互派大使
 互爭雄長
 互生
-互生葉	wu3 sang1 yeh
+互生葉	wu3 sang1 yeh4
 互致問候
 五一期間
 五一長假
@@ -4524,7 +4524,7 @@ use_preset_vocabulary: true
 人之初
 人也
 人事	ning1zy3
-積壓	tsiekaeh
+積壓	tsiekaeh4
 人事不省
 人事全非
 人事室
@@ -4555,7 +4555,7 @@ use_preset_vocabulary: true
 人仰馬翻
 人來
 人來人往
-人來說	ning1 lai1 shioeh
+人來說	ning1 lai1 shioeh4
 人保
 人們
 人做
@@ -4639,7 +4639,7 @@ use_preset_vocabulary: true
 人孤勢單
 人定
 人定勝天
-人家說	ning1 ko1 shioeh
+人家說	ning1 ko1 shioeh4
 人對
 人小鬼大
 人少
@@ -4883,14 +4883,14 @@ use_preset_vocabulary: true
 人要衣裝
 人話
 人語馬嘶
-人說	ning1 shioeh
-人說話	ning1 shioeh wo3
+人說	ning1 shioeh4
+人說話	ning1 shioeh4 wo3
 人謀不臧
 人證物證
 人販子
 人貴有自知之明
 人質	ning1 tsy3
-質押	tsy3 aeh
+質押	tsy3 aeh4
 人跡
 人跡杳然
 人跡罕至
@@ -5785,24 +5785,24 @@ use_preset_vocabulary: true
 值日表
 值星班長
 值班人
-假以時日	ko2 yi2 zy1 nik
+假以時日	ko2 yi2 zy1 nik4
 假使	ko2 sy2
 假使在	ko2 sy2 lai2
 假使在	ko2 sy2 zai2
 假使會	ko2 sy2 wei3
 假使有	ko2 sy2 yeu2
 假使能	ko2 sy2 neng1
-假使說	ko2 sy2 shioeh
+假使說	ko2 sy2 shioeh4
 假公濟私	ko2 kung1 tsi3 sy1
 假分數	ko2 feng1 su3
-假力於人	ko2 ko2 liek i1 ning1
+假力於人	ko2 ko2 liek4 i1 ning1
 假名假姓	ko2 mieng1 ko2 sieng3
 假吏	ko2 li3
 假唱	ko2 chiang3
 假善人	ko2 zhie2 ning1
 假單	ko2 tae1
 假嗓子	ko2 song1 tsy2
-假執行	ko2 cik ghang1
+假執行	ko2 cik4 ghang1
 假報	ko2 pau3
 假報告	ko2 pau3 kau3
 假如	ko2 ni1
@@ -5810,30 +5810,30 @@ use_preset_vocabulary: true
 假如會	ko2 ni1 wei3
 假如有	ko2 ni1 yeu2
 假如能	ko2 ni1 neng1
-假如說	ko2 ni1 shioeh
+假如說	ko2 ni1 shioeh4
 假定	ko2 dieng3
 假定性	ko2 dieng3 sieng3
 假定是	ko2 dieng3 zy2
 假定有	ko2 dieng3 yeu2
-假定說	ko2 dieng3 shioeh
+假定說	ko2 dieng3 shioeh4
 假山	ko2 sae1
 假幣	ko2 bi3
 假廝兒
-假得	ko2 tek
+假得	ko2 tek4
 假性	ko2 sieng3
 假性近視	ko2 sieng3 ging2 zy3
 假情假意	ko2 zieng1 ko2 i3
 假想	ko2 siang2
-假想敵	ko2 siang2 diek
+假想敵	ko2 siang2 diek4
 假慈悲	ko2 zy1 pi1
 假手他人	ko2 shieu2 thou1 ning1
-假扣押	ko2 kheu3 aeh
+假扣押	ko2 kheu3 aeh4
 假新聞	ko2 sing1 meng1
 假期	ko3 gi1
 假根	ko2 keng1
 假案	ko2 oe3
 假條	ko3 diao1
-假植	ko2 zhiek
+假植	ko2 zhiek4
 假正經	ko2 cieng3 kieng1
 假死	ko2 sy2
 假牌	ko2 ba1
@@ -5841,21 +5841,21 @@ use_preset_vocabulary: true
 假牙齒	ko2 ngo1 tshy2
 假用	ko2 yung3
 假畫	ko2 wo3
-假的	ko2 tiek
-假的	ko2 kek
+假的	ko2 tiek4
+假的	ko2 kek4
 假睡假	ko2 zhiu3
 假聲	ko2 shieng1
 假肢	ko2 tsy1
 假腿	ko2 thei2
-假若	ko2 niak
-假若在	ko2 niak lai2
-假若在	ko2 niak zai2
-假若是	ko2 niak zy2
-假若會	ko2 niak wei3
-假若有	ko2 niak yeu2
-假若能	ko2 niak neng1
-假葉	ko2 yeh
-假藥	ko2 yak
+假若	ko2 niak4
+假若在	ko2 niak4 lai2
+假若在	ko2 niak4 zai2
+假若是	ko2 niak4 zy2
+假若會	ko2 niak4 wei3
+假若有	ko2 niak4 yeu2
+假若能	ko2 niak4 neng1
+假葉	ko2 yeh4
+假藥	ko2 yak4
 假裝	ko2 tsong1
 假裝在	ko2 tsong1 lai2
 假裝在	ko2 tsong1 zai2
@@ -5864,21 +5864,21 @@ use_preset_vocabulary: true
 假裝有	ko2 tsong1 yeu2
 假裝能	ko2 tsong1 neng1
 假言判斷
-假託	ko2 thok
+假託	ko2 thok4
 假話	ko2 wo3
-假說	ko2 shioeh
+假說	ko2 shioeh4
 假證	ko2 cieng3
 假證件	ko2 cieng3 gie2
 假貨	ko2 hou3
 假貸	ko2 thai3
 假賬	ko2 ciang3
-假途滅虢	ko2 du1 mieh kuak
+假途滅虢	ko2 du1 mieh4 kuak4
 假造	ko2 zau2
 假造文件	ko2 zau2 meng1 gie2
 假道	ko2 dau2
-假道伐虢	ko2 dau2 vaeh kuak
-假道學	ko2 dau2 ghok
-假釋期間	ko2 shiek gi1 kae1
+假道伐虢	ko2 dau2 vaeh4 kuak4
+假道學	ko2 dau2 ghok4
+假釋期間	ko2 shiek4 gi1 kae1
 假鈔	ko2 tshao1
 假錢	ko2 zie1
 假鎖	ko2 sou2
@@ -6188,9 +6188,9 @@ use_preset_vocabulary: true
 傳語
 傳誦
 傳誦一時
-傳說	jioe1 shioeh
-傳說中	jioe1 shioeh ciung1
-傳說人物	jioe1 shioeh ning1 mek
+傳說	jioe1 shioeh4
+傳說中	jioe1 shioeh4 ciung1
+傳說人物	jioe1 shioeh4 ning1 mek4
 傳諭
 傳講
 傳謠
@@ -6645,7 +6645,7 @@ use_preset_vocabulary: true
 全世界第一
 全乾
 全人類
-全仗綠葉扶持	zioe1 jiang3 luk yeh vu1 dzy1
+全仗綠葉扶持	zioe1 jiang3 luk4 yeh4 vu1 dzy1
 全傳
 全國人大
 全國人大代表
@@ -7651,7 +7651,7 @@ use_preset_vocabulary: true
 分設
 分詞
 分詞構句
-分說	feng1 shioeh
+分說	feng1 shioeh4
 分課
 分貝
 分賬
@@ -7997,7 +7997,7 @@ use_preset_vocabulary: true
 副交感神經	feu3 kao1 ke2 zhing1 kieng1
 副團長	feu3 doe1 ciang2
 副官處長	feu3 kuoe1 chy3 ciang2
-副局長	feu3 giuk ciang2
+副局長	feu3 giuk4 ciang2
 副州長	feu3 cieu2 ciang2
 副市長	feu3 zy2 ciang2
 副廠長	feu3 chiang2 ciang2
@@ -9561,7 +9561,7 @@ use_preset_vocabulary: true
 叛亂分子
 叛教
 叢生
-叢生葉	zung1 sang1 yeh
+叢生葉	zung1 sang1 yeh4
 叢集
 叢雜
 口乾
@@ -11187,8 +11187,8 @@ use_preset_vocabulary: true
 國內生產總值
 國內貿易
 國分
-國務部長	kuek mu3 bu2 ciang2
-國務長官	kuek mu3 ciang2 kuoe1
+國務部長	kuek4 mu3 bu2 ciang2
+國務長官	kuek4 mu3 ciang2 kuoe1
 國勢日衰
 國史大綱
 國外貿易
@@ -12594,7 +12594,7 @@ use_preset_vocabulary: true
 大學時代
 大學本科
 大學校園
-大學校長	da3 ghok ghao3 ciang2
+大學校長	da3 ghok4 ghao3 ciang2
 大學校院
 大學生
 大學生活
@@ -13234,10 +13234,10 @@ use_preset_vocabulary: true
 大華技術學院
 大華晚報
 大落
-大葉合歡	da3 yeh gheh huoe1
-大葉大學	da3 yeh da3 ghok
-大葉性肺炎	da3 yeh sieng3 fi3 ye1
-大葉楊	da3 yeh yang1
+大葉合歡	da3 yeh4 gheh4 huoe1
+大葉大學	da3 yeh4 da3 ghok4
+大葉性肺炎	da3 yeh4 sieng3 fi3 ye1
+大葉楊	da3 yeh4 yang1
 大蓋
 大蔥
 大蕭條
@@ -14432,8 +14432,8 @@ use_preset_vocabulary: true
 學術網路
 學術自由
 學術論文
-學說	ghok shioeh
-學說話	ghok shioeh wo3
+學說	ghok4 shioeh4
+學說話	ghok4 shioeh4 wo3
 學起
 學起來
 學車
@@ -15383,8 +15383,8 @@ use_preset_vocabulary: true
 小行星
 小行星帶
 小行板
-小說家	siau2 shioeh ko1
-小說集	siau2 shioeh zik
+小說家	siau2 shioeh4 ko1
+小說集	siau2 shioeh4 zik4
 小豆兒
 小貓
 小資產階級
@@ -15436,7 +15436,7 @@ use_preset_vocabulary: true
 就乾一杯
 就任
 就任典禮
-就任演說	zieu3 ning3 ye2 shioeh
+就任演說	zieu3 ning3 ye2 shioeh4
 就地解決
 就夠了
 就學
@@ -15574,8 +15574,8 @@ use_preset_vocabulary: true
 局內人
 局副局長
 局外人
-局局長	giuk giuk ciang2
-局長	giuk ciang2
+局局長	giuk4 giuk4 ciang2
+局長	giuk4 ciang2
 屁滾尿流
 屁眼兒
 居世界
@@ -16179,7 +16179,7 @@ use_preset_vocabulary: true
 平行四邊形法則
 平行埠
 平行線
-平行葉脈	bieng1 ghang1 yeh mak
+平行葉脈	bieng1 ghang1 yeh4 mak4
 平面交叉
 平面幾何學
 年事已大
@@ -16393,7 +16393,7 @@ use_preset_vocabulary: true
 廠家直銷
 廠牌
 廠長	chiang2 ciang2
-廠長負責制	chiang2 ciang2 veu2 tsak ci3
+廠長負責制	chiang2 ciang2 veu2 tsak4 ci3
 廢了
 廢人
 廢品率
@@ -16624,7 +16624,7 @@ use_preset_vocabulary: true
 形象大使
 彩券行
 彩色世界
-彩葉芋	tshai2 yeh yu1
+彩葉芋	tshai2 yeh4 yu1
 彩雲易散
 彩鳳隨鴉
 彪個子
@@ -17399,7 +17399,7 @@ use_preset_vocabulary: true
 應該注意
 應該用
 應該能
-應該說	ieng1 kai1 shioeh
+應該說	ieng1 kai1 shioeh4
 應運而生
 應選人
 應采兒
@@ -17488,7 +17488,7 @@ use_preset_vocabulary: true
 成都體育大學
 成長	zhieng1 ciang2
 成長性	zhieng1 ciang2 sieng3
-成長率	zhieng1 ciang2 liuik
+成長率	zhieng1 ciang2 liuik4
 成長股	zhieng1 ciang2 ku2
 成長過程	zhieng1 ciang2 kou3 jieng1
 我也不
@@ -18302,8 +18302,8 @@ use_preset_vocabulary: true
 拉比
 拉沙病毒
 拉法格
-拉法葉	leh faeh yeh
-拉法葉艦	leh faeh yeh khae2
+拉法葉	leh4 faeh4 yeh4
+拉法葉艦	leh4 faeh4 yeh4 khae2
 拉法蘭
 拉法赫
 拉涅里
@@ -18386,8 +18386,8 @@ use_preset_vocabulary: true
 拉鍊
 拉鍊工程
 拉鎖
-拉長	leh jiang1
-拉長臉	leh jiang1 lae2
+拉長	leh4 jiang1
+拉長臉	leh4 jiang1 lae2
 拉長	la1 jiang1
 拉長臉	la1 jiang1 lae2
 拉門
@@ -18738,7 +18738,7 @@ use_preset_vocabulary: true
 掌權人
 掌狀
 掌狀脈
-掌狀複葉	ciang2 zong3 fuk yeh
+掌狀複葉	ciang2 zong3 fuk4 yeh4
 掌璽大臣
 掌舵人
 掌門人
@@ -19200,7 +19200,7 @@ use_preset_vocabulary: true
 擔架隊
 擘畫
 據傳
-據傳說	kei3 jioe1 shioeh
+據傳說	kei3 jioe1 shioeh4
 擠了
 擠人
 擠咕
@@ -21470,7 +21470,7 @@ use_preset_vocabulary: true
 有人用
 有人緣兒
 有人認爲
-有人說	yeu2 ning1 shioeh
+有人說	yeu2 ning1 shioeh4
 有何指教
 有佛出世
 有信兒
@@ -22131,8 +22131,8 @@ use_preset_vocabulary: true
 枝幹斷折
 枝節問題
 枝節橫生
-枝繁葉茂	tsy1 vae1 yeh meu3
-枝葉茂盛	tsy1 yeh vae1 meu3
+枝繁葉茂	tsy1 vae1 yeh4 meu3
+枝葉茂盛	tsy1 yeh4 vae1 meu3
 枯乾
 枯死
 架上
@@ -22245,8 +22245,8 @@ use_preset_vocabulary: true
 柳傳志
 柳毅傳
 柳眉
-柳葉ㄦ	lieu2 yeh ng1
-柳葉眉	lieu2 yeh mi1
+柳葉ㄦ	lieu2 yeh4 ng1
+柳葉眉	lieu2 yeh4 mi1
 柴心兒
 栗尾
 栗爆
@@ -22254,7 +22254,7 @@ use_preset_vocabulary: true
 校對
 校讎學
 校長	ghao3 ciang2
-校長室	ghao3 ciang2 shik
+校長室	ghao3 ciang2 shik4
 栩栩如生
 栲膠
 核二廠
@@ -22282,9 +22282,9 @@ use_preset_vocabulary: true
 核醫學
 根兒
 根兒底下
-根壯葉茂	keng1 zong3 yeh meu3
+根壯葉茂	keng1 zong3 yeh4 meu3
 根本矛盾
-根深葉茂	keng1 shing1 yeh meu3
+根深葉茂	keng1 shing1 yeh4 meu3
 根狀
 根狀莖
 格勒諾布爾
@@ -22429,7 +22429,7 @@ use_preset_vocabulary: true
 楊澄中
 楊百翰大學
 楊福家
-楊葉竄ㄦ	yang1 yeh tshoe3 ng1
+楊葉竄ㄦ	yang1 yeh4 tshoe3 ng1
 楊貴妃
 楓橋夜泊
 楚人
@@ -22528,7 +22528,7 @@ use_preset_vocabulary: true
 樂天
 樂天派
 樂天知命
-樂	ngok gi2
+樂	ngok4 gi2
 樂子
 樂學者
 樂安
@@ -22681,7 +22681,7 @@ use_preset_vocabulary: true
 樹立正確
 樹脂塑膠
 樹膠
-樹葉ㄦ	zhiu3 yeh ng1
+樹葉ㄦ	zhiu3 yeh4 ng1
 橋牌
 橋牌賽
 機伶變兒
@@ -23743,7 +23743,7 @@ use_preset_vocabulary: true
 沒想過
 沒意兒
 沒意志
-沒意思	mek i3 sy3
+沒意思	mek4 i3 sy3
 沒感覺
 沒慢
 沒戲
@@ -23889,11 +23889,11 @@ use_preset_vocabulary: true
 沒試
 沒話
 沒話說
-沒說	mek shioeh
-沒說出	mek shioeh chiuik
-沒說到	mek shioeh tau3
-沒說的	mek shioeh tiek
-沒說的	mek shioeh kek
+沒說	mek4 shioeh4
+沒說出	mek4 shioeh4 chiuik4
+沒說到	mek4 shioeh4 tau3
+沒說的	mek4 shioeh4 tiek4
+沒說的	mek4 shioeh4 kek4
 沒請
 沒譜
 沒譜兒
@@ -25325,10 +25325,10 @@ use_preset_vocabulary: true
 燒死
 燒瓶架
 燒茄子
-燕京大學	iae1 kieng1 da3 ghok
+燕京大學	iae1 kieng1 da3 ghok4
 燕人	iae1 ning1
 燕兒
-燕國人	iae1 kuek ning1
+燕國人	iae1 kuek4 ning1
 燕尾
 燕尾旗
 燕尾服
@@ -26120,7 +26120,7 @@ use_preset_vocabulary: true
 瓜達拉哈拉
 瓜達拉馬
 瓜達拉馬山
-瓠葉	wu1 yeh
+瓠葉	wu1 yeh4
 瓢兒
 瓢潑大雨
 瓤兒
@@ -27146,7 +27146,7 @@ use_preset_vocabulary: true
 百口莫辯
 百嗎兒
 百團大戰
-百夫長	pak fu1 ciang2
+百夫長	pak4 fu1 ciang2
 百家
 百家姓
 百家樂
@@ -27374,7 +27374,7 @@ use_preset_vocabulary: true
 直了
 直交
 直傳
-直屬長官	jiek zhiuk ciang2 kuoe1
+直屬長官	jiek4 zhiuk4 ciang2 kuoe1
 直心眼兒
 直情徑行
 直截了當
@@ -27899,8 +27899,8 @@ use_preset_vocabulary: true
 確認爲
 確論
 確證
-確鑿	khok tsok
-確鑿不移	khok tsok fek yi1
+確鑿	khok4 tsok4
+確鑿不移	khok4 tsok4 fek4 yi1
 確非
 碼分多址
 碼率
@@ -28783,7 +28783,7 @@ use_preset_vocabulary: true
 粗加工
 粗大
 粗心大意
-粗枝大葉	tshu1 tsy1 da3 yeh
+粗枝大葉	tshu1 tsy1 da3 yeh4
 粗率
 粗知一二
 粘涎
@@ -29457,7 +29457,7 @@ use_preset_vocabulary: true
 罪行累累
 罪該萬死
 罪該處死
-罪證確鑿	zei2 cieng3 khok tsok
+罪證確鑿	zei2 cieng3 khok4 tsok4
 置之不問
 置之死地
 置之死地而後快
@@ -29608,7 +29608,7 @@ use_preset_vocabulary: true
 羽毛狀
 羽狀
 羽狀脈
-羽狀複葉	yu2 zong3 fuk yeh
+羽狀複葉	yu2 zong3 fuk4 yeh4
 翅兒
 翅膀
 翌日
@@ -31395,7 +31395,7 @@ use_preset_vocabulary: true
 船政學堂
 船邊交貨價
 船長	zhioe1 ciang2
-船長室	zhioe1 ciang2 shik
+船長室	zhioe1 ciang2 shik4
 艇甲板
 艇長	dieng2 ciang2
 艦尾
@@ -31578,7 +31578,7 @@ use_preset_vocabulary: true
 英語教學
 英雄交響曲
 英雄人物
-茁壯成長	ciuik tsong3 zhieng1 ciang2
+茁壯成長	ciuik4 tsong3 zhieng1 ciang2
 茁長
 茂盛
 范家謙
@@ -31604,7 +31604,7 @@ use_preset_vocabulary: true
 茲事體大
 茲沃勒
 茶攤ㄦ	dzo1 thae1 ng1
-茶葉末ㄦ	dzo1 yeh moeh ng1
+茶葉末ㄦ	dzo1 yeh4 moeh4 ng1
 茶遲飯晏
 茶館兒
 茶點時間
@@ -31624,7 +31624,7 @@ use_preset_vocabulary: true
 草草了事
 草草率率
 草菅人命
-草葉集	tshau2 yeh zik
+草葉集	tshau2 yeh4 zik4
 草行
 草長馬肥
 草頭方兒
@@ -31734,7 +31734,7 @@ use_preset_vocabulary: true
 莫里斯
 莫里森
 莫里納
-莫里葉	mok li2 yeh
+莫里葉	mok4 li2 yeh4
 莫霍洛維奇
 莫霍洛維奇不連續面
 莫霍面
@@ -31890,29 +31890,29 @@ use_preset_vocabulary: true
 落禮兒
 落花生
 落落大方
-落葉歸根家	lok yeh kiu1 keng1
+落葉歸根家	lok4 yeh4 kiu1 keng1
 落錘
 落雁
 落魄
-葉傑生	yeh gieh sang1
-葉ㄦ	yeh ng1
-葉兩傳	yeh liang2 jioe1
-葉卡捷琳娜	yeh kha2 zieh ling1 nou2
-葉問	yeh meng3
-葉文貴	yeh meng1 kiu3
-葉爾羌	yeh ni2 khiang1
-葉爾羌河	yeh ni2 khiang1 ghou1
-葉爾辛	yeh ni2 sing1
-葉片狀	yeh phiae3 zong3
-葉狀	yeh zong3
-葉狀植物	yeh zong3 zhiek mek
-葉狀體	yeh zong3 thi2
-葉盛蘭	yeh zhieng3 lae1
-葉耳	yeh ni2
-葉苔	yeh dai1
-葉長龍	yeh jiang1 lung1
-葉鼻蝠	yeh bik fuk
-葉鼻蝠	yeh bek fuk
+葉傑生	yeh4 gieh4 sang1
+葉ㄦ	yeh4 ng1
+葉兩傳	yeh4 liang2 jioe1
+葉卡捷琳娜	yeh4 kha2 zieh4 ling1 nou2
+葉問	yeh4 meng3
+葉文貴	yeh4 meng1 kiu3
+葉爾羌	yeh4 ni2 khiang1
+葉爾羌河	yeh4 ni2 khiang1 ghou1
+葉爾辛	yeh4 ni2 sing1
+葉片狀	yeh4 phiae3 zong3
+葉狀	yeh4 zong3
+葉狀植物	yeh4 zong3 zhiek4 mek4
+葉狀體	yeh4 zong3 thi2
+葉盛蘭	yeh4 zhieng3 lae1
+葉耳	yeh4 ni2
+葉苔	yeh4 dai1
+葉長龍	yeh4 jiang1 lung1
+葉鼻蝠	yeh4 bik4 fuk4
+葉鼻蝠	yeh4 bek4 fuk4
 著作人
 著作權人
 著名人物
@@ -32494,9 +32494,9 @@ use_preset_vocabulary: true
 行政事業
 行政公署
 行政區	ghang1 cieng3 khiu1
-行政區劃	ghang1 cieng3 khiu1 wak
-行政區劃圖	ghang1 cieng3 khiu1 wak du1
-行政區域	ghang1 cieng3 khiu1 yuk
+行政區劃	ghang1 cieng3 khiu1 wak4
+行政區劃圖	ghang1 cieng3 khiu1 wak4 du1
+行政區域	ghang1 cieng3 khiu1 yuk4
 行政區畫
 行政命令
 行政員
@@ -33766,41 +33766,41 @@ use_preset_vocabulary: true
 誤認
 誤認爲
 誨人不倦
-說不了	shioeh fek liao2
-說了	shioeh liao2
-說了又說	shioeh liao2 yeu3 shioeh
-說了就算了	shioeh liao2 zieu3 soe3 liao2
-說了算	shioeh liao2 soe3
-說來話長	shioeh lai1 wo3 jiang1
-說個	shioeh keh
-說假話	shioeh ko2 wo3
+說不了	shioeh4 fek4 liao2
+說了	shioeh4 liao2
+說了又說	shioeh4 liao2 yeu3 shioeh4
+說了就算了	shioeh4 liao2 zieu3 soe3 liao2
+說了算	shioeh4 liao2 soe3
+說來話長	shioeh4 lai1 wo3 jiang1
+說個	shioeh4 keh4
+說假話	shioeh4 ko2 wo3
 說參請
 說合了蓋兒了
-說吧	shioeh po1
-說唱文學	shioeh chiang3 meng1 ghok
+說吧	shioeh4 po1
+說唱文學	shioeh4 chiang3 meng1 ghok4
 說士	shiu3 zy2
-說大話	shioeh da3 wo3
-說太平話兒	shioeh tha3 bieng1 wo3 ni1
-說好了	shioeh hau2 liao2
-說定了	shioeh dieng3 liao2
-說客	shiu3 khak
-說岳全傳	shioeh ngok zioe1 jioe3
-說教	shioeh kao3
-說教術	shioeh kao3 zhiuik
-說書人	shioeh shy1 ning1
-說溜了嘴	shioeh lieu3 liao2 tsy2
-說白了	shioeh bak liao2
-說著玩兒	shioeh jiak nguoe3 ni1
-說短論長	shioeh toe2 leng3 jiang1
-說穿了	shioeh chioe1 liao2
-說章兒	shioeh ciang1 ni1
-說罷	shioeh ba2
-說話兒	shioeh wo3 ni1
-說話答禮兒	shioeh wo3 teh li2 ni1
-說鐵騎兒	shioeh thiaeh gi3 ni1
-說長道短	shioeh jiang1 dau2 toe2
-說閑話兒	shioeh ghae1 wo3 ni1
-說頭兒	shioeh deu1 ni1
+說大話	shioeh4 da3 wo3
+說太平話兒	shioeh4 tha3 bieng1 wo3 ni1
+說好了	shioeh4 hau2 liao2
+說定了	shioeh4 dieng3 liao2
+說客	shiu3 khak4
+說岳全傳	shioeh4 ngok4 zioe1 jioe3
+說教	shioeh4 kao3
+說教術	shioeh4 kao3 zhiuik4
+說書人	shioeh4 shy1 ning1
+說溜了嘴	shioeh4 lieu3 liao2 tsy2
+說白了	shioeh4 bak4 liao2
+說著玩兒	shioeh4 jiak4 nguoe3 ni1
+說短論長	shioeh4 toe2 leng3 jiang1
+說穿了	shioeh4 chioe1 liao2
+說章兒	shioeh4 ciang1 ni1
+說罷	shioeh4 ba2
+說話兒	shioeh4 wo3 ni1
+說話答禮兒	shioeh4 wo3 teh4 li2 ni1
+說鐵騎兒	shioeh4 thiaeh4 gi3 ni1
+說長道短	shioeh4 jiang1 dau2 toe2
+說閑話兒	shioeh4 ghae1 wo3 ni1
+說頭兒	shioeh4 deu1 ni1
 誰也
 誰也不
 誰乾淨
@@ -33964,7 +33964,7 @@ use_preset_vocabulary: true
 證券經紀人
 證卷交易所
 證婚人
-證據確鑿	cieng3 kei3 khok tsok
+證據確鑿	cieng3 kei3 khok4 tsok4
 識大體
 識字率
 識文斷字
@@ -34385,7 +34385,7 @@ use_preset_vocabulary: true
 貼補家用
 貽笑大方
 貽笑方家
-貿易	meu3 yek
+貿易	meu3 yek4
 貿易中心
 貿易伙伴
 貿易保護
@@ -34615,7 +34615,7 @@ use_preset_vocabulary: true
 越南戰爭
 越大
 越活越回去
-越長	yoeh ciang2
+越長	yoeh4 ciang2
 趕一會兒
 趕了
 趕任務
@@ -34843,7 +34843,7 @@ use_preset_vocabulary: true
 身材高大
 身板兒
 身無分文
-身無長物	shing1 mu1 jiang1 mek
+身無長物	shing1 mu1 jiang1 mek4
 身著
 身負重任
 身長	shing1 jiang1
@@ -34962,7 +34962,7 @@ use_preset_vocabulary: true
 輪機長
 輪狀
 輪生
-輪生葉	liuing1 sang1 yeh
+輪生葉	liuing1 sang1 yeh4
 輪箍
 輪耕
 輯集
@@ -35456,7 +35456,7 @@ use_preset_vocabulary: true
 遊說	yeu1 shiu3
 遊說團	yeu1 shiu3 doe1
 遊說團體	yeu1 shiu3 doe1 thi2
-遊說集團	yeu1 shiu3 zik doe1
+遊說集團	yeu1 shiu3 zik4 doe1
 遊遊磨磨兒
 運動學
 運動家
@@ -35857,7 +35857,7 @@ use_preset_vocabulary: true
 還用
 還用在
 還用於
-還用說	wae1 yung3 shioeh
+還用說	wae1 yung3 shioeh4
 還由
 還痛
 還發
@@ -35902,11 +35902,11 @@ use_preset_vocabulary: true
 還討
 還記得我
 還設
-還說	wae1 shioeh
-還說在	wae1 shioeh lai2
-還說在	wae1 shioeh zai2
-還說是	wae1 shioeh zy2
-還說有	wae1 shioeh yeu2
+還說	wae1 shioeh4
+還說在	wae1 shioeh4 lai2
+還說在	wae1 shioeh4 zai2
+還說是	wae1 shioeh4 zy2
+還說有	wae1 shioeh4 yeu2
 還調
 還談
 還請
@@ -36033,8 +36033,8 @@ use_preset_vocabulary: true
 部長	bu2 ciang2
 部長會	bu2 ciang2 wei3
 部長會議	bu2 ciang2 wei3 ngi3
-部長級	bu2 ciang2 kik
-部長級會議	bu2 ciang2 kik wei3 ngi3
+部長級	bu2 ciang2 kik4
+部長級會議	bu2 ciang2 kik4 wei3 ngi3
 部隊長	bu2 dei3 ciang2
 郭子乾
 郵傳部
@@ -36090,7 +36090,7 @@ use_preset_vocabulary: true
 酉陽土家族苗族自治縣
 酋長	zieu1 ciang2
 酋長制度	zieu1 ciang2 ci3 du3
-酋長國	zieu1 ciang2 kuek
+酋長國	zieu1 ciang2 kuek4
 配了
 配分
 配對兒
@@ -36596,11 +36596,11 @@ use_preset_vocabulary: true
 鑽個洞
 鑽兒
 鑽勁兒
-長一智	ciang2 ik tsy3
-長三角	jiang1 sae1 kok
-長三角經濟區	jiang1 sae1 kok kieng1 tsi3 khiu1
+長一智	ciang2 ik4 tsy3
+長三角	jiang1 sae1 kok4
+長三角經濟區	jiang1 sae1 kok4 kieng1 tsi3 khiu1
 長上	ciang2 zhiang2
-長不大	ciang2 fek dou3
+長不大	ciang2 fek4 dou3
 長世	jiang1 shi3
 長久	jiang1 kieu2
 長久之計	jiang1 kieu2 tsy1 ki3
@@ -36609,15 +36609,15 @@ use_preset_vocabulary: true
 長亭	jiang1 dieng1
 #長人
 長今	jiang1 kieng1
-長他人志氣滅自己威風	ciang2 thou1 ning1 tsy3 khi3 mieh zy3 ki2 iu1 fung1
+長他人志氣滅自己威風	ciang2 thou1 ning1 tsy3 khi3 mieh4 zy3 ki2 iu1 fung1
 長住	jiang1 jiu3
 長信	jiang1 sing3
 長假	jiang1 ko3
 長傳	jiang1 jioe1
 長兄	ciang2 hioeng1
 長公
-長出	ciang2 chiuik
-長出來	ciang2 chiuik lai1
+長出	ciang2 chiuik4
+長出來	ciang2 chiuik4 lai1
 長刀	jiang1 tau1
 長列
 長別
@@ -36628,13 +36628,13 @@ use_preset_vocabulary: true
 長吁
 長吁短嘆
 長吏
-長君之惡	ciang2 kiuing1 tsy1 ok
+長君之惡	ciang2 kiuing1 tsy1 ok4
 長命	jiang1 mieng3
 長命富貴	jiang1 mieng3 fu3 kiu3
-長命百歲	jiang1 mieng3 pak siu3
+長命百歲	jiang1 mieng3 pak4 siu3
 長命鎖	jiang1 mieng3 sou2
 長嘆	jiang1 thae3
-長嘆一聲	jiang1 thae3 ik shieng1
+長嘆一聲	jiang1 thae3 ik4 shieng1
 長嘯	jiang1 siao3
 長圓
 長在
@@ -36657,10 +36657,10 @@ use_preset_vocabulary: true
 長天老日
 長女	ciang2 ni2
 長姊	ciang2 tsy2
-長媳	ciang2 siek
+長媳	ciang2 siek4
 長嫂如母	ciang2 sau2 ni1 meu2
 長子	ciang2 tsy2
-長子的名份	ciang2 tsy2 tiek mieng1 veng3
+長子的名份	ciang2 tsy2 tiek4 mieng1 veng3
 長子縣
 長存	jiang1 zoeng1
 長孫	ciang2 soeng1
@@ -36669,7 +36669,7 @@ use_preset_vocabulary: true
 長安	jiang1 oe1
 長安人	jiang1 oe1 ning1
 長安區	jiang1 oe1 khiu1
-長安福特	jiang1 oe1 fuk dek
+長安福特	jiang1 oe1 fuk4 dek4
 長安街	jiang1 oe1 ka1
 長官	ciang2 kuoe1
 長寧	jiang1 nieng1
@@ -36682,7 +36682,7 @@ use_preset_vocabulary: true
 長尾猴	jiang1 mi2 gheu1
 長尾猿	jiang1 mi2 yoe1
 長局
-長山山脈	jiang1 sae1 sae1 mak
+長山山脈	jiang1 sae1 sae1 mak4
 長山島	jiang1 sae1 tau2
 長島	jiang1 tau2
 長島冰茶	jiang1 tau2 pieng1 dzo1
@@ -36693,10 +36693,10 @@ use_preset_vocabulary: true
 長嶺縣	jiang1 lieng2 yoe3
 長巷	jiang1 ghong3
 長干巷	jiang1 koe1 ghong3
-長干曲	jiang1 koe1 khiuk
+長干曲	jiang1 koe1 khiuk4
 長平	jiang1 bieng1
 長平之戰	jiang1 bieng1 tsy1 cie3
-長年累月	jiang1 niae1 liu2 ngioeh
+長年累月	jiang1 niae1 liu2 ngioeh4
 長幼	ciang2 ieu3
 長幼有序	ciang2 ieu3 yeu2 zi2
 長庚
@@ -36708,7 +36708,7 @@ use_preset_vocabulary: true
 長形	jiang1 yeng1
 長征	jiang1 cieng1
 長徑	jiang1 kieng3
-長得	ciang2 tek
+長得	ciang2 tek4
 長性
 長恨	jiang1 gheng3
 長恨歌	jiang1 gheng3 kou1
@@ -36751,7 +36751,7 @@ use_preset_vocabulary: true
 長林
 長林豐草
 長柄	jiang1 pieng3
-長柄勺子	jiang1 pieng3 zhiak tsy2
+長柄勺子	jiang1 pieng3 zhiak4 tsy2
 長柄大鐮刀	jiang1 pieng3 dou3 lie1 tau1
 長條	jiang1 diao1
 長條兒	jiang1 diao1 ni1
@@ -36764,12 +36764,12 @@ use_preset_vocabulary: true
 長榮海運	jiang1 yoeng1 hai2 yuing3
 長榮航空	jiang1 yoeng1 ghong1 khung1
 長槍	jiang1 tshiang1
-長樂	jiang1 lok
-長樂公主	jiang1 lok kung1 ciu2
-長樂市	jiang1 lok zy2
-長樂未央	jiang1 lok mi3 iang1
+長樂	jiang1 lok4
+長樂公主	jiang1 lok4 kung1 ciu2
+長樂市	jiang1 lok4 zy2
+長樂未央	jiang1 lok4 mi3 iang1
 長機	ciang2 ki1
-長歌當哭	jiang1 kou1 tong1 khuk
+長歌當哭	jiang1 kou1 tong1 khuk4
 長此以往	jiang1 tshy2 yi2 yong2
 長武	jiang1 mu2
 長武縣	jiang1  mu2 yoe3
@@ -36781,17 +36781,17 @@ use_preset_vocabulary: true
 長汀	jiang1 thieng1
 長汀縣	jiang1 thieng1 yoe3
 長江	jiang1 kong1
-長江三峽	jiang1 kong1 sae1 ghaeh
-長江三角	jiang1 kong1 sae1 kok
-長江三角洲	jiang1 kong1 sae1 kok cieu1
-長江三角洲經濟區	jiang1 kong1 sae1 kok cieu1 kieng1 tsi3 khiu1
+長江三峽	jiang1 kong1 sae1 ghaeh4
+長江三角	jiang1 kong1 sae1 kok4
+長江三角洲	jiang1 kong1 sae1 kok4 cieu1
+長江三角洲經濟區	jiang1 kong1 sae1 kok4 cieu1 kieng1 tsi3 khiu1
 長江口	jiang1 kong1 kheu2
 長江大橋	jiang1 kong1 da3 giau1
 長江後浪	jiang1 kong1 gheu2 long3
 長江後浪推前浪	jiang1 kong1 gheu2 long3 thei1 ziae1 long3
-長江流域	jiang1 kong1 lieu1 yuk
+長江流域	jiang1 kong1 lieu1 yuk4
 長江證券	jiang1 kong1 cieng3 khioe3
-長江電力	jiang1 kong1 diae3 liek
+長江電力	jiang1 kong1 diae3 liek4
 長沙	jiang1 so1
 長沙人	jiang1 so1 ning1
 長沙市	jiang1 so1 zy2
@@ -36820,67 +36820,67 @@ use_preset_vocabulary: true
 長灘	jiang1 thae1
 長焦	jiang1 tsiau1
 長煙	jiang1 iae1
-長煙一空	jiang1 iae1 ik khung1
+長煙一空	jiang1 iae1 ik4 khung1
 長牙	jiang1 ngo1
-長物	jiang1 mek
+長物	jiang1 mek4
 長生	jiang1 sang1
-長生不死	jiang1 sang1 fek sy2
-長生不老	jiang1 sang1 fek lau2
+長生不死	jiang1 sang1 fek4 sy2
+長生不老	jiang1 sang1 fek4 lau2
 長生久視	jiang1 sang1 kieu2 zy3
 長生殿	jiang1 sang1 diae3
-長生祿位	jiang1 sang1 luk yu3
+長生祿位	jiang1 sang1 luk4 yu3
 長生草	jiang1 sang1 tshau2
-長生藥	jiang1 sang1 yak
+長生藥	jiang1 sang1 yak4
 長男	ciang2 ne1
-長白	jiang1 bak
-長白山	jiang1 bak sae1
-長白山地	jiang1 bak sae1 di3
-長白山天池	jiang1 bak sae1 thiae1 dzy1
-長白朝鮮族自治縣	jiang1 bak ciau1 sie1 zuk zy3 dzy3 yoe3
-長白縣	jiang1 bak yoe3
-長白鎮	jiang1 bak cing3
+長白	jiang1 bak4
+長白山	jiang1 bak4 sae1
+長白山地	jiang1 bak4 sae1 di3
+長白山天池	jiang1 bak4 sae1 thiae1 dzy1
+長白朝鮮族自治縣	jiang1 bak4 ciau1 sie1 zuk4 zy3 dzy3 yoe3
+長白縣	jiang1 bak4 yoe3
+長白鎮	jiang1 bak4 cing3
 長相	ciang2 siang3
 長相左右
 長相思	jiang1 siang1 sy1
 長眠	jiang1 miae1
-長眠不醒	jiang1 miae1 fek sieng2
+長眠不醒	jiang1 miae1 fek4 sieng2
 長著
 長矛	jiang1 meu1
 長短	jiang1 toe2
-長短不一	jiang1 toe2 fek ik
-長短不齊	jiang1 toe2 fek zi1
+長短不一	jiang1 toe2 fek4 ik4
+長短不齊	jiang1 toe2 fek4 zi1
 長短句	jiang1 toe2 kiu3
 長短詩	jiang1 toe2 sy1
 長石
 長程	jiang1 jieng1
-長程計劃	jiang1 jieng1 ki3 wak
+長程計劃	jiang1 jieng1 ki3 wak4
 長程飛彈	jiang1 jieng1 fi1 dae3
 長空	jiang1 khung1
-長笛	jiang1 diek
-長筒襪	jiang1 dung1 maeh
-長筒襪子	jiang1 dung1 maeh tsy2
+長笛	jiang1 diek4
+長筒襪	jiang1 dung1 maeh4
+長筒襪子	jiang1 dung1 maeh4 tsy2
 長筒靴	jiang1 dung1 hio1
-長策	jiang1 tshak
+長策	jiang1 tshak4
 長篇	jiang1 phie1
 長篇大論	jiang1 phie1 da3 leng3
-長篇小說	jiang1 phie1 siau2 shioeh
-長篇累牘	jiang1 phie1 liu2 duk
+長篇小說	jiang1 phie1 siau2 shioeh4
+長篇累牘	jiang1 phie1 liu2 duk4
 長篇連載	jiang1 phie1 lie1 tsai3
-長約	jiang1 iak
+長約	jiang1 iak4
 長紅	jiang1 wung1
 長統	jiang1 thung2
 長統靴	jiang1 thung2 hio1
 長絲	jiang1 sy1
 長線	jiang1 sie3
 長編	jiang1 piae1
-長繩繫日	jiang1 zhieng1 kiek nik
-長繩繫景	jiang1 zhieng1 kiek kieng2
+長繩繫日	jiang1 zhieng1 kiek4 nik4
+長繩繫景	jiang1 zhieng1 kiek4 kieng2
 長纓	jiang1 ieng1
 長老	ciang2 lau2
 長老教會	ciang2 lau2 kao3 wei3
 長老會	ciang2 lau2 wei3
 長者	ciang2 cio2
-長肉	ciang2 niuk
+長肉	ciang2 niuk4
 長胖	ciang2 phong3
 長腿	jiang1 thei2
 長膘	ciang2 biau2
@@ -36891,9 +36891,9 @@ use_preset_vocabulary: true
 長至	ciang2 tsy3
 長興	jiang1 hieng1
 長興縣	jiang1 hieng1 yoe3
-長舌	jiang1 zhieh
-長舌夫	jiang1 zhieh fu1
-長舌婦	jiang1 zhieh veu2
+長舌	jiang1 zhieh4
+長舌夫	jiang1 zhieh4 fu1
+長舌婦	jiang1 zhieh4 veu2
 長草區
 長葛
 長葛市
@@ -36911,23 +36911,23 @@ use_preset_vocabulary: true
 長袖善舞	jiang1 zieu3 zhie2 mu2
 長裙	jiang1 giuing1
 長褲	jiang1 khu3
-長見識	ciang2 kiae3 shiek
+長見識	ciang2 kiae3 shiek4
 長親
-長角羊	jiang1 kok yang1
+長角羊	jiang1 kok4 yang1
 長計	jiang1 ki3
 長詩	jiang1 sy1
 長話	jiang1 wo3
-長話短說	jiang1 wo3 toe2 shioeh
+長話短說	jiang1 wo3 toe2 shioeh4
 長調	jiang1 diao3
 長談	jiang1 dae1
-長谷	jiang1 kuk
-長谷川	jiang1 kuk chioe1
+長谷	jiang1 kuk4
+長谷川	jiang1 kuk4 chioe1
 長豐縣	jiang1 fung1 yoe3
 長起	ciang2 khi2
 長起來	ciang2 khi2 lai1
-長足	jiang1 tsiuk
-長足性	jiang1 tsiuk sieng3
-長足進步	jiang1 tsiuk tsing3 bu3
+長足	jiang1 tsiuk4
+長足性	jiang1 tsiuk4 sieng3
+長足進步	jiang1 tsiuk4 tsing3 bu3
 長跑	jiang1 bao1
 長跑運動員	jiang1 bao1 yuing3 dung2 yoe1
 長距離	jiang1 gei2 li1
@@ -36940,15 +36940,15 @@ use_preset_vocabulary: true
 長途旅行	jiang1 du1 li2 ghang1
 長途汽車	jiang1 du1 khi3 chio1
 長途話費	jiang1 du1 wo3 fi3
-長途跋涉	jiang1 du1 boeh zhieh
+長途跋涉	jiang1 du1 boeh4 zhieh4
 長途車	jiang1 du1 chio1
 長途電話	jiang1 du1 diae3 wo3
 長途飛行	jiang1 du1 fi1 ghang1
 長逝	jiang1 zhi3
 長進	ciang2 tsing3
 長過	jiang1 kou3
-長達	jiang1 daeh
-長遠利益	jiang1 yoe2 li3 iek
+長達	jiang1 daeh4
+長遠利益	jiang1 yoe2 li3 iek4
 長遠性	jiang1 yoe2 sieng3
 長野	jiang1 ya2
 長野縣	jiang1 ya2 yoe3
@@ -36957,12 +36957,12 @@ use_preset_vocabulary: true
 長釣	jiang1 tiao3
 長長	jiang1 jiang1
 長長地	jiang1 jiang1 di3
-長長的	jiang1 jiang1 kek
-長長的	jiang1 jiang1 tiek
+長長的	jiang1 jiang1 kek4
+長長的	jiang1 jiang1 tiek4
 長長短短	jiang1 jiang1 toe2 toe2
 長門	jiang1 meng1
 長陽	jiang1 yang1
-長陽土家族自治縣	jiang1 yang1 thu2 ko1 zuk zy3 dzy3 yoe3
+長陽土家族自治縣	jiang1 yang1 thu2 ko1 zuk4 zy3 dzy3 yoe3
 長隊	jiang1 dei3
 長電	jiang1 diae3
 長青	jiang1 tshieng1
@@ -36977,26 +36977,26 @@ use_preset_vocabulary: true
 長順縣
 長頭髮
 長頸瓶	jiang1 kieng2 bieng1
-長頸鹿	jiang1 kieng2 luk
+長頸鹿	jiang1 kieng2 luk4
 長頸龍	jiang1 kieng2 lung1
 長風	jiang1 fung1
 長風破浪	jiang1 fung1 phou3 long3
 長風萬里	jiang1 fung1 mae3 li2
 長駐	jiang1 ciu3
 長驅	jiang1 khiu1
-長驅直入	jiang1 khiu1 jiek nik
+長驅直入	jiang1 khiu1 jiek4 nik4
 長骨
 長高	ciang2 kau1
-長髮	jiang1 faeh
+長髮	jiang1 faeh4
 長鬍	jiang1 wu1
 長鬚	jiang1 siu1
 長鬚鯨	jiang1 siu1 gieng1
 長鳴	jiang1 mieng1
-長黑	ciang2 hek
+長黑	ciang2 hek4
 長點心眼	ciang2 tiae2 sing1 ngae2
 長鼓	jiang1 ku2
-長鼻目	jiang1 bik muk
-長鼻目	jiang1 bek muk
+長鼻目	jiang1 bik4 muk4
+長鼻目	jiang1 bek4 muk4
 長齋	jiang1 tsa1
 長龍	jiang1 lung1
 門兒
@@ -37150,7 +37150,7 @@ use_preset_vocabulary: true
 間腦
 間色
 間苗
-間葉幹	kae3 yeh koe3
+間葉幹	kae3 yeh4 koe3
 間諜
 間諜活動
 間諜片
@@ -38802,7 +38802,7 @@ use_preset_vocabulary: true
 飛行記錄器
 飛行鐘
 飛行雲
-飛躍成長	fi1 yak zhieng1 ciang2
+飛躍成長	fi1 yak4 zhieng1 ciang2
 飛鳥
 飛鳥時代
 飛鳥盡良弓藏
@@ -39250,7 +39250,7 @@ use_preset_vocabulary: true
 高行健
 高貴
 高貴不貴
-高速增長	kau1 suk tseng1 ciang2
+高速增長	kau1 suk4 tseng1 ciang2
 高速率
 高速行駛
 高長虹
@@ -39307,7 +39307,7 @@ use_preset_vocabulary: true
 鬥爭意志
 鬥爭方式
 鬥牌
-鬥葉ㄦ	teu3 yeh ng1
+鬥葉ㄦ	teu3 yeh4 ng1
 鬥豔爭芳
 鬥趣兒
 鬥鴨
@@ -39915,7 +39915,7 @@ use_preset_vocabulary: true
 葡萄
 肥皂
 下巴
-瀑布	buk pu3
+瀑布	buk4 pu3
 龜裂
 契丹
 特爲
@@ -40153,7 +40153,7 @@ use_preset_vocabulary: true
 一萬
 一萬個字
 一落式
-一葉	ik yeh
+一葉	ik4 yeh4
 一跌
 一遍
 一道
@@ -41617,7 +41617,7 @@ use_preset_vocabulary: true
 子孫圓
 子豺
 子婿
-子葉	tsy2 yeh
+子葉	tsy2 yeh4
 子項
 子群
 子說
@@ -41726,7 +41726,7 @@ use_preset_vocabulary: true
 小滑頭
 小牌位
 小結帽子
-小葉	siau2 yeh
+小葉	siau2 yeh4
 小費
 小嗓
 小塘
@@ -42283,7 +42283,7 @@ use_preset_vocabulary: true
 中場
 中就
 中期
-中葉	ciung1 yeh
+中葉	ciung1 yeh4
 中飯辰光
 中新
 中楷
@@ -42593,8 +42593,8 @@ use_preset_vocabulary: true
 五筆
 五筒
 五萬
-五葉	ngu2 yeh
-五葉	ng2 yeh
+五葉	ngu2 yeh4
+五葉	ng2 yeh4
 五街
 五遍
 五道
@@ -42649,7 +42649,7 @@ use_preset_vocabulary: true
 井乾
 井蓋
 井繩
-什葉	zhik yeh
+什葉	zhik4 yeh4
 什麼
 什樣錦
 什錦
@@ -43455,8 +43455,8 @@ use_preset_vocabulary: true
 日夜
 日或
 日長
-日長世久	nik jiang1 shi3 kieu2
-日長夜大	nik ciang2 ya3 dou3
+日長世久	nik4 jiang1 shi3 kieu2
+日長夜大	nik4 ciang2 ya3 dou3
 日思夜想
 日星
 日陣裏
@@ -43734,7 +43734,7 @@ use_preset_vocabulary: true
 水景
 水絲
 水落管子
-水葉蛇	shiu2 yeh zhio1
+水葉蛇	shiu2 yeh4 zhio1
 水裏
 水費
 水楊
@@ -44763,7 +44763,7 @@ use_preset_vocabulary: true
 巨蟒
 巨壑
 巨翼
-巨瀑	gei2 buk
+巨瀑	gei2 buk4
 巨額
 巨騙
 巨鯨
@@ -45182,7 +45182,7 @@ use_preset_vocabulary: true
 末稍
 末筆
 末結
-末葉	moeh yeh
+末葉	moeh4 yeh4
 本不
 本月
 本生
@@ -45313,7 +45313,7 @@ use_preset_vocabulary: true
 玉液
 玉釵
 玉階
-玉葉	ngiuk yeh
+玉葉	ngiuk4 yeh4
 玉裏
 玉塑
 玉墜
@@ -45330,7 +45330,7 @@ use_preset_vocabulary: true
 瓜苗
 瓜時
 瓜棚
-瓜葉	kuo1 yeh
+瓜葉	kuo1 yeh4
 瓜葛
 瓜類
 甘汁
@@ -47383,7 +47383,7 @@ use_preset_vocabulary: true
 百搭
 百無一能
 百萬
-百葉	pak yeh
+百葉	pak4 yeh4
 百感
 百會
 百腳
@@ -47403,7 +47403,7 @@ use_preset_vocabulary: true
 竹馬
 竹黃
 竹棍
-竹葉	ciuk yeh
+竹葉	ciuk4 yeh4
 竹凳
 竹榻
 竹箕
@@ -48114,7 +48114,7 @@ use_preset_vocabulary: true
 佛塔
 佛然
 佛像
-佛殿	vek diae3
+佛殿	vek4 diae3
 佛經
 佛號
 佛說
@@ -48261,7 +48261,7 @@ use_preset_vocabulary: true
 初階
 初晴
 初期	tshu1 gi1
-初葉	tshu1 yeh
+初葉	tshu1 yeh4
 初會
 初綻
 初學
@@ -49266,7 +49266,7 @@ use_preset_vocabulary: true
 沒不通風
 沒心想
 沒扔
-沒用場	mek yung3 jiang1
+沒用場	mek4 yung3 jiang1
 沒安
 沒老
 沒辰光
@@ -51348,7 +51348,7 @@ use_preset_vocabulary: true
 林宛
 林區	ling1 khiu1
 林場
-林葉	ling1 yeh
+林葉	ling1 yeh4
 林際
 果是
 枝丫
@@ -51357,7 +51357,7 @@ use_preset_vocabulary: true
 枝條
 枝梗
 枝椏
-枝葉	tsy1 yeh
+枝葉	tsy1 yeh4
 枝詞
 枝節
 枝榦
@@ -51871,7 +51871,7 @@ use_preset_vocabulary: true
 育紅
 肴饌
 肺心
-肺葉	fi3 yeh
+肺葉	fi3 yeh4
 肺熱
 肺頭
 臥下
@@ -52289,7 +52289,7 @@ use_preset_vocabulary: true
 青蛇
 青魚
 青麥麥
-青葉	tshieng1 yeh
+青葉	tshieng1 yeh4
 青塚
 青綠其其
 青緞
@@ -52910,7 +52910,7 @@ use_preset_vocabulary: true
 屏保	bieng1 pau2
 屏風	bieng1 fung1
 屏條	bieng1 diao1
-屏幕	bieng1 mok
+屏幕	bieng1 mok4
 屏障	bieng1 ciang1
 屏蔽	bieng1 pi3
 差人
@@ -53423,7 +53423,7 @@ use_preset_vocabulary: true
 枯巧
 枯枝
 枯啞
-枯葉	khu1 yeh
+枯葉	khu1 yeh4
 枳殼
 枳實
 枴杖
@@ -53437,7 +53437,7 @@ use_preset_vocabulary: true
 柏子
 柏油筒
 柏高
-柏葉	pak yeh
+柏葉	pak4 yeh4
 柏楊
 某女
 某月
@@ -53564,7 +53564,7 @@ use_preset_vocabulary: true
 柳條
 柳梢
 柳絮
-柳葉	lieu2 yeh
+柳葉	lieu2 yeh4
 柳綠
 柳毅
 柵門
@@ -54083,7 +54083,7 @@ use_preset_vocabulary: true
 秋涼夏薄
 秋野
 秋景
-秋葉	tshieu1 yeh
+秋葉	tshieu1 yeh4
 秋暮
 秋賴柴
 秋聲
@@ -54130,7 +54130,7 @@ use_preset_vocabulary: true
 約見
 約言
 約定
-約法	iak faeh
+約法	iak4 faeh4
 約長
 約是
 約計
@@ -54214,7 +54214,7 @@ use_preset_vocabulary: true
 紅焰
 紅筆
 紅紫
-紅葉	wung1 yeh
+紅葉	wung1 yeh4
 紅運
 紅遍
 紅暈
@@ -54370,7 +54370,7 @@ use_preset_vocabulary: true
 茶淘飯
 茶場
 茶湯
-茶葉	dzo1 yeh
+茶葉	dzo1 yeh4
 茶會
 茶寮
 茶館店
@@ -54399,7 +54399,7 @@ use_preset_vocabulary: true
 草黃
 草場
 草棚棚
-草葉	tshau2 yeh
+草葉	tshau2 yeh4
 草間
 草窠
 草賊
@@ -55979,7 +55979,7 @@ use_preset_vocabulary: true
 桐鄉辣醬
 桑苗
 桑棗
-桑葉	song1 yeh
+桑葉	song1 yeh4
 桑達
 桑樹蕈
 桑蘭
@@ -56746,10 +56746,10 @@ use_preset_vocabulary: true
 荷花糕	ghou1 huo1 kau1
 荷流	ghou2 lieu1
 荷馬	ghou1 mo2
-荷葉	ghou1 yeh
-荷葉粉蒸肉	ghou1 yeh feng2 cieng1 niuk
-荷葉邊	ghou1 yeh piae1
-荷澤	ghou1 dzak
+荷葉	ghou1 yeh4
+荷葉粉蒸肉	ghou1 yeh4 feng2 cieng1 niuk4
+荷葉邊	ghou1 yeh4 piae1
+荷澤	ghou1 dzak4
 荼毒
 荼盞
 荼館店
@@ -57103,13 +57103,13 @@ use_preset_vocabulary: true
 造反到
 造句
 造好	zau2 hau2
-造物	zau2 mek
-造個	zau2 keh
+造物	zau2 mek4
+造個	zau2 keh4
 造假	zau2 ko2
 造訪	tshau3 fong3
 造詣	tshau3 ngi3
-登峰造極	teng1 fung1 tshau3 giek
-登峰造極	teng1 fung1 tshau3 giek
+登峰造極	teng1 fung1 tshau3 giek4
+登峰造極	teng1 fung1 tshau3 giek4
 造禍
 造愛
 造孽
@@ -57227,7 +57227,7 @@ use_preset_vocabulary: true
 針紮
 針麻
 針插
-針葉	cing1 yeh
+針葉	cing1 yeh4
 針織
 閃出
 閃失
@@ -58061,7 +58061,7 @@ use_preset_vocabulary: true
 密技
 密信
 密約
-密葉	mik yeh
+密葉	mik4 yeh4
 密會
 密縫
 密霧
@@ -58297,7 +58297,7 @@ use_preset_vocabulary: true
 得慢
 得緊
 從小	ziung1 siau2
-從不	ziung1 fek
+從不	ziung1 fek4
 從中
 從今
 從公
@@ -58345,7 +58345,7 @@ use_preset_vocabulary: true
 從優
 從簡
 從嚴
-從屬	ziung1 zhiuk
+從屬	ziung1 zhiuk4
 悉尼
 悠哉
 悠閑
@@ -58558,7 +58558,7 @@ use_preset_vocabulary: true
 敗衰
 敗寇
 敗絮
-敗葉	ba3 yeh
+敗葉	ba3 yeh4
 敘說
 敘寫
 教下
@@ -58631,7 +58631,7 @@ use_preset_vocabulary: true
 梅毒
 梅紅
 梅香
-梅葉	mei1 yeh
+梅葉	mei1 yeh4
 梅裏
 梗子
 梗固頭
@@ -59305,7 +59305,7 @@ use_preset_vocabulary: true
 細猢猻
 細發
 細筆
-細葉	si3 yeh
+細葉	si3 yeh4
 細黑
 細圓子
 細微
@@ -59413,7 +59413,7 @@ use_preset_vocabulary: true
 菜單
 菜場
 菜窖
-菜葉	tshai3 yeh
+菜葉	tshai3 yeh4
 菜飯
 菜蔬
 菜譜
@@ -59423,7 +59423,7 @@ use_preset_vocabulary: true
 菲薄
 菸毒
 菸害
-菸葉	ei3 yeh
+菸葉	ei3 yeh4
 萊因
 萊塞
 萊頓
@@ -59948,7 +59948,7 @@ use_preset_vocabulary: true
 黃鳥
 黃渡
 黃湯
-黃葉	wong1 yeh
+黃葉	wong1 yeh4
 黃道日腳
 黃黑
 黃源
@@ -61186,7 +61186,7 @@ use_preset_vocabulary: true
 殘根
 殘破
 殘荷
-殘葉	zae1 yeh
+殘葉	zae1 yeh4
 毽子
 氮肥
 氯化
@@ -62274,7 +62274,7 @@ use_preset_vocabulary: true
 落場勢
 落湯
 落發
-落葉	lok yeh
+落葉	lok4 yeh4
 落搞
 落槌
 落腳貨
@@ -62287,42 +62287,42 @@ use_preset_vocabulary: true
 落頭
 落霞
 落鎖
-落蘇	lok su1	1000
+落蘇	lok4 su1	1000
 落露水
-葉子	yeh tsy2
-葉公好龍	shieh kung1 hau3 lung1
-葉片	yeh phiae3
-葉多	yeh tou1
-葉尖	yeh tsie1
-葉肉	yeh niuk
-葉舌	yeh zhieh
-葉芝	yeh tsy1
-葉芽	yeh ngo1
-葉枝	yeh tsy1
-葉門	yeh meng1
-葉城	yeh zhieng1
-葉挺	yeh dieng2
-葉柄	yeh pieng3
-葉面	yeh mie3
-葉朗	yeh long2
-葉脈	yeh mak
-葉莖	yeh ghang1
-葉針	yeh cing1
-葉強	yeh giang1
-葉斑	yeh pae1
-葉腋	yeh yek
-葉葉	yeh yeh
-葉蜂	yeh fung1
-葉蔓	yeh mae3
-葉酸	yeh soe1
-葉蝶	yeh diaeh
-葉輪	yeh liuing1
-葉樹	yeh zhiu3
-葉縣	shieh yoe3
-葉縫	yeh vung3
-葉鞘	yeh sao1
-葉叢	yeh zung1
-葉蘭	yeh lae1
+葉子	yeh4 tsy2
+葉公好龍	shieh4 kung1 hau3 lung1
+葉片	yeh4 phiae3
+葉多	yeh4 tou1
+葉尖	yeh4 tsie1
+葉肉	yeh4 niuk4
+葉舌	yeh4 zhieh4
+葉芝	yeh4 tsy1
+葉芽	yeh4 ngo1
+葉枝	yeh4 tsy1
+葉門	yeh4 meng1
+葉城	yeh4 zhieng1
+葉挺	yeh4 dieng2
+葉柄	yeh4 pieng3
+葉面	yeh4 mie3
+葉朗	yeh4 long2
+葉脈	yeh4 mak4
+葉莖	yeh4 ghang1
+葉針	yeh4 cing1
+葉強	yeh4 giang1
+葉斑	yeh4 pae1
+葉腋	yeh4 yek4
+葉葉	yeh4 yeh4
+葉蜂	yeh4 fung1
+葉蔓	yeh4 mae3
+葉酸	yeh4 soe1
+葉蝶	yeh4 diaeh4
+葉輪	yeh4 liuing1
+葉樹	yeh4 zhiu3
+葉縣	shieh4 yoe3
+葉縫	yeh4 vung3
+葉鞘	yeh4 sao1
+葉叢	yeh4 zung1
+葉蘭	yeh4 lae1
 葛嘴
 葡京
 董貞
@@ -63573,7 +63573,7 @@ use_preset_vocabulary: true
 新報
 新智力
 新筍
-新葉	sing1 yeh
+新葉	sing1 yeh4
 新貼
 新開店
 新新派
@@ -63898,7 +63898,7 @@ use_preset_vocabulary: true
 煙棒
 煙窗
 煙絲
-煙葉	iae1 yeh
+煙葉	iae1 yeh4
 煙蒂
 煙農
 煙熏
@@ -65101,7 +65101,7 @@ use_preset_vocabulary: true
 嫩莖
 嫩喫
 嫩萼
-嫩葉	noeng3 yeh
+嫩葉	noeng3 yeh4
 嫩藕
 孵小雞
 孵化
@@ -65150,7 +65150,7 @@ use_preset_vocabulary: true
 寬狹
 寬假
 寬帶山
-寬葉	khuoe1 yeh
+寬葉	khuoe1 yeh4
 寬圓
 寬解
 寬綽
@@ -65595,7 +65595,7 @@ use_preset_vocabulary: true
 碧浪
 碧清
 碧掌
-碧葉	piek yeh
+碧葉	piek4 yeh4
 碧溪
 碧碧綠
 碧綠生青
@@ -65735,7 +65735,7 @@ use_preset_vocabulary: true
 管賬
 管轄
 管顧
-箬葉	niak yeh
+箬葉	niak4 yeh4
 箸籠
 粹白
 粼光
@@ -65804,7 +65804,7 @@ use_preset_vocabulary: true
 綠隊
 綠堤
 綠絨
-綠葉	luk yeh
+綠葉	luk4 yeh4
 綠遍
 綠蔭蔭
 綠碧
@@ -65938,7 +65938,7 @@ use_preset_vocabulary: true
 腐臭
 腐惡
 腐殖
-腐葉	vu2 yeh
+腐葉	vu2 yeh4
 膀勁
 膏滋藥
 膏澤
@@ -66121,7 +66121,7 @@ use_preset_vocabulary: true
 說和
 說定
 說明
-說服	shiu3 vuk
+說服	shiu3 vuk4
 說法
 說的
 說是
@@ -67944,7 +67944,7 @@ use_preset_vocabulary: true
 樹掛
 樹頂
 樹棍
-樹葉	zhiu3 yeh
+樹葉	zhiu3 yeh4
 樹碑
 樹腰
 樹榦
@@ -68973,7 +68973,7 @@ use_preset_vocabulary: true
 篾笆
 篾蓆
 簇居
-簇葉	tshuk yeh
+簇葉	tshuk4 yeh4
 簇嶄全新
 糞肥
 糞臭
@@ -69434,7 +69434,7 @@ use_preset_vocabulary: true
 霜害
 霜痕
 霜期
-霜葉	shiong1 yeh
+霜葉	shiong1 yeh4
 霞光
 霞帔
 霞彩
@@ -72732,7 +72732,7 @@ use_preset_vocabulary: true
 椴木
 椿樹
 楓林路
-楓葉	fung1 yeh
+楓葉	fung1 yeh4
 楚代
 極弗
 極裏極呴
@@ -72742,7 +72742,7 @@ use_preset_vocabulary: true
 槌棒
 槐莢
 槳櫓
-槳葉	tsiang2 yeh
+槳葉	tsiang2 yeh4
 樁樁
 樁機
 樅陽
@@ -73111,9 +73111,9 @@ use_preset_vocabulary: true
 # 萬俟
 萬衆
 # 落泊
-葉巖	yeh ngie1
-葉茂	yeh meu3
-葉韻	yeh yuing3
+葉巖	yeh4 ngie1
+葉茂	yeh4 meu3
+葉韻	yeh4 yuing3
 葛咾
 葛嚜
 葛末好唻
@@ -74634,8 +74634,8 @@ use_preset_vocabulary: true
 五斜六角
 五攤八司
 五香花生米
-五香茶葉蛋	ngu2 hiang1 dzo1 yeh dae3
-五香茶葉蛋	ng2 hiang1 dzo1 yeh dae3
+五香茶葉蛋	ngu2 hiang1 dzo1 yeh4 dae3
+五香茶葉蛋	ng2 hiang1 dzo1 yeh4 dae3
 五月端午個黃魚
 支士
 支跟鬥
@@ -75920,7 +75920,7 @@ use_preset_vocabulary: true
 加二
 加末
 加咾
-皮蘭葉	bi1 lae1 yeh
+皮蘭葉	bi1 lae1 yeh4
 皮子
 皮𧙥子
 皮夾子
@@ -76220,8 +76220,8 @@ use_preset_vocabulary: true
 百草風
 百珠米
 百𧜣衣
-百葉包	pak yeh pao1
-百葉窗	pak yeh tshiong1
+百葉包	pak4 yeh4 pao1
+百葉窗	pak4 yeh4 tshiong1
 百貨糕
 百貨店
 百子炮
@@ -77071,7 +77071,7 @@ use_preset_vocabulary: true
 求天拜地
 孛萄
 孛雜
-孛相幹	bek siang3 koe3
+孛相幹	bek4 siang3 koe3
 孛相人
 孛相客
 孛相淘
@@ -77507,7 +77507,7 @@ use_preset_vocabulary: true
 弟兄淘
 汪汪牛
 汪鴨頭
-沙葉子	so1 yeh tsy2
+沙葉子	so1 yeh4 tsy2
 沙炒豆
 沙磚
 沙膩膩
@@ -77620,7 +77620,7 @@ use_preset_vocabulary: true
 妖形怪狀
 妖里妖氣
 妖聲怪氣
-妗夾夾	hiae1 kaeh kaeh
+妗夾夾	hiae1 kaeh4 kaeh4
 姊妹兩個
 姊妹道
 姊妹道裏
@@ -77658,7 +77658,7 @@ use_preset_vocabulary: true
 青蛙
 青梢蛇
 青奇奇
-青枝綠葉	tshieng1 tsy1 luk yeh
+青枝綠葉	tshieng1 tsy1 luk4 yeh4
 青天老爺
 青天大老爺
 青天笠帽大
@@ -78734,13 +78734,13 @@ use_preset_vocabulary: true
 草臺班
 茶瓶
 茶壺桶
-茶葉店	dzo1 yeh tiae3
-茶葉茶	dzo1 yeh dzo1
+茶葉店	dzo1 yeh4 tiae3
+茶葉茶	dzo1 yeh4 dzo1
 茶水
 茶水點心
 茶食
 茶點
-茶葉蛋	dzo1 yeh dae3
+茶葉蛋	dzo1 yeh4 dae3
 茶頭水
 茶禮
 茶爐子
@@ -80068,7 +80068,7 @@ use_preset_vocabulary: true
 烏理蠻理
 烏裏嘛理
 烏油滴水
-烏攪百葉結	u1 kao2 pak yeh kiaeh
+烏攪百葉結	u1 kao2 pak4 yeh4 kiaeh4
 烏黰白花
 烏里白花
 烏漆墨黑
@@ -80487,7 +80487,7 @@ use_preset_vocabulary: true
 接頭
 接翎子
 接得連牽
-捲葉蟲	kioe2 yeh jiung1
+捲葉蟲	kioe2 yeh4 jiung1
 捲蘊藻
 捲子麵
 捲心菜
@@ -80608,7 +80608,7 @@ use_preset_vocabulary: true
 麥穗頭
 麥稈蟲
 麥延蝶
-麥葉蝶	mak yeh diaeh
+麥葉蝶	mak4 yeh4 diaeh4
 麥李子
 麥柴
 麥柴管里氣
@@ -81637,7 +81637,7 @@ use_preset_vocabulary: true
 黃牯
 黃稷
 黃蘿蔔
-黃蟆葉	wong1 mo1 yeh
+黃蟆葉	wong1 mo1 yeh4
 黃花郎
 黃花魚
 黃豆
@@ -81686,7 +81686,7 @@ use_preset_vocabulary: true
 萬三
 萬三句
 萵筍
-萵筍葉	ou1 siuing2 yeh
+萵筍葉	ou1 siuing2 yeh4
 蔥白頭
 蔥頭
 蔥油餅
@@ -83730,8 +83730,8 @@ use_preset_vocabulary: true
 說騙
 說嘴郎中
 說𡰪嘴
-說弗定	shioeh fek dieng3
-說弗定	shioeh vek dieng3
+說弗定	shioeh4 fek4 dieng3
+說弗定	shioeh4 vek4 dieng3
 說松香
 說死話
 說嘴郎中無好藥
@@ -83837,7 +83837,7 @@ use_preset_vocabulary: true
 精神紮出
 粽子
 粽子糖
-粽葉	tsung3 yeh
+粽葉	tsung3 yeh4
 粽箬殼
 漢郎頭
 滿衣
@@ -84260,7 +84260,7 @@ use_preset_vocabulary: true
 瞎七八搭
 瞎話三千
 瞎纏三官經
-瞎搞百葉結	haeh gao2 pak yeh kiaeh
+瞎搞百葉結	haeh4 gao2 pak4 yeh4 kiaeh4
 瞎撞三官經
 瞎弄弄
 瞎胡吆
@@ -84310,7 +84310,7 @@ use_preset_vocabulary: true
 踮起腳來
 蝦末
 蝦醬
-蝦蟆葉	ho1 mo1 yeh
+蝦蟆葉	ho1 mo1 yeh4
 蝦蟆痧
 蝙蝠
 骷顱皮
@@ -86287,7 +86287,7 @@ use_preset_vocabulary: true
 昨日
 前日
 大前日
-整長日	cieng2 jiang1 nik
+整長日	cieng2 jiang1 nik4
 日加日
 日都
 夜都
@@ -86333,7 +86333,7 @@ use_preset_vocabulary: true
 杉樹
 涼柳樹
 毛竹
-樹葉	zhiu3 yeh
+樹葉	zhiu3 yeh4
 花蕊
 梅花
 牡丹花
@@ -86437,7 +86437,7 @@ use_preset_vocabulary: true
 被絮
 棉褥
 鋪帳
-長條桌	jiang1 diao1 ciok
+長條桌	jiang1 diao1 ciok4
 椅子
 凳頭
 肥桶
@@ -86501,7 +86501,7 @@ use_preset_vocabulary: true
 老酒
 糯米酒
 茶散
-茶葉	dzo1 yeh
+茶葉	dzo1 yeh4
 冰棒
 燒飯
 燒菜
@@ -86915,7 +86915,7 @@ use_preset_vocabulary: true
 木頭
 松樹
 楊柳樹
-葉子	yeh tsy2
+葉子	yeh4 tsy2
 蕊頭
 桃子
 梨子
@@ -87538,7 +87538,7 @@ use_preset_vocabulary: true
 一大歇
 個把鐘頭
 長遠	jiang1 yoe2
-日長世久	nik jiang1 shi3 kieu2
+日長世久	nik4 jiang1 shi3 kieu2
 起初
 先起頭
 初起頭
@@ -87601,7 +87601,7 @@ use_preset_vocabulary: true
 水車
 牛打水
 柴堆
-捋桑葉	loeh song1 yeh
+捋桑葉	loeh4 song1 yeh4
 養蠶寶寶
 蠶台
 養豬玀
@@ -87701,7 +87701,7 @@ use_preset_vocabulary: true
 赤豆
 紅赤豆
 豌豆
-豌豆葉	uoe1 deu3 yeh
+豌豆葉	uoe1 deu3 yeh4
 長豆	jiang1 deu3
 扁豆
 四季豆
@@ -87727,7 +87727,7 @@ use_preset_vocabulary: true
 葫蘆
 香蔥
 洋蔥頭
-大蒜葉	da3 soe3 yeh
+大蒜葉	da3 soe3 yeh4
 蒜苗
 生薑
 嫩薑
@@ -87774,8 +87774,8 @@ use_preset_vocabulary: true
 樹幹
 年輪
 樹根
-樹葉子	zhiu3 yeh tsy2
-葉葉頭	yeh yeh deu1
+樹葉子	zhiu3 yeh4 tsy2
+葉葉頭	yeh4 yeh4 deu1
 樹枝
 樹椏枝
 梢梢頭
@@ -87802,7 +87802,7 @@ use_preset_vocabulary: true
 香樟樹
 榆樹
 桑樹
-桑葉	song1 yeh
+桑葉	song1 yeh4
 桑子
 楊樹
 白楊
@@ -88218,7 +88218,7 @@ use_preset_vocabulary: true
 天窗
 老虎窗
 氣窗
-百葉窗	pak yeh tshiong1
+百葉窗	pak4 yeh4 tshiong1
 插銷
 搭鉤
 橫檔
@@ -88616,7 +88616,7 @@ use_preset_vocabulary: true
 熟手
 老手
 監工
-值班長	jiek pae1 ciang2
+值班長	jiek4 pae1 ciang2
 頭頭
 大亨
 老師
@@ -88653,7 +88653,7 @@ use_preset_vocabulary: true
 身體
 身胚
 渾身
-長發頭	ciang2 faeh deu1
+長發頭	ciang2 faeh4 deu1
 原生頭
 力氣
 氣力
@@ -88969,7 +88969,7 @@ use_preset_vocabulary: true
 鞋衣帶
 鞋楦頭
 鞋拔子
-長筒襪	jiang1 dung1 maeh
+長筒襪	jiang1 dung1 maeh4
 短筒襪
 襪筒管
 寬緊帶
@@ -89192,7 +89192,7 @@ use_preset_vocabulary: true
 鴨掌
 鹹蛋
 鹹圓子
-茶葉蛋	dzo1 yeh dae3
+茶葉蛋	dzo1 yeh4 dae3
 水潽蛋
 煮白蛋
 燉蛋
@@ -89232,12 +89232,12 @@ use_preset_vocabulary: true
 豆腐乾
 臭豆腐幹
 香豆腐乾
-百葉結	pak yeh kiaeh
+百葉結	pak4 yeh4 kiaeh4
 鹵汁豆腐乾
 油豆腐乾
 油豆腐
 素筒腸
-百葉	pak yeh
+百葉	pak4 yeh4
 生麩
 生麩肉圓
 膩頭
@@ -89315,7 +89315,7 @@ use_preset_vocabulary: true
 皇亭小喫
 茶點
 幹點心
-茶葉茶	dzo1 yeh dzo1
+茶葉茶	dzo1 yeh4 dzo1
 紅茶
 綠茶
 雨前
@@ -89441,7 +89441,7 @@ use_preset_vocabulary: true
 齋灶
 觸祭
 喫素
-喫長素	khiek jiang1 su3
+喫長素	khiek4 jiang1 su3
 素飯
 齋飯
 和尚廟
@@ -89515,7 +89515,7 @@ use_preset_vocabulary: true
 出門出路
 上班
 下班
-長日班	jiang1 nik pae1
+長日班	jiang1 nik4 pae1
 歇班
 汏手
 汏腳
@@ -90208,7 +90208,7 @@ use_preset_vocabulary: true
 京劇
 大戲
 黃梅戲
-說書	shioeh shy1
+說書	shioeh4 shy1
 評彈
 單檔
 說大書
@@ -90300,8 +90300,8 @@ use_preset_vocabulary: true
 貤來	yi3 lai1
 貤做	yi3 tsou3
 貤去	yi3 khei2
-貤喫	yi3 khiek
-貤呷	yi3 haeh
+貤喫	yi3 khiek4
+貤呷	yi3 haeh4
 貤買	yi3 ma2
 貤賣	yi3 ma3
 上先	zhiang3 siae1
@@ -90310,16 +90310,16 @@ use_preset_vocabulary: true
 望是
 望未
 煞甲
-癟三	pieh sae1
-喫涴	khiek ou3	99%
+癟三	pieh4 sae1
+喫涴	khiek4 ou3	99%
 射涴	zhio3 ou3	90%
 製錶符
 語法化
 虛詞化
 寫隻屁
 寫隻卵
-鹹煞	ghae1 saeh
-鹹殺	ghae1 saeh
+鹹煞	ghae1 saeh4
+鹹殺	ghae1 saeh4
 鹹人	ghae1 ning1
 撳按鈕	khing3 oe3 nieu2
 鍵盤	gie1 boe1
@@ -90327,7 +90327,7 @@ use_preset_vocabulary: true
 鼠標㼭	tshy2 piau1 diae3
 顯示器	hiae2 zy3 khi3
 手機	shieu2 ki1
-著膩	ciak ni3
+著膩	ciak4 ni3
 婺州	mu3 cieu1
 金衢	king1 giu1
 宣州	sioe1 cieu1
@@ -90338,87 +90338,87 @@ use_preset_vocabulary: true
 太高	tha3 kau1
 銅涇	dung1 kieng1
 上麗	zhiang3 li1
-箇咾	keh lau2
+箇咾	keh4 lau2
 如何	na1 hang1
 光火	kuang1 hou2
-汝個	ni2 keh
+汝個	ni2 keh4
 在上	lai2 long3	60%
 上向	long3 hiang3	99%
 汝倈	ni2 la1	70%
 渠倈	gei1 la1	70%
 我倈	ngou2 la1	70%
 佢倈	gei1 la1
-卻情	khiak zieng1	50%
+卻情	khiak4 zieng1	50%
 因之	ing1 tsy1	50%
 爲之	yu3 tsy1	50%
-阿語	ak ngei2	90%
-雖則	siu1 tsek	90%
-然則	nie1 tsek	90%
+阿語	ak4 ngei2	90%
+雖則	siu1 tsek4	90%
+然則	nie1 tsek4	90%
 便算	bie3 soe2	90%
 寧之	nieng1 tsy1	90%
-實則	zhik tsek	90%
-實之	zhik tsy1	90%
-單卻要	tae1 khiak iau3
+實則	zhik4 tsek4	90%
+實之	zhik4 tsy1	90%
+單卻要	tae1 khiak4 iau3
 好戲	hau2 hi3
 之故	tsy1 ku3
 且顧	tshia2 ku3
-弗得	fek tek
-弗然	fek nie1
+弗得	fek4 tek4
+弗然	fek4 nie1
 便算	bie3 soe2
-赫物	hak mek
+赫物	hak4 mek4
 大家	da3 ko1
 啥地方	sa1 di3 fong1
 選題	sioe2 di1
-共和國	giung3 ghou1 kuek
-人民共和國	ning1 ming1 giung3 ghou1 kuek
+共和國	giung3 ghou1 kuek4
+人民共和國	ning1 ming1 giung3 ghou1 kuek4
 社會主義	zhio2 wei3 ciu2 ngi3
-法律	faeh liuik
-概率	kai3 liuik
-幾率	ki1 liuik
+法律	faeh4 liuik4
+概率	kai3 liuik4
+幾率	ki1 liuik4
 資本主義	tsy1 peng2 ciu2 ngi3
 原教旨主義	ngioe1 kao3 tsy2 ciu2 ngi3
-什葉派	zhik yeh pha3
-約翰遜	iak ghoe1 soeng3
+什葉派	zhik4 yeh4 pha3
+約翰遜	iak4 ghoe1 soeng3
 遜尼派	soeng3 ni1 pha3
-若然	niak nie1
-個說話	keh shioeh wo3
-箇物	keh mek
-許物	hei2 mek
+若然	niak4 nie1
+個說話	keh4 shioeh4 wo3
+箇物	keh4 mek4
+許物	hei2 mek4
 比方講	pi2 fong1 kong2
-弗物	fek mek
-一頭	ik deu1
+弗物	fek4 mek4
+一頭	ik4 deu1
 寧之	nieng1 tsy1
 寧使	nieng1 sy2
 倒轉	tau3 cioe2
 反倒	fae2 tau2
 反轉	fae2 cioe2
 橫豎	wang1 zhiu2
-到煞	tau3 saeh
-橫直	wang1 jiek
+到煞	tau3 saeh4
+橫直	wang1 jiek4
 原舊	ngioe1 gieu3
 三弄四弄	sae1 lung3 sy3 lung3
-譬如弗得	phi3 ni1 fek tek
-樂得	lok tek
-弗論	fek liuing1
-弗管	fek kuoe2
+譬如弗得	phi3 ni1 fek4 tek4
+樂得	lok4 tek4
+弗論	fek4 liuing1
+弗管	fek4 kuoe2
 但便	dae3 bie3
 唕瑲	zau3 tshiang1	90%
 何瑲	gha1 tshiang1	90%
-爲何物	yu3 ga1 mek	90%
+爲何物	yu3 ga1 mek4	90%
 何辰光	gha1 zhing1 kuong1	90%
 如何	na1 ga1	90%
 何里	gha1 li2	90%
-何里都	gha1 li2 taeh
+何里都	gha1 li2 taeh4
 加來罷	ko1 lai1 ba2
 快來也	khua3 lai1 gha2
 以正視聽	yi2 cieng3 zy3 thieng1
 何裡	gha1 li2	90%
-何裡都	gha1 li2 taeh	50%
-換個	woe3 keh	80%
+何裡都	gha1 li2 taeh4	50%
+換個	woe3 keh4	80%
 有條	yeu2 diao1	80%
 換圖	woe3 du1	50%
 改好了	kai2 hau2 liao2
-調隻	diao3 ciek	90%
+調隻	diao3 ciek4	90%
 何物	gha1 mek1
 何物	ga1 m1
 何物
@@ -90429,29 +90429,29 @@ use_preset_vocabulary: true
 加在	ko1 lai2
 加來	ko1 lai1
 加來罷	ko1 lai1 ba2
-脫著	theh jiak
+脫著	theh4 jiak4
 爻罷	ghao1 ba2
 唕長	zau3 jiang1
 唕深	zau3 shing1
 深圳	shing1 ciuing3
-唕闊	zau3 khuoeh
+唕闊	zau3 khuoeh4
 唕厚	zau3 gheu2
-唕薄	zau3 bok
+唕薄	zau3 bok4
 唕短	zau3 toe2
 唕好	zau3 hau2	30%
 造好罷	zau2 hau2 ba2	50%
 音系	ing1 ghi3
 小片	siau2 phiae3
 同音	dung1 ing1
-陽入對轉	yang1 nik tei3 cioe2
-一村	ik tshoeng1
+陽入對轉	yang1 nik4 tei3 cioe2
+一村	ik4 tshoeng1
 兩村	liang2 tshoeng1
 二村	ni3 tshoeng1
 三村	sae1 tshoeng1
 四村	sy3 tshoeng1
 五村	ngu2 tshoeng1
 殷行	ing1 ghong1
-五角場	ngu2 kok jiang1
+五角場	ngu2 kok4 jiang1
 靜安寺	zieng2 oe1 zy3
 上鋼	zhiang3 kong1	30%
 上港	zhiang3 kong2	50%
@@ -90468,94 +90468,94 @@ use_preset_vocabulary: true
 充電寶	chiung1 diae3 pau2
 帶回來	ta3 wei1 lai1
 供認領	kiung3 ning3 lieng2
-勢力範圍	shi3 liek vae2 yu1
-影響力	ieng2 hiang2 liek
+勢力範圍	shi3 liek4 vae2 yu1
+影響力	ieng2 hiang2 liek4
 影響	ieng2 hiang2
 靜坐	zieng2 zou2
 申請	shing1 tshieng2
 清真	tshieng1 cing1
 然介	neng1 ka3
 如然	na1 neng1
-箇然	keh neng1
-昰然	dik neng1
+箇然	keh4 neng1
+昰然	dik4 neng1
 許然	hei2 neng1
 蔢𦽅	bou3 hou3
-榷場	kok jiang1
+榷場	kok4 jiang1
 檸頭	nang2 deu1
 
-匯集	wei2 zik
-會稡	wei3 tsoek
+匯集	wei2 zik4
+會稡	wei3 tsoek4
 會粹	wei3 ziu3
 嘐啁	lao1 tao1
 擁進去	ung1 tsing3 khei3
 壅進去	ung1 tsing3 khei3
 蕹菜	ung1 tshai3
-兌弗開	dei3 fek khai1
-兌得開	dei3 tek khai1
+兌弗開	dei3 fek4 khai1
+兌得開	dei3 tek4 khai1
 放縱	fong3 tsiung3
-百廢俱興	pak fi3 giu3 hieng1
-摜摔交	guae3 siuik kao1
+百廢俱興	pak4 fi3 giu3 hieng1
+摜摔交	guae3 siuik4 kao1
 舽舡	bong1 hong1
 肱髀	kueng1 bi2
 兕觥	zy2 kuang1
-䂸裂	kwak lieh
-點劃	tiae2 wak
+䂸裂	kwak4 lieh4
+點劃	tiae2 wak4
 書畫	shy1 wo3
-計劃	ki3 wak
+計劃	ki3 wak4
 划船	wo1 zhioe1
 比況	pi2 hiong3
 比較	pi2 kao3
-車較	chio1 kok
+車較	chio1 kok4
 書卷	shy1 kioe3
-席捲	ziek kioe2
-頭髮鬈	deu1 faeh gioe1
+席捲	ziek4 kioe2
+頭髮鬈	deu1 faeh4 gioe1
 負擔	veu2 tae1
 重擔	jiung2 tae3
 負荷	veu3 ghou2
 巡邏	ziuing1 lou1
 覆蓋	feu3 ka3
-反覆	fae2 fuk
-傾覆	khioeng1 fuk
-顛覆	tiae1 fuk
-年復一年	niae1 veu3 ik niae1 
+反覆	fae2 fuk4
+傾覆	khioeng1 fuk4
+顛覆	tiae1 fuk4
+年復一年	niae1 veu3 ik4 niae1 
 旦復旦兮	tae3 veu3 tae3 ghi1 
-合伏睏	gheh phuk khueng3
+合伏睏	gheh4 phuk4 khueng3
 #產母	so2 meu2
 #誕生	tae3 sang1
-石箍門	zhiak khu1 meng1 
+石箍門	zhiak4 khu1 meng1 
 乾坤	gie1 khueng1
 乾燥	koe1 sau3
 事幹	zy3 koe3
 相干	siang1 koe1
 干戈	koe1 kou1
-干涉	koe1 zhieh
+干涉	koe1 zhieh4
 干擾	koe1 niau2
 隄垾	di1 ghoe3
 貙豻	chiu1 ngoe1
 顢頇	moe1 hoe1
-玉帛	ngiuk bak
-黃帛	wong1 bak
-一切	ik tshi3
+玉帛	ngiuk4 bak4
+黃帛	wong1 bak4
+一切	ik4 tshi3
 憔悴	ziau1 ziu3
 精粹	tsieng1 ziu3
-出類拔萃	chiuik liu3 baeh ziu3
-鞠躬盡瘁	kiuk kiung1 zing2 ziu3
+出類拔萃	chiuik4 liu3 baeh4 ziu3
+鞠躬盡瘁	kiuk4 kiung1 zing2 ziu3
 鬼鬼祟祟	kiu2 kiu2 siu3 siu3
-隔閡	kak ngai3
+隔閡	kak4 ngai3
 打欬	tang2 gai1
-冷餩	lang2 ek
-喀痰	khak dae1
+冷餩	lang2 ek4
+喀痰	khak4 dae1
 漱口	seu3 kheu2
-吮吸	zhiuing2 hik
-屹立	ngik lik
-迄今	hik king1
-岌岌可危	ngik ngik khou2 ngiu1
+吮吸	zhiuing2 hik4
+屹立	ngik4 lik4
+迄今	hik4 king1
+岌岌可危	ngik4 ngik4 khou2 ngiu1
 崢嶸	zang1 wang1 
 偵探	chieng1 the3 
 癱瘓	thae1 thoe2
 惆悵	chieu1 chiang3
 境界	kieng2 ka3
-作坊	tsok fong1
+作坊	tsok4 fong1
 相仿	siang1 fong2 
 倣效	fong2 ghao3
 訪問	fong3 meng3
@@ -90570,21 +90570,21 @@ use_preset_vocabulary: true
 造紙	zau2 tsy2
 造次	tshau3 tshy3
 去婦	khei2 veu2 
-射雕	zhiek tiao1 
+射雕	zhiek4 tiao1 
 射箭	zhio3 tsie3
-無射	mu1 yek
-僕射	buk ya3
+無射	mu1 yek4
+僕射	buk4 ya3
 滄浪	tshong1 long1 
 波浪	pou1 long3
 歌詠	kou1 yoeng3
 憧憬	chiung1 kioeng2
-衝突	chiung1 doek
+衝突	chiung1 doek4
 衝水	chiung1 shiu2 
-衝出來	chiung3 chiuik lai1
-跌跌蹱蹱	tiaeh tiaeh chiung3 chiung3 
+衝出來	chiung3 chiuik4 lai1
+跌跌蹱蹱	tiaeh4 tiaeh4 chiung3 chiung3 
 酒鍾	tsieu2 ciung1
-大盈若沖	da3 yeng1 niak jiung1
-一飛沖天	ik fi1 jiung1 thiae1
+大盈若沖	da3 yeng1 niak4 jiung1
+一飛沖天	ik4 fi1 jiung1 thiae1
 
 茗艼
 舶來品
@@ -90611,10 +90611,10 @@ use_preset_vocabulary: true
 可汗	kha3 ghoe3
 薺菜	zia2 tshai3
 幾錢	ki2 zie1
-沒有	mek yeu2
+沒有	mek4 yeu2
 參差	tsheng1 tshy1
 累贅	liu1 ciu3
-嬉䏘	hi1 phik
+嬉䏘	hi1 phik4
 䞀𧷡
 肒膿
 飯甑
@@ -90739,7 +90739,7 @@ use_preset_vocabulary: true
 盱眙	hiu1 yi1
 
 朱方	ciu1 fong1
-曲阿	khiuk ou1
+曲阿	khiuk4 ou1
 婁縣	leu1 yoe3
 由拳	yeu1 gioe1
 烏程	u1 jieng1
@@ -90748,14 +90748,14 @@ use_preset_vocabulary: true
 富春	fu3 chiuing1
 陽羨	yang1 zie3
 錢唐	zie1 dong1
-秣陵	moeh lieng1
-湖熟	wu1 zhiuk
-胡孰	wu1 zhiuk
+秣陵	moeh4 lieng1
+湖熟	wu1 zhiuk4
+胡孰	wu1 zhiuk4
 故鄣	ku3 ciang1
 宛陵	ioe1 lieng1
 陵陽	lieng1 yang1
 於潛	i1 zie1
-於越	i1 yoeh
+於越	i1 yoeh4
 臨城	ling1 zhieng1
 石城
 原鄉	ngioe1 hiang1
@@ -90768,7 +90768,7 @@ use_preset_vocabulary: true
 黎陽	li1 yang1
 海陽	hai2 yang1
 休陽	hieu1 yang1
-北野	pek ya2
+北野	pek4 ya2
 毘陵	bi1 lieng1
 安縣	oe1 yoe3
 暨陽	ki3 yang1
@@ -90783,7 +90783,7 @@ use_preset_vocabulary: true
 鄮縣	meu3 yoe3
 回浦	wei1 phu2
 章安	ciang1 oe1
-太末	tha3 moeh
+太末	tha3 moeh4
 山陰	sae1 ing1
 新安	sing1 oe1
 長山	jiang1 sae1
@@ -90805,21 +90805,21 @@ use_preset_vocabulary: true
 夫鐔
 
 羅平	lou1 bieng1
-大越	da3 yoeh
-大越羅平	da3 yoeh lou1 bieng1
+大越	da3 yoeh4
+大越羅平	da3 yoeh4 lou1 bieng1
 
-吳越國	ngu1 yoeh kuek
-吳越太祖	ngu1 yoeh tha3 tsu2
+吳越國	ngu1 yoeh4 kuek4
+吳越太祖	ngu1 yoeh4 tha3 tsu2
 錢鏐	zie1 lieu1
-吳越世宗	ngu1 yoeh shi3 tsung1
+吳越世宗	ngu1 yoeh4 shi3 tsung1
 錢元瓘	zie1 ngioe1 kuoe3
-吳越成宗	ngu1 yoeh zhieng1 tsung1
+吳越成宗	ngu1 yoeh4 zhieng1 tsung1
 錢弘佐	zie1 weng1 tsou3
 錢弘倧	zie1 weng1 tsung1
-錢弘俶	zie1 weng1 chiuk
+錢弘俶	zie1 weng1 chiuk4
 
 杭州	ghong1 cieu1
-越州	yoeh cieu1
+越州	yoeh4 cieu1
 湖州	wu1 cieu1
 秀州	sieu3 cieu1
 蘇州	su1 cieu1
@@ -90833,12 +90833,12 @@ use_preset_vocabulary: true
 明州	mieng1 cieu1
 處州	chy3 cieu1
 衢州	giu1 cieu1
-括州	kuaeh cieu1
+括州	kuaeh4 cieu1
 婺州	mu3 cieu1
-睦州	muk cieu1
+睦州	muk4 cieu1
 嚴州	ngie1 cieu1
 信州	sing3 cieu1
-歙州	shieh cieu1
+歙州	shieh4 cieu1
 徽州	hiu1 cieu1
 池州	dzy1 cieu1
 宣州	sioe1 cieu1
@@ -90879,11 +90879,11 @@ use_preset_vocabulary: true
 稽查	ki1 zo1
 稽首	khi2 shieu2
 關係到	kuae1 yi3 tau3
-沒關係	mek kuae1 yi3
+沒關係	mek4 kuae1 yi3
 論語	leng1 ngei2
 討論	thau2 leng3
 太監	tha3 kae3
-監督	kae1 tuk
+監督	kae1 tuk4
 行賄	ghang1 huei3
 通行	thung1 ghang1
 行車	ghang1 chio1
@@ -90892,14 +90892,14 @@ use_preset_vocabulary: true
 支行	tsy1 ghong1
 分行	feng1 ghong1
 總行	tsung2 ghong1
-喪失	song3 shik
+喪失	song3 shik4
 地契	di3 khi3
-契約	khi3 iak
-契合	khi3 gheh
-契丹	khik tae1
-契闊	khiaeh khuoeh
+契約	khi3 iak4
+契合	khi3 gheh4
+契丹	khik4 tae1
+契闊	khiaeh4 khuoeh4
 漂流	phiau1 lieu1
-漂白	phiau2 bak
+漂白	phiau2 bak4
 漂亮	phiau3 liang3
 
 乾膚起搦
@@ -91111,20 +91111,20 @@ use_preset_vocabulary: true
 陽上	yang1 zhiang2
 陰去	ing1 khei3
 陽去	yang1 khei3
-陰入	ing1 nik
-陽入	yang1 nik
+陰入	ing1 nik4
+陽入	yang1 nik4
 小稱調	siau2 chieng1 diao3
 兒化	ni1 huo3
 平聲	bieng1 shieng1
 上聲	zhiang2 shieng1
 去聲	khei3 shieng1
-入聲	nik shieng1
+入聲	nik4 shieng1
 陰調	ing1 diao3
 陽調	yang1 diao3
 輕聲	khieng1 shieng1
 廣韻	kuong2 yuing3
-集韻	zik yuing3
-切韻	tshiaeh yuing3
+集韻	zik4 yuing3
+切韻	tshiaeh4 yuing3
 
 朝鮮	ciau1 sie1
 新鮮	sing1 sie1
@@ -91173,8 +91173,8 @@ use_preset_vocabulary: true
 
 拐棒
 
-打吃愣	tang2 kik leng3
-吃愣	kik leng3
+打吃愣	tang2 kik4 leng3
+吃愣	kik4 leng3
 
 腳蹋
 蹋腳
@@ -91218,12 +91218,12 @@ use_preset_vocabulary: true
 貤弗是
 貤在
 
-卡拉OK	kha2 la1 eu1 khei1
+卡拉OK4	kha2 la1 eu1 khei1
 
 無人
-沒人	mek ning1	900
-地接	di3 tsieh
-立減	lik kae2
+沒人	mek4 ning1	900
+地接	di3 tsieh4
+立減	lik4 kae2
 搞事	gao2 zy3
 搞事體	gao2 zy3 thi2
 在做啥
@@ -91274,7 +91274,7 @@ use_preset_vocabulary: true
 忒少
 忒老
 忒嫩
-忒長	thek jiang1
+忒長	thek4 jiang1
 忒短
 忒緊
 忒鬆
@@ -91304,11 +91304,11 @@ use_preset_vocabulary: true
 釃酒
 
 上去	zhiang2 khei3
-平上去入	bieng1 zhiang2 khei3 nik
+平上去入	bieng1 zhiang2 khei3 nik4
 再三	tsai3 sae3
 癟凼
 
-長落來	dzang3 lok lai1
+長落來	dzang3 lok4 lai1
 長下來	dzang3 gho3 lai1
 多謝
 𡃤㗑	la3 pa3
@@ -91325,8 +91325,8 @@ use_preset_vocabulary: true
 脪起
 脪記
 
-吐𣝗	thu3 wek
-沒𣝗	mek wek
+吐𣝗	thu3 wek4
+沒𣝗	mek4 wek4
 無𣝗
 去𣝗	
 
@@ -91345,4 +91345,4 @@ use_preset_vocabulary: true
 
 圍車	yu1 chio1
 藤推車	deng1 thei1 chio1
-竹推車	ciuk thei1 chio1
+竹推車	ciuk4 thei1 chio1
