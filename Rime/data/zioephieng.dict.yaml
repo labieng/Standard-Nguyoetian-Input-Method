@@ -35,7 +35,7 @@
 
 ---
 name: zioephieng
-version:	"2026.12.07"
+version:	"2026.12.09"
 sort: by_weight
 #columns:    #
   #- code    # 編碼
@@ -72,6 +72,7 @@ import_tables:
 #	ni2
 #♂	ne1
 
+両	liang2
 㖿	ya1
 㖿	zia1	0.01%
 㞎	po2
