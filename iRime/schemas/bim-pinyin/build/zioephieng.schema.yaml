@@ -1,14 +1,14 @@
 ﻿# Rime schema
 # vim: set sw=2 sts=2 et:
 # encoding: utf-8
-# 版本號：26.12.07
+# 版本號：26.12.09
 
 schema:
   schema_id: zioephieng
   name: 標準吳語
   version: "2026.12.07" 
   description: |
-    標準吳語輸入灋（2026.12.07）
+    標準吳語輸入灋（2026.12.09）
     拼法替用字參考標準吳語方案
     反查功能依賴“朙月拼音”替“五筆畫”。
     "q"：漢語普通話拼音反查 
@@ -104,11 +104,11 @@ speller:
     - "derive/1/q/"
     - "derive/2/x/"
     - "derive/3/r/"
-    - "derive/^([A-Za-z]*[kh])4$/$1qq/" # q=1平聲；x=2上聲；r=3去聲；qq=4入聲
-    - "derive/^([A-Za-z]*[kh])4$/$1q/"  # 讓入聲字在僅鍵入單個 q（如 mekq）時也能提前顯示候選字
+    - "derive/^([A-Za-z]*[kh])4(\\{.*\\})?$/$1qq/" # q=1平聲；x=2上聲；r=3去聲；qq=4入聲（相容帶大括號備註詞條）
+    - "derive/^([A-Za-z]*[kh])4(\\{.*\\})?$/$1q/"  # 讓入聲字在僅鍵入單個 q（如 mekq）時也能提前顯示候選字
     
     # 2. 無調全拼派生（例如 ma2 -> ma, ni2 -> ni, ngi3 -> ngi）
-    - derive/^([A-Za-z]+)([nghk]{0,2})([1-4qxr]{0,2})(\{.*\})?$/$1$2/
+    - derive/^([A-Za-z]+)([nghk]{0,2})([1-4xr]{0,2})(\{.*\})?$/$1$2/
 
     # 3. 多字母聲母與 m/n 開頭音節派生
     - derive/^([ptkgszc]h).+$/$1/
@@ -119,7 +119,7 @@ speller:
     - derive/^([mn]).+$/$1/
 
     # 4. 單字母首字母簡拼
-    - abbrev/^([a-z])[a-z]+$/$1/
+    - abbrev/^([a-z])[a-z]+$/$1/  
 
     #- derive/^w/ghu/ #dict.yaml #字開頭個ghu/w弗分 
     #- derive/wu$/ghu/ #dict.yaml #字開頭個ghu/w弗分
@@ -196,8 +196,8 @@ translator:
   dictionary: zioephieng
   enable_sentence: true
   enable_user_dict: true
-  # 提高精準全拼單字的權重，避免高頻詞組在精準輸入時搶佔第一位
   spelling_hints: 10
+  # 提高精準全拼單字的權重，避免高頻詞組在精準輸入時搶佔第一位
   comment_format:
     - xform/([aeiou])(ng|n|l)([123])/$1$3$2/
     - xform/([aeo])([iu])([123])/$1$3$2/
