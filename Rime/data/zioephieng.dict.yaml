@@ -83,12 +83,12 @@ import_tables:
 蹉	tshou3
 
 哪	gha1{訓讀}
-的	kek{訓讀}
-這	gek{訓讀}
+的	kek4{訓讀}
+這	gek4{訓讀}
 這	kei1{訓讀}
-這	dik{訓讀}
+這	dik4{訓讀}
 那	hei2{訓讀}
-那	gek{訓讀}
+那	gek4{訓讀}
 他	gei1{訓讀}
 她	gei1{訓讀}
 它	gei1{訓讀}
@@ -234,7 +234,7 @@ M̌	m2
 莞	kuoe2{東莞}
 誹	fi2
 繆	mieu3{紕繆}	1%
-轄	huaeh{惯用音}
+轄	huaeh4{惯用音}
 冼	siae2
 淎	fung2
 狔	ni1
@@ -752,8 +752,8 @@ M̌	m2
 杠	kong3
 骾	gang2
 期	ki1{期年}	0.01%
-淹	ik{毛濕相粘}	0.01%
-淹	ieh{毛濕相粘}	0.01%
+淹	ik4{毛濕相粘}	0.01%
+淹	ieh4{毛濕相粘}	0.01%
 𪉨	chiang1
 𠜴	kou2
 𠜴	gou2
@@ -842,7 +842,7 @@ M̌	m2
 鮁	baeh4
 荸	bek4
 糨	giang3
-朏	khuek{屁股}	1000
+朏	khuek4{屁股}	1000
 蔸	teu1
 餣	ie1
 趔	lieh4
@@ -1031,7 +1031,7 @@ M̌	m2
 捾	uaeh4
 洴	phang1
 墊	diae3{慣用音；實爲㼭}
-踏	daeh{慣用音；實爲蹋}
+踏	daeh4{慣用音；實爲蹋}
 檻	khae2
 㔶	ge2{虛掩；門㔶都}
 薺	zia2{薺菜}
@@ -1079,14 +1079,14 @@ M̌	m2
 碾	nie2
 輾	nie2
 欬	gai1{打欬；欬，代用字}
-舶	phak{舶來品}
+舶	phak4{舶來品}
 燥	sau3
-脫	theh{助詞，弱讀音}	1000
+脫	theh4{助詞，弱讀音}	1000
 釋	sak4
 #轍	chieh4
 涸	kok4
 #誕	tae3
-伏	phuk{合伏睏}
+伏	phuk4{合伏睏}
 邏	lou1{巡邏}
 負	veu3{負荷}
 帥	sa3
@@ -1134,7 +1134,7 @@ M̌	m2
 𦽅	hou3
 #荷	ghou3
 漂	phiau2{漂白}
-魄	bok{落魄（落薄，落泊）} 5%
+魄	bok4{落魄（落薄，落泊）} 5%
 畑	diae1
 燉	toeng3
 盯	tieng1
@@ -1160,7 +1160,7 @@ M̌	m2
 擠	tsi2
 翹	khiau3
 胖	boe1{心寬體胖}
-般	poeh{般若}	10%
+般	poeh4{般若}	10%
 銱	tiao3
 笸	phou2
 銚	diao1
@@ -1407,7 +1407,7 @@ M̌	m2
 渠	geo1	1000
 你	ni2	1000
 甦	su1
-畜	chiuk{畜牲}
+畜	chiuk4{畜牲}
 鼠	tshy2	500
 鼻	bik4	1000
 蝻	ne2
@@ -1521,7 +1521,7 @@ M̌	m2
 〇	lieng1
 銜	gae1{叼銜；銜楊梅瓤}
 狹	gaeh4
-合	geh{凝結；合霜冰，合鑊沓}
+合	geh4{凝結；合霜冰，合鑊沓}
 陷	gae3{擠入，擁擠}
 頜	ge2{上頜；下頜；頜腮；嘴頜}
 蹾	toeng1
@@ -1656,7 +1656,7 @@ M̌	m2
 䐥	ung3
 盦	eng3
 齾	ngaeh4	1000
-撎	iaeh{招手}
+撎	iaeh4{招手}
 㹙	ang2
 #佮	keh4
 扴	kae3
@@ -1703,7 +1703,7 @@ M̌	m2
 蝮	phuk4
 破	pha3	1000
 跛	pa2
-#可	khak{一般疑問句虛詞}	10
+#可	khak4{一般疑問句虛詞}	10
 可	kha3{可汗}	10
 解	gha2{地名，姓氏}
 膯	teng1
@@ -1743,7 +1743,7 @@ M̌	m2
 罩	tao3{用罩捕魚；《廣韻》都教切，俗作箌}
 㞞	ziung3
 甩	huaeh4
-射	zhiak{跑，突然冒出，滑，突兀，脫口或脫手}
+射	zhiak4{跑，突然冒出，滑，突兀，脫口或脫手}
 蚻	zaeh4
 飈	piau1
 飆	piau1
@@ -22113,7 +22113,7 @@ M̌	m2
 蚞	muk4
 福	fuk4	1000
 腹	fuk4	1000
-複	fuk{複雜，重複}	1000
+複	fuk4{複雜，重複}	1000
 幅	fuk4	1000
 輻	fuk4	1000
 𠋩	fuk4
@@ -22128,8 +22128,8 @@ M̌	m2
 偪	fuk4
 楅	fuk4
 𦿁	fuk4
-伏	vuk{埋伏，伏案}	1000
-復	vuk{復習，恢復}	1000
+伏	vuk4{埋伏，伏案}	1000
+復	vuk4{復習，恢復}	1000
 虙	vuk4
 服	vuk4	1000
 𦨈	vuk4
@@ -22321,7 +22321,7 @@ M̌	m2
 㶖	shiuk4
 蓄	hiuk4	1000
 稸	hiuk4
-畜	hiuk{畜牧}	1000
+畜	hiuk4{畜牧}	1000
 𤲸	hiuk4
 㜅	hiuk4
 鄐	hiuk4
@@ -22523,7 +22523,7 @@ M̌	m2
 濼	luk4
 𤛹	nguk4	1000
 燭	ciuk4	1000
-屬	ciuk{屬文}	100
+屬	ciuk4{屬文}	100
 属	ciuk4	100
 矚	ciuk4
 䌵	ciuk4
@@ -22569,7 +22569,7 @@ M̌	m2
 襩	zhiuk4
 㒔	zhiuk4
 襡	zhiuk4
-屬	zhiuk{歸屬}	1000
+屬	zhiuk4{歸屬}	1000
 属	zhiuk4	1000
 㻿	zhiuk4
 鐲	zhiuk4	1000
@@ -22666,7 +22666,7 @@ M̌	m2
 斠	kok4
 角	kok4	1000
 桷	kok4
-較	kok{車輢上曲銅也。罕用}	1%
+較	kok4{車輢上曲銅也。罕用}	1%
 䡈	kok4
 珏	kok4
 瑴	kok4
@@ -22682,7 +22682,7 @@ M̌	m2
 龣	kok4
 嶽	ngok4	1000
 岳	ngok4	1000
-樂	ngok{音樂，樂器}	1000
+樂	ngok4{音樂，樂器}	1000
 鸑	ngok4	1000
 𩓥	ngok4	1000
 觷	ngok4	1000
@@ -22887,7 +22887,7 @@ M̌	m2
 齱	chiok4
 𥭓	chiok4
 齪	chiok4
-質	cik{質量、質地；質，體也。}	1000
+質	cik4{質量、質地；質，體也。}	1000
 晊	cik4
 郅	cik4
 桎	cik4
@@ -23254,7 +23254,7 @@ M̌	m2
 朮	jiuik4
 𦬸	jiuik4
 炢	jiuik4
-出	chiuik{凡物自出則入聲。}	1000
+出	chiuik4{凡物自出則入聲。}	1000
 焌	tshiuik4
 𠭴	tsiuik4
 𠮌	tsiuik4
@@ -23275,7 +23275,7 @@ M̌	m2
 璱	sek4
 𦆄	sek4
 𪗨	zek4
-物	mek{何物中讀m̄}	900
+物	mek4{何物中讀m̄}	900
 勿	mek4	400
 𣃦	mek4
 芴	mek4
@@ -23312,9 +23312,9 @@ M̌	m2
 黦	iuik4
 𥘄	iuik4
 菀	iuik4
-尉	iuik{尉遲，尉犁}	200
-熨	iuik{熨帖}	1000
-蔚	iuik{蔚縣；姓氏}	1000
+尉	iuik4{尉遲，尉犁}	200
+熨	iuik4{熨帖}	1000
+蔚	iuik4{蔚縣；姓氏}	1000
 𩰪	iuik4
 𠀔	kiuik4
 孒	kiuik4
@@ -23395,7 +23395,7 @@ M̌	m2
 𢇓	gik4
 乞	khik4	1000
 䒗	khik4
-契	khik{契丹}
+契	khik4{契丹}
 月	ngioeh4	2000
 刖	ngioeh4	1000
 跀	ngioeh4	1000
@@ -24114,7 +24114,7 @@ M̌	m2
 #茁	tsaeh4
 鎋	ghaeh4
 舝	ghaeh4
-轄	ghaeh{直轄}	1000
+轄	ghaeh4{直轄}	1000
 𪗾	ghaeh4
 鶷	ghaeh4
 砎	ghaeh4
@@ -24204,7 +24204,7 @@ M̌	m2
 𦵱	siaeh4
 𦞚	siaeh4
 㨝	siaeh4
-切	tshiaeh{割也刻也}	1000
+切	tshiaeh4{割也刻也}	1000
 㗫	tshiaeh4
 𪙌	tshiaeh4
 竊	tshiaeh4
@@ -24425,13 +24425,13 @@ M̌	m2
 㝣	iaeh4
 蠮	iaeh4
 𤝱	iaeh4
-咽	iaeh{哽咽}	800
+咽	iaeh4{哽咽}	800
 猰	khiaeh4
 䫔	khiaeh4
 挈	khiaeh4
 㼤	khiaeh4
 𡔢	khiaeh4
-契	khiaeh{契闊}
+契	khiaeh4{契闊}
 栔	khiaeh4
 鍥	khiaeh4
 蛪	khiaeh4
@@ -24542,7 +24542,7 @@ M̌	m2
 晢	cieh4
 晣	cieh4
 浙	cieh4	1000
-折	cieh{折扣，摺疊}	1000
+折	cieh4{折扣，摺疊}	1000
 #靼	cieh4
 𩍕	cieh4
 䩢	cieh4
@@ -24552,7 +24552,7 @@ M̌	m2
 揲	zhieh4
 蛥	zhieh4
 鞨	zhieh4
-折	zhieh{折本}	1000
+折	zhieh4{折本}	1000
 孼	ngieh4	1000
 糱	ngieh4	1000
 讞	ngieh4	1000
@@ -24603,7 +24603,7 @@ M̌	m2
 蜹	nioeh4
 㨎	nioeh4
 㕯	nioeh4
-說	shioeh{小說}	1000
+說	shioeh4{小說}	1000
 拙	cioeh4	1000
 炪	cioeh4
 䂐	cioeh4
@@ -24787,7 +24787,7 @@ M̌	m2
 爚	shiak4
 䁻	shiak4
 䟏	shiak4
-若	niak{倘若}	1000
+若	niak4{倘若}	1000
 弱	niak4	1000
 鄀	niak4
 箬	niak4	1000
@@ -24880,13 +24880,13 @@ M̌	m2
 𪈴	kiok4
 𨏹	kiok4
 芍	ciak4
-著	ciak{衣著}	1000
+著	ciak4{衣著}	1000
 𥗁	ciak4
 櫡	ciak4
 鐯	ciak4	1000
 𣃈	ciak4
 擆	ciak4
-著	jiak{著火，著陸，附著，碰著，土著}	1000
+著	jiak4{著火，著陸，附著，碰著，土著}	1000
 躩	khiok4
 𢖦	khiok4
 戄	giok4
@@ -24901,7 +24901,7 @@ M̌	m2
 謔	hiak4
 鐸	dok4	1000
 剫	dok4
-度	dok{忖度}	1000
+度	dok4{忖度}	1000
 𢜬	dok4
 踱	dok4	1000
 凙	dok4	1000
@@ -24917,7 +24917,7 @@ M̌	m2
 莫	mok4	1000
 幕	mok4	1000
 鄚	mok4
-膜	mok{隔膜}	1000
+膜	mok4{隔膜}	1000
 鏌	mok4
 摸	mok4	1000
 漠	mok4	1000
@@ -24936,7 +24936,7 @@ M̌	m2
 洛	lok4	300
 珞	lok4
 酪	lok4	600
-樂	lok{快樂，喜樂}	1000
+樂	lok4{快樂，喜樂}	1000
 𩂣	lok4
 轢	lok4
 笿	lok4
@@ -24979,14 +24979,14 @@ M̌	m2
 𦚈	thok4
 侂	thok4
 飥	thok4
-魄	thok{落魄（落拓，落托）}	5%
+魄	thok4{落魄（落拓，落托）}	5%
 沰	thok4
 矺	thok4
 作	tsok4	1000
 迮	tsok4
 柞	tsok4
 糳	tsok4
-鑿	tsok{言之鑿鑿，確鑿；形容詞：明確}	10%
+鑿	tsok4{言之鑿鑿，確鑿；形容詞：明確}	10%
 㘀	tsok4
 錯	tshok4
 厝	tshok4
@@ -25069,7 +25069,7 @@ M̌	m2
 熇	hok4
 嗃	hok4
 矐	hok4
-索	sok{繩索，線索}	1000
+索	sok4{繩索，線索}	1000
 𢱢	sok4
 溹	sok4
 𩌈	sok4
@@ -25091,7 +25091,7 @@ M̌	m2
 莋	zok4
 怍	zok4
 𣫞	zok4
-鑿	zok{動詞}	1000
+鑿	zok4{動詞}	1000
 笮	zok4
 筰	zok4
 柞	zok4
@@ -25288,7 +25288,7 @@ M̌	m2
 𩎚	tshak4
 䪝	uak4
 拍	phak4	1000
-魄	phak{魂魄}	1000
+魄	phak4{魂魄}	1000
 #怕	phak4
 皛	phak4
 敀	phak4
@@ -25367,7 +25367,7 @@ M̌	m2
 覛	mak4
 𧡒	mak4
 獲	wak4	1000
-畫	wak{畫一；畫地為牢}	0.1
+畫	wak4{畫一；畫地為牢}	0.1
 嫿	wak4
 劃	wak4	1000
 鱯	wak4
@@ -25517,7 +25517,7 @@ M̌	m2
 擌	sak4
 拺	sak4
 𡩡	sak4
-索	sak{索取，索求}	1000
+索	sak4{索取，索求}	1000
 溹	sak4
 𩊯	sak4
 虩	sak4
@@ -25550,7 +25550,7 @@ M̌	m2
 𩾼	siek4
 焟	siek4
 棤	siek4
-積	tsiek{累積，積累}	1000
+積	tsiek4{累積，積累}	1000
 脊	tsiek4	1000
 蹐	tsiek4
 #借	tsiek4
@@ -25591,14 +25591,14 @@ M̌	m2
 腋	yek4	1000
 掖	yek4
 䘸	yek4
-易	yek{易經，世易時移；姓氏}	1000
+易	yek4{易經，世易時移；姓氏}	1000
 液	yek4	1000
 痬	yek4
 蜴	yek4
 埸	yek4
 圛	yek4
 襗	yek4
-射	yek{無射}
+射	yek4{無射}
 墿	yek4
 焲	yek4
 𥜃	yek4
@@ -25680,7 +25680,7 @@ M̌	m2
 籍	ziek4	1000
 踖	ziek4
 𨆮	ziek4
-藉	ziek{狼藉}	1000
+藉	ziek4{狼藉}	1000
 耤	ziek4
 塉	ziek4
 瘠	ziek4
@@ -25725,7 +25725,7 @@ M̌	m2
 癖	phiek4	1000
 廦	phiek4
 #麝	zhiek4
-射	zhiek{跑，突然冒出，滑，突兀，脫口或脫手}
+射	zhiek4{跑，突然冒出，滑，突兀，脫口或脫手}
 碧	piek4	1000
 𪐏	ciek4
 彳	chiek4
@@ -26310,7 +26310,7 @@ M̌	m2
 #冒	mek4
 䘃	mek4
 纆	mek4
-万	mek{万俟，複姓}	1%
+万	mek4{万俟，複姓}	1%
 𢄏	mek4
 艒	mek4
 𡣫	mek4
@@ -26802,7 +26802,7 @@ M̌	m2
 砝	keh4
 𪁍	keh4
 譫	cieh4
-葉	yeh{枝葉}	1000
+葉	yeh4{枝葉}	1000
 楪	yeh4
 揲	yeh4
 鍱	yeh4
@@ -26825,7 +26825,7 @@ M̌	m2
 䈉	tsieh4
 攝	shieh4	1000
 灄	shieh4
-葉	shieh{葉縣，葉公好龍}	0.5%
+葉	shieh4{葉縣，葉公好龍}	0.5%
 歙	shieh4	300
 欇	shieh4
 𥍉	shieh4
@@ -26908,7 +26908,7 @@ M̌	m2
 慴	cieh4
 慹	cieh4
 霅	cieh4
-摺	cieh{摺疊}	1000
+摺	cieh4{摺疊}	1000
 𣠞	cieh4
 䜆	cieh4
 謺	cieh4
@@ -27284,7 +27284,7 @@ M̌	m2
 极	gieh4
 笈	gieh4	1000
 乏	vaeh4	1000
-泛	vaeh{肥皂泛；泡沫}	100
+泛	vaeh4{肥皂泛；泡沫}	100
 姂	vaeh4
 法	faeh4	1000
 灋	faeh4	1000
@@ -27301,7 +27301,7 @@ M̌	m2
 歪	hua1	1000
 夾	gaeh4	1000
 軋	gaeh4	1000
-#可	ak{一般疑問句虛詞}	10
+#可	ak4{一般疑問句虛詞}	10
 阿	ak4
 嶴	au3
 扷	au3
@@ -27923,7 +27923,7 @@ M̌	m2
 肥	bi1
 縛	bok4
 防	bong1
-齣	chiuik{一齣戲}
+齣	chiuik4{一齣戲}
 𠏕	hiau3
 孬	fau2
 甭	fung3
